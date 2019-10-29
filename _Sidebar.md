@@ -3,3 +3,4 @@
 **User Guide**
 - [Podcasts](Podcasts)
 - [Cheatsheets](Cheatsheets)
+- [Chats](Chats)
