@@ -1,9 +1,4 @@
-**[FAQs](FAQs)** (WIP)
+[[https://raw.githubusercontent.com/ligurio/awesome-software-quality/master/sqaunderhood-logo.svg|alt="SQA underhood"]]
 
 **User Guide**
-- [Introduction](Introduction) (WIP)
-- [Setting up as a CGI application](Setting-up-as-a-CGI-application)
-- [Setting up as a filter in a Swish-e](Setting-up-as-a-filter-in-a-Swish-e)
-- [Using GIT as a storage](Using-GIT-as-a-storage)
-- [Everything you need to know about software testing report formats](Everything-you-need-to-know-about-software-testing-report-formats)
-- [Search query language](Search-query-language)
+- [Podcasts](Podcasts)
