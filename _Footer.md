@@ -1,0 +1,1 @@
+Copyright © 2014-2019 Sergey Bronnikov
