@@ -6,5 +6,9 @@
 **Media**
 - [Podcasts](Podcasts)
 
+**Learning**
+
+- [Software Projects With Injected Bugs](Software-projects-with-injected-bugs)
+
 **Community**
 - [Chats](Chats)
