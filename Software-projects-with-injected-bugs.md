@@ -13,9 +13,9 @@
 - space, siemens test suite - https://sir.csc.ncsu.edu/portal/bios/schedule.php
 - Juliet Test Suite for C/C++ https://samate.nist.gov/SARD/testsuite.php
 
-- `Java` [tarpit-java](https://github.com/ShiftLeftSecurity/tarpit-java)
-- `Python` [tarpit-python](https://github.com/ShiftLeftSecurity/tarpit-python)
-- `C` [tarpit-c](https://github.com/ShiftLeftSecurity/tarpit-c)
+- `Java` [tarpit-java](https://github.com/ShiftLeftSecurity/tarpit-java) - a web application seeded with vulnerabilities, rootkits, backdoors and data leaks.
+- `Python` [tarpit-python](https://github.com/ShiftLeftSecurity/tarpit-python) - a web application seeded with vulnerabilities, rootkits, backdoors and data leaks.
+- `C` [tarpit-c](https://github.com/ShiftLeftSecurity/tarpit-c) - a set of C/C++ code snippets seeded with vulnerable conditions.
 - `Java` `Web` [EasyBuggy](https://github.com/k-tamura/easybuggy) is a broken web application in order to understand behavior of bugs and vulnerabilities, for example, memory leak, deadlock, JVM crash, SQL injection and so on.
 - `Java` REST microservice https://github.com/hamvocke/spring-testing (https://martinfowler.com/articles/practical-test-pyramid.html)
 - `C` [Program Bug Examples](http://courses.cs.vt.edu/~cs1206/Fall00/bugs_CAS.html)
