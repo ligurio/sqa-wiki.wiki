@@ -1,15 +1,13 @@
-### Software projects with injected defects
+The challenge binaries, valid test inputs, and sample vulnerabilities create an industry standard benchmark suite for evaluating:
 
-они нужны для тестирования инструментов для тестирования (простите за тавтологию), для интервью разработчиков и тестировщиков и обучения.
+- Bug-finding tools
+- Program-analysis tools (e.g. automated test coverage generation, value range analysis)
+- Patching strategies
+- Exploit mitigations
+- Learning software testing techniques
 
-- объяснять техники тестирования проще на коде, который всем доступен и заранее известен
-- проверка инструментов для тестирования
-- не надо каждый раз придумывать примеры кода, чтобы объяснить классы ошибок
+Software projects with injected defects:
 
-Для тестирования инструментов есть фиксированный набор программ, они часто встречаются в академических исследованиях:
-
-- [BugZoo](https://squareslab.github.io/BugZoo/) - is a decentralised platform for distributing, reproducing, and interacting with historical software bugs.
-programs.
 - `Java` [droixbench](https://github.com/stan6/droixbench) is a benchmark that contains 24 reproducible crashes in open source Android apps.
 - `Java` [Defects4J](https://github.com/rjust/defects4j) is a benchmark of 341 Java bugs from 5 open-source projects. It contains the corresponding patches, which cover a variety of patch type.
 - `Java` [Bears](https://github.com/bears-bugs/bears-benchmark) is a benchmark of continuous integration build failures focusing on test failures.
@@ -33,3 +31,7 @@ programs.
 - `Multilingual` [QuixBugs](https://jkoppel.github.io/QuixBugs/) — a parallel corpus of 40 programs in both Python and Java, each with a bug on one line.
 - [DARPA Challenge Binaries](https://github.com/trailofbits/cb-multios) are custom-made programs specifically designed to contain vulnerabilities that represent a wide variety of crashing software flaws.
 - [DARPA Cyber Grand Challenge Sample Challenges](https://github.com/CyberGrandChallenge/samples) - [What is the Cyber Grand Challenge?](https://blog.legitbs.net/2016/05/what-is-cyber-grand-challenge.html)
+
+-----
+
+[BugZoo](https://squareslab.github.io/BugZoo/) - is a decentralised platform for distributing, reproducing, and interacting with historical software bugs.
