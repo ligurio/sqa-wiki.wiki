@@ -1,6 +1,4 @@
-## Conformance and Compliance Test Suites
-
-| Class | Standard      | Testsuite      |   |
+| Subsystem | Standard      | Testsuite      |   |
 | ----------- |:------------- |:-------------:| -----:|
 | `Web` | WebCL         | https://github.com/KhronosGroup/WebCL-conformance | |
 | `Web` | WebRTC        | https://webrtc.org/testing/conformance/ | |
