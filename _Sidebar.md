@@ -2,7 +2,7 @@
 
 **Knowledge**
 - [Cheatsheets](Cheatsheets)
-- [Conformance TestSuites](conformance-tests)
+- [Conformance Test Suites](conformance-test-suites)
 
 **Media**
 - [Podcasts](Podcasts)
