@@ -42,4 +42,6 @@
 | `Network` | TCP           | [Some Testing Tools for TCP Implementors](https://tools.ietf.org/html/rfc2398)
 | `Network` | MQTT          | [Eclipse IoT-Testware](https://projects.eclipse.org/proposals/eclipse-iot-testware) | |
 | `Library` | POSIX.1       | [openposixsuite](http://posixtest.sourceforge.net/) | |
+| `Library` | IEEE 754      | [Floating-Point Arithmetic Test Programs](https://www.vinc17.net/research/fptest.en.html) | |
+| `Library` | IEEE 754      | [fpgen](https://www.research.ibm.com/haifa/projects/verification/fpgen/) | |
 | `Storage` | Zoned Device ATA Command Set (ZAC) | https://zonedstorage.io/tests/zbc-tests/ | |
