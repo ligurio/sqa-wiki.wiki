@@ -35,8 +35,8 @@
 | `Network` | M2PA          | [m2pa-testtool](https://github.com/nplab/m2pa-testtool)  |
 | `Network` | HTTP/1.1      | [HTTPLint](http://zamez.org/httplint) |
 | `Network` | HTTP2         | [http2-test](https://github.com/http2/http2-test) |
-| `Network` | SIP           | http://www.ttcn-3.org/index.php/downloads/publicts/publicts-etsi/27-publicts-sip |
-| `Network` | DNS           | [DNS Compliance Tests](https://gitlab.isc.org/isc-projects/DNS-Compliance-Testing) |
+| `Network` | RFC 3261: SIP: Session Initiation Protocol | http://www.ttcn-3.org/index.php/downloads/publicts/publicts-etsi/27-publicts-sip |
+| `Network` | RFC 1035: Domain Names - Implementation And Specification | [DNS Compliance Tests](https://gitlab.isc.org/isc-projects/DNS-Compliance-Testing) |
 | `Network` | TLS           | [SSL and TLS protocol test suite](https://github.com/tomato42/tlsfuzzer) |
 | `Network` | IPsec         | [titan.ProtocolModules.IPsec](https://github.com/eclipse/titan.ProtocolModules.IPsec) |
 | `Network` | TCP           | [Some Testing Tools for TCP Implementors](https://tools.ietf.org/html/rfc2398)
