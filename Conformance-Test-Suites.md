@@ -1,3 +1,5 @@
+Conformance testing is an element of conformity assessment, and also known as compliance testing, or type testing — is testing or other activities that determine whether a process, product, or service complies with the requirements of a specification, technical standard, contract, or regulation. 
+
 | Standard      | Testsuite      |
 |:------------- |:-------------:|
 | WebCL         | https://github.com/KhronosGroup/WebCL-conformance |
