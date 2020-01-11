@@ -41,6 +41,7 @@
 | IPsec         | [titan.ProtocolModules.IPsec](https://github.com/eclipse/titan.ProtocolModules.IPsec) |
 | TCP           | [Some Testing Tools for TCP Implementors](https://tools.ietf.org/html/rfc2398)
 | TCP           | [Network Semantics](https://www.cl.cam.ac.uk/~pes20/Netsem/)
+| SMTP          | [smtpscript](https://github.com/OpenSMTPD/smtpscript)     
 | [MQTT](https://mqtt.org/documentation)          | [Eclipse IoT-Testware](https://projects.eclipse.org/proposals/eclipse-iot-testware) |
 | POSIX.1       | [openposixsuite](http://posixtest.sourceforge.net/) |
 | POSIX.1       | [IEEE 1003.3-1991 - IEEE Standard for Information Technology--Test Methods for Measuring Conformance to POSIX(R)](https://standards.ieee.org/standard/1003_3-1991.html) |
