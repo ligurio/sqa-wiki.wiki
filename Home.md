@@ -1,1 +1,1 @@
-Welcome to the awesome-software-quality wiki!
+Welcome to the wiki!
