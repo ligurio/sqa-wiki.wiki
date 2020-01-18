@@ -2,10 +2,8 @@
 
 **Knowledge**
 - [Conformance Test Suites](conformance-test-suites)
-
-**Cheatsheets**
-- [Selenium](cheatsheet-selenium)
-
+- [Selenium Cheatsheet](cheatsheet-selenium)
+- [More Cheatsheets](cheatsheets)
 
 **Media**
 - [Podcasts](Podcasts)
@@ -13,6 +11,7 @@
 **Learning**
 
 - [Software Projects With Injected Bugs](Software-projects-with-injected-bugs)
+- [Services For Practice In Software Testing](Services-For-Practice-In-Software-Testing)
 
 **Community**
 - [Chats](Chats)
