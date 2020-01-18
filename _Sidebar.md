@@ -1,8 +1,11 @@
 [[https://raw.githubusercontent.com/ligurio/awesome-software-quality/master/sqaunderhood-logo.svg|alt="SQA underhood"]]
 
 **Knowledge**
-- [Cheatsheets](Cheatsheets)
 - [Conformance Test Suites](conformance-test-suites)
+
+**Cheatsheets**
+- [Selenium](cheatsheet-selenium)
+
 
 **Media**
 - [Podcasts](Podcasts)
