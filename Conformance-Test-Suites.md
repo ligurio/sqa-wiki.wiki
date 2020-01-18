@@ -43,6 +43,8 @@ Conformance testing is an element of conformity assessment, and also known as co
 | IPsec         | [titan.ProtocolModules.IPsec](https://github.com/eclipse/titan.ProtocolModules.IPsec) |
 | TCP           | [Some Testing Tools for TCP Implementors](https://tools.ietf.org/html/rfc2398)
 | TCP           | [Network Semantics](https://www.cl.cam.ac.uk/~pes20/Netsem/)
+| TCP           | [packetdrill testcases](https://github.com/ligurio/packetdrill-testcases)
+| UDP           | [packetdrill testcases](https://github.com/ligurio/packetdrill-testcases)
 | SMTP          | [smtpscript](https://github.com/OpenSMTPD/smtpscript)     
 | [MQTT](https://mqtt.org/documentation)          | [Eclipse IoT-Testware](https://projects.eclipse.org/proposals/eclipse-iot-testware) |
 | POSIX.1       | [openposixsuite](http://posixtest.sourceforge.net/) |
