@@ -52,11 +52,11 @@ Conformance testing is an element of conformity assessment, and also known as co
 | IEEE 754      | [Floating-Point Arithmetic Test Programs](https://www.vinc17.net/research/fptest.en.html) |
 | IEEE 754      | [fpgen](https://www.research.ibm.com/haifa/projects/verification/fpgen/) |
 | Zoned Device ATA Command Set (ZAC) | https://zonedstorage.io/tests/zbc-tests/ |
-| RFC 1738      | https://github.com/ligurio/grammars
-| RFC 2396      | https://github.com/ligurio/grammars 
-| RFC 2397      | https://github.com/ligurio/grammars
-| RFC 5545      | https://github.com/ligurio/grammars
-| RFC 822       | https://github.com/ligurio/grammars
-| [Robots Exclusion Protocol](https://tools.ietf.org/html/draft-rep-wg-topic-00) | https://github.com/ligurio/grammars
-| TAP 13        | https://github.com/ligurio/grammars
-| [YAML](https://yaml.org/start.html) | https://github.com/ligurio/grammars
+| RFC 1738      | [Hypothesis](https://hypothesis.works/) and [grammar](https://github.com/ligurio/grammars)
+| RFC 2396      | [Hypothesis](https://hypothesis.works/) and [grammar](https://github.com/ligurio/grammars)
+| RFC 2397      | [Hypothesis](https://hypothesis.works/) and [grammar](https://github.com/ligurio/grammars)
+| RFC 5545      | [Hypothesis](https://hypothesis.works/) and [grammar](https://github.com/ligurio/grammars)
+| RFC 822       | [Hypothesis](https://hypothesis.works/) and [grammar](https://github.com/ligurio/grammars)
+| [Robots Exclusion Protocol](https://tools.ietf.org/html/draft-rep-wg-topic-00) | Hypothesis](https://hypothesis.works/) and [grammar](https://github.com/ligurio/grammars)
+| TAP 13        | Hypothesis](https://hypothesis.works/) and [grammar](https://github.com/ligurio/grammars)
+| [YAML](https://yaml.org/start.html) | Hypothesis](https://hypothesis.works/) and [grammar](https://github.com/ligurio/grammars)
