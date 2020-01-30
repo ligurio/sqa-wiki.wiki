@@ -1,6 +1,7 @@
 | Language | Chat      | Address           | Description |
 |----------|:---------:|:-----------------:| -----------:|
 | Russian  | Telegram  | [@sqaunderhood](https://t.me/sqaunderhood) | Фильтрованный контент о тестировании и качестве ПО |
+| Russian  | Telegram  | @testerinlife          |
 | Russian  | Telegram  | @qa_ru			| Чат российских тестировщиков |
 | Russian  | Telegram  | @qa_ua			| Чат украинских тестировщиков |
 | Russian  | Telegram  | @UTCNews   | Канал уральских тестировщиков |
