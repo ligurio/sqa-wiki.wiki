@@ -10,6 +10,7 @@ Conformance testing is an element of conformity assessment, and also known as co
 | QUIC: A UDP-Based Multiplexed and Secure Transport | https://github.com/QUIC-Tracker/quic-tracker |
 | Web           | [ACID](https://www.acidtests.org/) |
 | HTML 5        | https://html5test.com/        |
+| RFC 4918: HTTP Extensions for Web Distributed Authoring and Versioning (WebDAV) | http://www.webdav.org/neon/litmus/  |
 | WebSocket     | [autobahn](https://github.com/crossbario/autobahn-testsuite) |
 | ECMAScript    | [test262](https://github.com/tc39/test262) |
 | XServer       | [XTS - X Test Suite](http://cgit.freedesktop.org/xorg/test/xts/) |
@@ -60,3 +61,4 @@ Conformance testing is an element of conformity assessment, and also known as co
 | [Robots Exclusion Protocol](https://tools.ietf.org/html/draft-rep-wg-topic-00) | [Hypothesis](https://hypothesis.works/) and [grammar](https://github.com/ligurio/grammars)
 | TAP 13        | [Hypothesis](https://hypothesis.works/) and [grammar](https://github.com/ligurio/grammars)
 | [YAML](https://yaml.org/start.html) | [Hypothesis](https://hypothesis.works/) and [grammar](https://github.com/ligurio/grammars)
+| RFC 8259: The JavaScript Object Notation (JSON) Data Interchange Format | https://github.com/nst/JSONTestSuite
