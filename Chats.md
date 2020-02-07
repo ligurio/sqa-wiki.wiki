@@ -14,8 +14,8 @@
 | Russian  | Telegram  | @tugoserit	        | |
 | Russian  | Telegram  | @radioqa		| Канал подкаста RadioQA |
 | Russian  | Telegram  | @qa_security           | Security QA
-| Russian  | Telegram  | @myCodeIsPerfect       | Бложик офигительных историй и видосов из мира тестирования / управления командами. 
-
+| Russian  | Telegram  | @myCodeIsPerfect       | Бложик офигительных историй и видосов из мира тестирования / управления командами.
+| Russian  | Telegram  | @js_for_testing        | JS for testing
 
 ### Чаты
 
