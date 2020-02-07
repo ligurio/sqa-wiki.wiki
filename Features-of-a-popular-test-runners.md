@@ -1,3 +1,5 @@
+See also: [Comparison of JS-frameworks/wrappers for automation e2e-testing [2020]](https://docs.google.com/spreadsheets/d/132A8gAo6t0pS_GUnIx6iT5fPH02jz4EFvDZzJ-NgkZ4/edit#gid=60266495)
+
 | Tool         | Language   | Parallel           | Fail Fast   | Last Failed | Impact Analysis      | Grouping   | Shuffle
 | ------------ |:----------:|:------------------:| -----------:|------------:|---------------------:|-----------:|---------:|
 | GTest        | C++        | Yes<sup>1</sup>    | ?           | ?           | ?                    |            |
