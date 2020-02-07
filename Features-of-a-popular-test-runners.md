@@ -15,7 +15,7 @@ See also: [Comparison of JS-frameworks/wrappers for automation e2e-testing [2020
 |              | C#         |                    | ?           | ?            | Yes<sup>7</sup>     |            |
 | `prove`      | Perl       | Yes                | No          | Yes          | No                  |            |
 
-1. `gtest-parallel`, [gg](https://github.com/StanfordSNR/gg)
+1. [`gtest-parallel`](https://github.com/google/gtest-parallel), [gg](https://github.com/StanfordSNR/gg)
 2. `pytest-xdist`, `pytest-parallel`
 3. The go test command now caches test results: if the test executable and command line match a previous run and the files and environment variables consulted by that run have not changed either, go test will print the previous test output, replacing the elapsed time with the string “(cached).” Test caching applies only to successful test results; only to go test commands with an explicit list of packages; and only to command lines using a subset of the -cpu, -list, -parallel, -run, -short, and -v test flags. The idiomatic way to bypass test caching is to use -count=1. ([Go 1.10+](https://golang.org/doc/go1.10))
 4. https://github.com/rust-lang/cargo/issues/6826
