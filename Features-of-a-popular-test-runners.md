@@ -1,3 +1,30 @@
+### Parallel
+
+parallel and concurrent testing
+
+### Fail Fast
+
+- Pros: Same computation resource.
+- Pros: Failed test always show at the bottom so that you don't need to scroll up to find them.
+- Cons: If there are multiple failed tests and you rely on CI to flush them out, it will take more iterations.
+
+### Last Failed
+
+TODO
+
+### Impact Analysis
+
+TODO
+
+### Grouping
+
+TODO
+
+### Shuffle
+
+- https://adamj.eu/tech/2018/01/08/pytest-randomly-history/
+- golang example
+
 See also: [Comparison of JS-frameworks/wrappers for automation e2e-testing [2020]](https://docs.google.com/spreadsheets/d/132A8gAo6t0pS_GUnIx6iT5fPH02jz4EFvDZzJ-NgkZ4/edit#gid=60266495)
 
 | Tool         | Language   | Parallel           | Fail Fast   | Last Failed | Impact Analysis      | Grouping   | Shuffle
