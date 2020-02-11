@@ -27,8 +27,9 @@ Conformance testing is an element of conformity assessment, and also known as co
 | UEFI          | [UEFI Self-Certification Test](https://uefi.org/testtools) |
 | UEFI          | [FWTS](https://wiki.ubuntu.com/FirmwareTestSuite) |
 | ACPI          | [FWTS](https://wiki.ubuntu.com/FirmwareTestSuite) |
-| Samba          | [Windows Protocol TestSuites](https://github.com/microsoft/WindowsProtocolTestSuites) |
-| Kerberos       | [Windows Protocol TestSuites](https://github.com/microsoft/WindowsProtocolTestSuites) |
+| Samba         | [Pike SMB Test Framework](https://github.com/emc-isilon/pike) |
+| Samba         | [Windows Protocol TestSuites](https://github.com/microsoft/WindowsProtocolTestSuites) |
+| Kerberos      | [Windows Protocol TestSuites](https://github.com/microsoft/WindowsProtocolTestSuites) |
 | RDP           | [Windows Protocol TestSuites](https://github.com/microsoft/WindowsProtocolTestSuites) |
 | A Stateless Transport Tunneling Protocol for Network Virtualization (STT) | [stt](https://github.com/nplab/stt) |
 | RFC 4960: Stream Control Transmission Protocol | [sctp-tests](https://github.com/nplab/sctp-tests)  |
