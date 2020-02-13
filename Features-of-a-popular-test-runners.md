@@ -49,7 +49,7 @@ See also: [Comparison of JS-frameworks/wrappers for automation e2e-testing [2020
 5. [Crystalball](https://toptal.github.io/crystalball/), [what_to_run](https://github.com/DyegoCosta/what_to_run)
 6. [nose-knows](https://pypi.org/project/nose-knows/) is a nose plugin for figuring out which unit tests you should run after modifying code. It works by tracing your code while you run unit tests, and creating an output file that can be used later.
 7. https://www.ncrunch.net/
-8. [pytest-knows](https://pypi.org/project/pytest-knows/), [pytest-incremental](https://pypi.org/project/pytest-incremental/), [pytest-picked](https://pypi.org/project/pytest-picked/), [pytest-cache](https://pypi.org/project/pytest-cache/), [pytest-testmon](https://github.com/tarpas/pytest-testmon)
+8. [pytest-knows](https://pypi.org/project/pytest-knows/), [pytest-incremental](https://pypi.org/project/pytest-incremental/), [pytest-picked](https://pypi.org/project/pytest-picked/), [pytest-cache](https://pypi.org/project/pytest-cache/), [pytest-testmon](https://github.com/tarpas/pytest-testmon), [smother](https://pypi.org/project/smother/), [python-tia](https://github.com/fkromer/python-tia), [pytest-smartcollect](https://github.com/vardaofthevalier/pytest-smartcollect) and [more](https://python-tia.readthedocs.io/en/latest/alternatives.html)
 9. Since [PHPUnit v7.3](https://github.com/sebastianbergmann/phpunit/pull/3147)
 10. https://maven.apache.org/surefire/maven-surefire-plugin/test-mojo.html#skipAfterFailureCount
 11. [fastest](https://github.com/liuggio/fastest), [paratest](https://github.com/paratestphp/paratest)
