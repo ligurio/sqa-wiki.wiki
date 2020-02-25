@@ -25,4 +25,3 @@
 * [The Ministry of Testing Podcast](https://dojo.ministryoftesting.com/series/podcast-series-ministry-of-testing)
 * [The Testing Show](http://thetestingshow.libsyn.com/podcast)
 * [The Guilty Tester](http://theguiltytester.libsyn.com/)
-* [AB testing](https://www.angryweasel.com/ABTesting/)
