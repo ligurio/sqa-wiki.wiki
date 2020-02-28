@@ -42,6 +42,9 @@
 | [k6.io](https://k6.io) | [@k6_io](https://twitter.com/k6_io) | Free, Open Source | k6 is a developer centric open source load testing tool for testing the performance of your backend infrastructure. It’s built with Go and JavaScript to integrate well into your development workflow, so you can stay on top of performance without fuzz. |
 | [loadimpact.com](https://loadimpact.com/) | [@loadimpact](https://twitter.com/loadimpact) | $99.00+ | A SaaS performance testing solution for modern DevOps teams, built on top of the open source k6.io project. |
 
+### Static Analysis
+
+- coverity
 
 ### Continuous Integration
 
@@ -76,13 +79,15 @@
 
 ### Outsource Testing
 
+- http://www.auriga.com/ru/services-and-models/software-testing.php
+- http://epam.com/
+
 - http://sdclabs.com/
 - http://quality-lab.ru/
 - https://exactpro.com/ru
 - http://aerokube.com/
 - http://auto-testing.ru
 - http://www.performance-lab.ru/moscow
-- http://www.auriga.com/ru/services-and-models/software-testing.php
 - https://qapl.ru/
 - http://qala.io/
 - https://smartbear.ru/
@@ -100,4 +105,10 @@
 
 ### Crowdsource Testing
 
-- https://www.utest.com/
+- [utest.com](https://www.utest.com/)
+- [globalapptesting.com](https://www.globalapptesting.com/)
+- [digivante.com](https://www.digivante.com/)
+- [qamentor.com](https://www.qamentor.com/qa-services/crowdsourced-testing-services/)
+- [testlio.com](http://testlio.com/)
+- [test.io](https://get.test.io/crowdtesting/)
+- [rainforestqa.com](https://www.rainforestqa.com/)
