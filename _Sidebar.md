@@ -6,7 +6,7 @@
 - [Selenium Cheatsheet](cheatsheet-selenium)
 - [More Cheatsheets](cheatsheets)
 - [Features Of A Popular Test Runners](Features-of-a-popular-test-runners)
-- [Software Projects With Injected Bugs](Software-projects-with-injected-bugs)
+- [Projects With Injected Bugs](Projects-with-injected-bugs)
 - [Services For Practice In Software Testing](Services-For-Practice-In-Software-Testing)
 
 **Media**
