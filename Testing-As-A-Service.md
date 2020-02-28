@@ -74,9 +74,8 @@
 - tesults.com — Test results reporting and test case management. Integrates with popular test frameworks. Open Source software developers, individuals, educators, and small teams getting started can request discounted and free offerings beyond basic free project.
 - websitepulse.com — Various free network and server tools.
 
-### Manual Testing
+### Outsource Testing
 
-- https://www.utest.com/
 - http://sdclabs.com/
 - http://quality-lab.ru/
 - https://exactpro.com/ru
@@ -98,3 +97,7 @@
 - https://qawerk.com/
 - https://testco.com/
 - https://www.aversan.com/about-us/
+
+### Crowdsource Testing
+
+- https://www.utest.com/
