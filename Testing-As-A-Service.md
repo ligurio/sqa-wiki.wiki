@@ -60,6 +60,7 @@
 - [sonacloud.com](https://sonarcloud.io/)
 - [coverity.com](https://scan.coverity.com/)
 - [kiuwan.com](https://www.kiuwan.com/)
+- [shellcheck.net](https://www.shellcheck.net/)
 
 ## Continuous Integration
 
@@ -71,16 +72,24 @@
 - [fuzzit.dev](https://fuzzit.dev/) - Fuzzing as a service platform that fuzzes your code continuously to find bugs and vulnerabilities before the bad guys do.
 - [fuzzbuzz](https://fuzzbuzz.io/) - Fuzzbuzz is a platform that continuously tests your code for bugs and vulnerabilities with fuzzing.
 
+## Code Coverage
+
+- [codecov.io](https://codecov.io/)
+- [coveralls.io](https://coveralls.io/)
+
+## Testcase Management
+
+- [Kiwi TCMS](https://kiwitcms.org/)
+
 ## Code Review
 
-- [reviewdog](https://reviewdog.app/) - Automated code review integrated with any code analysis tools
+- [reviewdog.app](https://reviewdog.app/) - Automated code review integrated with any code analysis tools
 - [deepcode.ai](https://www.deepcode.ai/) - DeepCode alerts you about critical vulnerabilities you need to solve in your code. Don't let security bugs go to production.
 
-### Outsource Testing
+## Outsource Testing
 
 - http://www.auriga.com/ru/services-and-models/software-testing.php
 - http://epam.com/
-
 - http://sdclabs.com/
 - http://quality-lab.ru/
 - https://exactpro.com/ru
@@ -102,7 +111,7 @@
 - https://testco.com/
 - https://www.aversan.com/about-us/
 
-### Crowdsource Testing
+## Crowdsource Testing
 
 - [utest.com](https://www.utest.com/)
 - [globalapptesting.com](https://www.globalapptesting.com/)
