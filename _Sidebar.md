@@ -1,6 +1,7 @@
 [[https://raw.githubusercontent.com/ligurio/awesome-software-quality/master/sqaunderhood-logo.svg|alt="SQA underhood"]]
 
 **Knowledge**
+- [Testing-As-A-Service](Testing-As-A-Service)
 - [Conformance Test Suites](conformance-test-suites)
 - [Selenium Cheatsheet](cheatsheet-selenium)
 - [More Cheatsheets](cheatsheets)
