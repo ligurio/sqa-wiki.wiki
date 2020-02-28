@@ -1,3 +1,4 @@
+- https://github.com/atinfo/awesome-test-automation/blob/master/automation-and-testing-as-service.md
 - https://github.com/marketplace/category/testing?after=Y3Vyc29yOjIw
 - https://github.com/cjbarber/ToolsOfTheTrade
 
