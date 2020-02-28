@@ -1,4 +1,9 @@
-https://github.com/marketplace/category/testing?after=Y3Vyc29yOjIw
+- https://github.com/marketplace/category/testing?after=Y3Vyc29yOjIw
+- https://github.com/cjbarber/ToolsOfTheTrade
+
+### Continuous Integration
+
+- https://github.com/ligurio/awesome-ci
 
 ### Fuzzing
 
@@ -30,3 +35,25 @@ https://github.com/marketplace/category/testing?after=Y3Vyc29yOjIw
 ### Manual Testing
 
 - https://www.utest.com/
+
+http://sdclabs.com/
+http://quality-lab.ru/
+https://exactpro.com/ru
+http://aerokube.com/
+http://auto-testing.ru
+http://www.performance-lab.ru/moscow
+http://www.auriga.com/ru/services-and-models/software-testing.php
+https://qapl.ru/
+http://qala.io/
+https://smartbear.ru/
+- http://getbug.ru/
+- https://sqalab.ru/article/services
+- https://www.alliedtesting.com/
+- http://nimbleresearch.com/
+- контрактная разработка https://www.thirdpin.io/images/slides/ThirdpinLLC_rus.pdf
+- https://parasoft.com/
+- http://www.stefansperling.de/
+- https://www.rainforestqa.com/
+- https://qawerk.com/
+- https://testco.com/
+- https://www.aversan.com/about-us/
