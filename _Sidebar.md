@@ -9,7 +9,10 @@
 - [Services For Practice In Software Testing](Services-For-Practice-In-Software-Testing)
 - Books:
   - [English](books-in-english)
-  - [Russian](booksi-in-russian)
+  - [Russian](books-in-russian)
+- Courses
+  - [English](courses-in-english)
+  - [Russian](courses-in-russian)
 
 **Media**
 - [Podcasts](Podcasts)
