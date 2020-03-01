@@ -3,8 +3,7 @@
 **Knowledge**
 - [Testing-As-A-Service](Testing-As-A-Service)
 - [Conformance Test Suites](conformance-test-suites)
-- [Selenium Cheatsheet](cheatsheet-selenium)
-- [More Cheatsheets](cheatsheets)
+- [Cheatsheets](cheatsheets)
 - [Features Of A Popular Test Runners](Features-of-a-popular-test-runners)
 - [Projects With Injected Bugs](Projects-with-injected-bugs)
 - [Services For Practice In Software Testing](Services-For-Practice-In-Software-Testing)
