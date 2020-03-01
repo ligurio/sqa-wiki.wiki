@@ -7,6 +7,9 @@
 - [Features Of A Popular Test Runners](Features-of-a-popular-test-runners)
 - [Projects With Injected Bugs](Projects-with-injected-bugs)
 - [Services For Practice In Software Testing](Services-For-Practice-In-Software-Testing)
+- Books:
+  - [English](books-in-english)
+  - [Russian](booksi-in-russian)
 
 **Media**
 - [Podcasts](Podcasts)
