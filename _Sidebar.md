@@ -15,7 +15,7 @@
   - [Russian](courses-in-russian)
 - [Workshops](Workshops)
 - [Learning Tools](learning-tools)
-- [Bugs And Learning Lessons](bugs-and-learning-lessons)
+- [Bugs And Learned Lessons](bugs-and-learned-lessons)
 
 **Media**
 - [Podcasts](Podcasts)
