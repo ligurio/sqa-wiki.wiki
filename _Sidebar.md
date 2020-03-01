@@ -13,6 +13,8 @@
 - Courses
   - [English](courses-in-english)
   - [Russian](courses-in-russian)
+- [Workshops](Workshops)
+- [Learning Tools](learning-tools)
 
 **Media**
 - [Podcasts](Podcasts)
