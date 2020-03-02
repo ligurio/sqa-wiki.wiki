@@ -30,16 +30,14 @@
 
 ## Performance and Load Testing
 
-* [Loader.io](https://loader.io/) - a free load testing service that allows you to stress test your web-apps & APIs with thousands of concurrent connections.
+* [Yandex Overload](https://overload.yandex.net/) - a performance analytics service.
 * [BlazeMeter](http://blazemeter.com/) - A self-service performance & load testing cloud, 100% JMeter-compatible. Easily run tests of 30k, 50k, 80k or more concurrent users, on-demand!
 * [Loadsophia](https://loadosophia.org/) - is the service for storing and analysing performance test results. It supports analyzing output from Apache JMeter, Apache Benchmark and Yandex.Tank performance testing tools.
-* [Load Impact](https://loadimpact.com/) - Nothing to install, easy config: instant and free load testing SaaS for developers and devops.
-* [Sitespeed](https://www.sitespeed.io/) - Sitespeed.io is a set of Open Source tools that helps make your web pages faster. The coach gives you performance advice based on best practices for your site. Browsertime collects metrics and HAR files from your browser. Chrome-HAR creates a HAR file from Chrome Debugging Protocol data. PageXray converts a HAR file to a usable JSON structure that tells you more about your page. And finally sitespeed.io is the main tool that uses all the previously mentioned tools and add supports for testing multiple pages as well as adds the ability to report the metrics to a TSDB (Graphite and InfluxDB).
-
-- [Bees with Machine Guns!](https://github.com/newsapps/beeswithmachineguns)
+* [Sitespeed](https://www.sitespeed.io/) - is a set of Open Source tools that helps make your web pages faster. The coach gives you performance advice based on best practices for your site. Browsertime collects metrics and HAR files from your browser. Chrome-HAR creates a HAR file from Chrome Debugging Protocol data. PageXray converts a HAR file to a usable JSON structure that tells you more about your page. And finally sitespeed.io is the main tool that uses all the previously mentioned tools and add supports for testing multiple pages as well as adds the ability to report the metrics to a TSDB (Graphite and InfluxDB).
+- [Bees with Machine Guns!](https://github.com/newsapps/beeswithmachineguns) - an utility for arming (creating) many bees (micro EC2 instances) to attack (load test) targets (web applications).
 - [Flood.io](https://flood.io) - auto setup and results summaries/graphs of JMeter and Gatling load tests. Can easily scale to 100K+ reqs/min. Free to $399/mo.
 - [Neustar Website Load Testing](https://www.security.neustar/digital-performance/web-performance-management) - tackle performance problems such as bandwidth limitations, error rates exceeding thresholds, server PU limitations and much more. Price: $80/mo.
-- [Loader.io](https://loader.io) - is a Free load testing service that allows you to stress test your web-apps/apis with thousands of concurrent connections. Free to 100.00$/mo.
+- [Loader.io](https://loader.io) - is a free load testing service that allows you to stress test your web-apps/apis with thousands of concurrent connections. Free to 100.00$/mo.
 - [Locust.io](https://locust.io) - self-hosted load testing tool written in Python, with the tests themselves written in Python code. Opensource.
 - [k6.io](https://k6.io) - k6 is a developer centric open source load testing tool for testing the performance of your backend infrastructure. It’s built with Go and JavaScript to integrate well into your development workflow, so you can stay on top of performance without fuzz. Free to 100.00$/mo.
 - [loadimpact.com](https://loadimpact.com/) - a SaaS performance testing solution for modern DevOps teams, built on top of the open source k6.io project. Price: $99.00+.
@@ -68,7 +66,8 @@
 
 ## Testcase Management
 
-- [Kiwi TCMS](https://kiwitcms.org/)
+- [Kiwi TCMS](https://kiwitcms.org/) - is an open source test case management system. It features bug tracker integration, fast test plan and runs search, powerful access control, test automation framework plugins and rich API layer.
+- [TestRail](https://www.gurock.com/testrail/) - Modern Test Case Management Software for QA and Development Teams.
 
 ## Code Review
 
@@ -77,8 +76,12 @@
 
 ## Outsource Testing
 
-- http://www.auriga.com/ru/services-and-models/software-testing.php
-- http://epam.com/
+- [Auriga](http://www.auriga.com/)
+- [EPAM](http://epam.com/)
+
+<details><summary>More</summary>
+<p>
+
 - http://sdclabs.com/
 - http://quality-lab.ru/
 - https://exactpro.com/ru
@@ -99,6 +102,10 @@
 - https://qawerk.com/
 - https://testco.com/
 - https://www.aversan.com/about-us/
+
+</p>
+</details>
+
 
 ## Crowdsource Testing
 
