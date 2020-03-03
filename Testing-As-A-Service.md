@@ -30,8 +30,9 @@
 
 ## Performance and Load Testing
 
-* [Yandex Overload](https://overload.yandex.net/) - a performance analytics service.
 * [BlazeMeter](http://blazemeter.com/) - A self-service performance & load testing cloud, 100% JMeter-compatible. Easily run tests of 30k, 50k, 80k or more concurrent users, on-demand!
+* [BlazeMeter Sense](https://sense.blazemeter.com/) - performance testing analytics.
+* [Yandex Overload](https://overload.yandex.net/) - a performance analytics service.
 * [Loadsophia](https://loadosophia.org/) - is the service for storing and analysing performance test results. It supports analyzing output from Apache JMeter, Apache Benchmark and Yandex.Tank performance testing tools.
 * [Sitespeed](https://www.sitespeed.io/) - is a set of Open Source tools that helps make your web pages faster. The coach gives you performance advice based on best practices for your site. Browsertime collects metrics and HAR files from your browser. Chrome-HAR creates a HAR file from Chrome Debugging Protocol data. PageXray converts a HAR file to a usable JSON structure that tells you more about your page. And finally sitespeed.io is the main tool that uses all the previously mentioned tools and add supports for testing multiple pages as well as adds the ability to report the metrics to a TSDB (Graphite and InfluxDB).
 - [Bees with Machine Guns!](https://github.com/newsapps/beeswithmachineguns) - an utility for arming (creating) many bees (micro EC2 instances) to attack (load test) targets (web applications).
