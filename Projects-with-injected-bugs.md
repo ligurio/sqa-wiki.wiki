@@ -8,6 +8,7 @@ The challenge binaries, valid test inputs, and sample vulnerabilities create an 
 
 Software projects with injected defects:
 
+- `C/C++`, `Java` [Juliet Test Suite](https://samate.nist.gov/SARD/testsuite.php)
 - `Java` [droixbench](https://github.com/stan6/droixbench) is a benchmark that contains 24 reproducible crashes in open source Android apps.
 - `Java` [Defects4J](https://github.com/rjust/defects4j) is a benchmark of 341 Java bugs from 5 open-source projects. It contains the corresponding patches, which cover a variety of patch type.
 - `Java` [Bears](https://github.com/bears-bugs/bears-benchmark) is a benchmark of continuous integration build failures focusing on test failures.
@@ -25,7 +26,6 @@ Software projects with injected defects:
 - `C` `C++` [ManyBugs](https://repairbenchmarks.cs.umass.edu/) is a benchmark of 185 C bugs in nine open-source programs.
 - `C` [tarpit-c](https://github.com/ShiftLeftSecurity/tarpit-c) - a set of C/C++ code snippets seeded with vulnerable conditions.
 - `C` [Program Bug Examples](http://courses.cs.vt.edu/~cs1206/Fall00/bugs_CAS.html)
-- `C` `C++` [Juliet Test Suite for C/C++](https://samate.nist.gov/SARD/testsuite.php)
 - `Web` [ParkCalc](https://www.infoq.com/news/2010/05/testing_challenge#anch56429) - Agile Testing Challenge
 - `Multilingual` [BugSwarm](http://www.bugswarm.org/) — a dataset of thousands of real software bugs and their fixes.
 - `Multilingual` [QuixBugs](https://jkoppel.github.io/QuixBugs/) — a parallel corpus of 40 programs in both Python and Java, each with a bug on one line.
