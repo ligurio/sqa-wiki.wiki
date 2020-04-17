@@ -39,6 +39,31 @@
 * [splint](https://github.com/ravenexp/splint) - Annotation-assisted static program checker
 * [vera++](https://bitbucket.org/verateam/vera/wiki/Introduction) - Vera++ is a programmable tool for verification, analysis and transformation of C++ source code.
 
+## Dynamic Analysis
+
+- https://github.com/yugr/valgrind-preload
+- https://github.com/yugr/sortcheck
+- https://github.com/yugr/libdebugme
+- https://github.com/yugr/sigcheck
+- https://github.com/zardus/preeny
+
+
+## Binary Instrumentation
+
+* https://software.intel.com/en-us/articles/pin-a-dynamic-binary-instrumentation-tool
+* http://dynamorio.org/
+* https://dyninst.org/
+* https://www.frida.re/
+* DynInst https://dyninst.github.io/scalable_tools_workshop/petascale2018/assets/slides/dyninst_updates.pdf
+* LD_PRELOAD
+* more https://github.com/gaul/awesome-ld-preload
+
+Если сделать обёртку для вызовов `malloc()` и `free()`, то можно собирать статистику о потреблении памяти и выявлять утечки памяти. Можете написать свою обёртку, а можете взять `libtcmalloc`.
+
+Благодаря `LD_PRELOAD` работает множество бибилиотек для fault injection: `libfaketime` - изменение скорости течения времени, `libeatmydata` - выключить вызов `fsync()` для нашей программы, `fakeroot` - запуск программы в Linux с привилегиями суперпользователя для выполнения любых файловых операций, `libshape` - ограничение пропускной способности при работе с сетью и другие.
+
+И что немаловажно - такой подход не требует изменения исходного кода программы, то есть у вас не возникнет ситуации, когда для тестирования собирают одну версию исходного кода, а для релиза другую.
+
 ## Mutation Testing
 
 - [Mull](https://github.com/mull-project/mull)
