@@ -12,6 +12,8 @@
 - [Hypothesis](https://hypothesis.readthedocs.io/en/latest/extras.html#hypothesis-lark)
 - [blab](https://gitlab.com/akihe/blab)
 
+Also:
+
 - [Collection of Lark grammars](https://github.com/ligurio/snippets/tree/master/grammars) - suitable for Hypothesis
 - [The BNF Converter Build Status](https://github.com/BNFC/bnfc)
 - [BNF wrangling and railroad diagrams](https://github.com/katef/kgt)
@@ -41,22 +43,18 @@
 
 ## Dynamic Analysis
 
-- https://github.com/yugr/valgrind-preload
-- https://github.com/yugr/sortcheck
-- https://github.com/yugr/libdebugme
-- https://github.com/yugr/sigcheck
-- https://github.com/zardus/preeny
-
-
-## Binary Instrumentation
-
-* https://software.intel.com/en-us/articles/pin-a-dynamic-binary-instrumentation-tool
-* http://dynamorio.org/
-* https://dyninst.org/
-* https://www.frida.re/
-* DynInst https://dyninst.github.io/scalable_tools_workshop/petascale2018/assets/slides/dyninst_updates.pdf
-* LD_PRELOAD
-* more https://github.com/gaul/awesome-ld-preload
+- https://software.intel.com/en-us/articles/pin-a-dynamic-binary-instrumentation-tool
+- http://dynamorio.org/
+- https://dyninst.org/
+- https://www.frida.re/
+- DynInst https://dyninst.github.io/scalable_tools_workshop/petascale2018/assets/slides/dyninst_updates.pdf
+- LD_PRELOAD
+  - more https://github.com/gaul/awesome-ld-preload
+  - https://github.com/yugr/valgrind-preload
+  - https://github.com/yugr/sortcheck
+  - https://github.com/yugr/libdebugme
+  - https://github.com/yugr/sigcheck
+  - https://github.com/zardus/preeny
 
 Если сделать обёртку для вызовов `malloc()` и `free()`, то можно собирать статистику о потреблении памяти и выявлять утечки памяти. Можете написать свою обёртку, а можете взять `libtcmalloc`.
 
