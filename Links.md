@@ -24,3 +24,4 @@
   - [Awesome Tsung](https://github.com/aliesbelik/awesome-tsung)
   - [Awesome JMeter](https://github.com/aliesbelik/awesome-jmeter)
   - [Awesome test automation frameworks, tools, libraries, and software for different programming languages](https://github.com/atinfo/awesome-test-automation)
+  - [Awesome Testing Courses](https://github.com/upgundecha/awesome-testing-courses)
