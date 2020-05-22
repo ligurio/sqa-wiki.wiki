@@ -46,6 +46,7 @@
 * [Selenium Tutorials](https://www.guru99.com/selenium-tutorial.html)
 * [Selenium WebDriver Course](https://thefriendlytester.co.uk/selenium/course/)
 * [Software Testing](https://www.youtube.com/playlist?list=PL-_cKNuVAYAWZGuyAFu8TC9I41aJ3nHIf) - Mauro Pezz
+* [CS453 Automated Software Testing, Spring 2020](https://coinse.io/teaching/2020/cs453/)
 
 #### Fuzz testing
 
