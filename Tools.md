@@ -146,4 +146,5 @@ Also:
 
 ## Concolic Testing
 
+- `Python` DeepConcolic https://github.com/TrustAI/DeepConcolic
 - `C/C++` CREST https://www.burn.im/crest/
