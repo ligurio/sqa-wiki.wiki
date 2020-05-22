@@ -141,7 +141,7 @@ Also:
 
 ## Search-Based Testing
 
-- `C/C++` Austin
+- `C/C++` Austin https://github.com/kiranlak/austin-sbst ([Paper](http://www0.cs.ucl.ac.uk/staff/K.Lakhotia/docs/ist12.pdf))
 - `C/C++` CAVM https://bitbucket.org/teamcoinse/cavm/src/master/
 
 ## Concolic Testing
