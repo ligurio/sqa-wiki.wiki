@@ -96,7 +96,8 @@ Also:
 
 ## Symbolic Execution
 
-- see https://en.wikipedia.org/wiki/Symbolic_execution
+- `C/C++` KLEE https://klee.github.io/
+- See https://en.wikipedia.org/wiki/Symbolic_execution
 
 ## Fuzzing
 
@@ -137,3 +138,12 @@ Also:
 ## Code-based tests generation
 
 - [http://mit.bme.hu/~micskeiz/pages/code_based_test_generation.html](http://mit.bme.hu/~micskeiz/pages/code_based_test_generation.html)
+
+## Search-Based Testing
+
+- `C/C++` Austin
+- `C/C++` CAVM https://bitbucket.org/teamcoinse/cavm/src/master/
+
+## Concolic Testing
+
+- `C/C++` CREST https://www.burn.im/crest/
