@@ -5,13 +5,13 @@
     - [Coding and Design](https://github.com/donnemartin/interactive-coding-challenges/tree/master/anki_cards)
     - [Design Patterns](https://ankiweb.net/shared/info/701549605)
     - [Object Oriented Design Patterns](https://ankiweb.net/shared/info/1202033519)
-    - [Regular Expressions](https://ankiweb.net/shared/info/1355137499)
-    - [106 Linux Commands](https://ankiweb.net/shared/info/142660396)
-    - [Bash Command Line For Linux](https://ankiweb.net/shared/info/1950743421)
     - [LPIC 101 and 102](https://ankiweb.net/shared/info/1818363239)
     - [SQL basics](https://ankiweb.net/shared/info/40406665)
     - [Distributed Computing](https://ankiweb.net/shared/info/1688786699)
     - [Learn how to design large-scale systems](https://github.com/donnemartin/system-design-primer)
+
+### Educational Games
+
 - [Testing Mnemonics Game](http://mnemonics.brainforit.com/)
 - [The Deadlock Empire: Slay dragons, learn concurrency!](https://deadlockempire.github.io)
 - [test-anything](https://github.com/finnp/test-anything)
@@ -22,9 +22,22 @@
 - [Threaded Paws: A Concurrency Game](http://www.sqrlab.ca/software/threadedpaws/)
 - [Verigames](http://verigames.com/)
 - [Edukera](https://www.edukera.com/)
+
+### Coq
+
+- https://math-comp.github.io/mcb/
+
+### TLA+
+
 - [Learn TLA](https://learntla.com/introduction/)
 - [tla_workshop](https://github.com/parlarjb/tla_workshop)
-- https://math-comp.github.io/mcb/
+
+### Software Testing
+
 - [LibFuzzer Wokshop](https://github.com/Dor1s/libfuzzer-workshop)
 - [LibFuzzer Tutorial](https://github.com/google/fuzzer-test-suite/blob/master/tutorial/libFuzzerTutorial.md)
+
+### Z3
+
 - [Interactive Z3 Guide](https://rise4fun.com/z3/tutorial/guide)
+- [Z3 Tutorial](https://github.com/philzook58/z3_tutorial_2020)
