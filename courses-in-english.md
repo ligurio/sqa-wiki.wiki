@@ -1,4 +1,4 @@
-## In English
+### General
 
 * [Software Engineering: Introduction](https://www.edx.org/course/software-engineering-introduction-ubcx-softeng1x)
 * [Software Debugging](https://www.udacity.com/course/software-debugging--cs259)
