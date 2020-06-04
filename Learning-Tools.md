@@ -1,14 +1,15 @@
-- Anki:
-    - [Software Testing](https://github.com/datateknik-lth/datateknik-lth/tree/master/ETS200-softwaretesting)
-    - [Foundations of Software Testing - Glossary](https://ankiweb.net/shared/info/834818027)
-    - [ISTQB Glossary of Terms in Software testing](https://ankiweb.net/shared/info/837841315)
-    - [Coding and Design](https://github.com/donnemartin/interactive-coding-challenges/tree/master/anki_cards)
-    - [Design Patterns](https://ankiweb.net/shared/info/701549605)
-    - [Object Oriented Design Patterns](https://ankiweb.net/shared/info/1202033519)
-    - [LPIC 101 and 102](https://ankiweb.net/shared/info/1818363239)
-    - [SQL basics](https://ankiweb.net/shared/info/40406665)
-    - [Distributed Computing](https://ankiweb.net/shared/info/1688786699)
-    - [Learn how to design large-scale systems](https://github.com/donnemartin/system-design-primer)
+### Anki
+
+- [Software Testing](https://github.com/datateknik-lth/datateknik-lth/tree/master/ETS200-softwaretesting)
+- [Foundations of Software Testing - Glossary](https://ankiweb.net/shared/info/834818027)
+- [ISTQB Glossary of Terms in Software testing](https://ankiweb.net/shared/info/837841315)
+- [Coding and Design](https://github.com/donnemartin/interactive-coding-challenges/tree/master/anki_cards)
+- [Design Patterns](https://ankiweb.net/shared/info/701549605)
+- [Object Oriented Design Patterns](https://ankiweb.net/shared/info/1202033519)
+- [LPIC 101 and 102](https://ankiweb.net/shared/info/1818363239)
+- [SQL basics](https://ankiweb.net/shared/info/40406665)
+- [Distributed Computing](https://ankiweb.net/shared/info/1688786699)
+- [Learn how to design large-scale systems](https://github.com/donnemartin/system-design-primer)
 
 ### Educational Games
 
