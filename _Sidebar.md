@@ -2,7 +2,7 @@
 
 **Learning**
 - [Cheatsheets](cheatsheets)
-- [Features Of A Popular Test Runners](Features-of-a-popular-test-runners)
+
 - Books:
   - [English](books-in-english)
   - [Russian](books-in-russian)
@@ -13,7 +13,8 @@
 - [Bugs And Learned Lessons](bugs-and-learned-lessons)
 
 **Tools and Services**
-- [Tools](Tools)
+- [Quality Assurance Tools](Tools)
+- [Features Of A Popular Test Runners](Features-of-a-popular-test-runners)
 - [Testing-As-A-Service](Testing-As-A-Service)
 - [Conformance Test Suites](conformance-test-suites)
 - [Projects With Injected Bugs](Projects-with-injected-bugs)
