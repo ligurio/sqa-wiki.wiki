@@ -13,7 +13,6 @@
 - Courses
   - [English](courses-in-english)
   - [Russian](courses-in-russian)
-- [Workshops](Workshops)
 - [Learning Tools](learning-tools)
 - [Bugs And Learned Lessons](bugs-and-learned-lessons)
 
