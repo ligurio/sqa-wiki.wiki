@@ -27,6 +27,7 @@
 
 #### Software Testing
 
+* [Introduction to Software Testing](https://cs.gmu.edu/~offutt/softwaretest/) - Paul Ammann and Jeff Offutt
 * [Black Box Software Testing course](http://www.testingeducation.org/BBST/) - Cem Kaner, J.D. Ph.D.
 * [Software Testing](http://nptel.ac.in/courses/106105150/)
 * [Embedded Software Testing](http://nptel.ac.in/courses/117106112/)
