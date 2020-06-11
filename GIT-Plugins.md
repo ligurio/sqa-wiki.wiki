@@ -1,5 +1,3 @@
-## GIT Plugins
-
 - [git-open](https://github.com/paulirish/git-open) - type `git open` to open the GitHub page or website for a repository in your browser.
 - [git-extras](https://github.com/tj/git-extras/blob/master/Commands.md)
 - [GitHub Issues on the command line. Use your $EDITOR, not your browser.](https://github.com/stephencelis/ghi)
