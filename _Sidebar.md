@@ -1,8 +1,6 @@
 [[https://raw.githubusercontent.com/ligurio/awesome-software-quality/master/sqaunderhood-logo.svg|alt="SQA underhood"]]
 
 **Learning**
-- [Cheatsheets](cheatsheets)
-
 - Books:
   - [English](books-in-english)
   - [Russian](books-in-russian)
@@ -11,6 +9,7 @@
   - [Russian](courses-in-russian)
 - [Learning Tools](learning-tools)
 - [Bugs And Learned Lessons](bugs-and-learned-lessons)
+- [Cheatsheets](cheatsheets)
 
 **Tools and Services**
 - [Quality Assurance Tools](Tools)
