@@ -21,6 +21,8 @@
 - [Services For Practice In Software Testing](Services-For-Practice-In-Software-Testing)
 - [GIT Plugins](git-plugins)
 - [Test Infrastructure](Test-Infrastructure)
+- [Testcase Minimization](testcase-minimization)
+- [Program Checkpointing](program-checkpointing)
 
 **Media**
 - [Podcasts](Podcasts)
