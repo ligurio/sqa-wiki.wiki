@@ -19,6 +19,7 @@
 - [Conformance Test Suites](conformance-test-suites)
 - [Projects With Injected Bugs](Projects-with-injected-bugs)
 - [Services For Practice In Software Testing](Services-For-Practice-In-Software-Testing)
+- [GIT Plugins](git-plugins)
 
 **Media**
 - [Podcasts](Podcasts)
