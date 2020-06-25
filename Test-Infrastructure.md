@@ -1,4 +1,4 @@
-# Provisioning
+# Test Environment Provisioning
 
 - [Pixie](https://github.com/google/netboot/blob/master/pixiecore/README.booting.md)
 - [Waitron](https://github.com/jhaals/waitron) (see https://jhaals.se/2015/11/14/replacing-foreman-with-waitron.html)
@@ -12,7 +12,7 @@
 - [Stamper](https://github.com/jetbrains-infra/stamper)
 - [cloud-init](https://cloudinit.readthedocs.io/en/latest/)
 
-# Управление питанием
+# Power Management
 
 - [pdudaemon](https://github.com/pdudaemon/pdudaemon)
 
@@ -28,7 +28,7 @@
 | [Codespeed](https://github.com/tobami/codespeed)  | Python Community | [Demo](http://speed.pypy.org/)
 | [JMeter-Control-Center](https://github.com/innogames/JMeter-Control-Center) | |
 
-# TestCase Management Systems
+# Test Case Management Systems
 
 - [Nitrate](https://github.com/Nitrate/Nitrate)
 - [testcasedb](https://github.com/msjit/testcasedb)
@@ -36,7 +36,7 @@
 - [Kiwi TCMS](http://kiwitcms.org/features/)
 - [testicase](https://github.com/ligurio/snippets/tree/master/testicase)
 
-# Test Results Management
+# Test Results Systems
 
 | Tool          | Known users  | Resources   |
 |-----------------|:-------------------:|:-------------------:|
@@ -65,8 +65,6 @@
 * https://github.com/gabrielcsapo/lcov-server
 * https://github.com/tuvistavie/opencov
 * https://github.com/ddunbar/zcov
-* https://coveralls.io/
-* https://codecov.io/
 * https://github.com/Telmo/thong
 * https://www.sonarqube.org/
 * [coverage-report-server.py](https://github.com/llvm-mirror/llvm/blob/master/tools/sancov/coverage-report-server.py)
@@ -97,10 +95,9 @@
 - http://ericsink.com/entries/dbts_fossil.html
 - https://blog.liw.fi/posts/distributed-bug-tracking/
 - https://www.youtube.com/watch?v=ysgMlGHtDMo
-
-В основном реализации основаны на попытках сделать баг-трекинг поверх существующей основы: Fossil SCM - sqlite, Artemis - Maildir, VCS and so on.
-
-Попытка обсуждения и стандартизации https://dist-bugs.branchable.com/
+- Fossil SCM - sqlite
+- Artemis
+- https://dist-bugs.branchable.com/
 
 Tools:
 
