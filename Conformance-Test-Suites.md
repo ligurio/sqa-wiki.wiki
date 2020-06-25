@@ -63,5 +63,5 @@ Conformance testing is an element of conformity assessment, and also known as co
 | [Robots Exclusion Protocol](https://tools.ietf.org/html/draft-rep-wg-topic-00) | [hypothesis-grammars](https://github.com/ligurio/hypothesis-grammars)
 | TAP 13        | [hypothesis-grammars](https://github.com/ligurio/hypothesis-grammars)
 | [YAML](https://yaml.org/start.html) | [hypothesis-grammars](https://github.com/ligurio/hypothesis-grammars)
-| [YAML](https://yaml.org/start.html) | [yaml-test-suite](https://github.com/yaml/yaml-test-suite) )
+| [YAML](https://yaml.org/start.html) | [yaml-test-suite](https://github.com/yaml/yaml-test-suite)
 | RFC 8259: The JavaScript Object Notation (JSON) Data Interchange Format | https://github.com/nst/JSONTestSuite
