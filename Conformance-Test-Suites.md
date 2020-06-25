@@ -7,7 +7,7 @@ Conformance testing is an element of conformity assessment, and also known as co
 | SQL           | [sqllogictest](https://www.sqlite.org/sqllogictest/doc/trunk/about.wiki)  |
 | SQL           | [sqltest](https://github.com/elliotchance/sqltest) |
 | SQL           | https://www.itl.nist.gov/div897/ctg/sql_form.htm |
-| SQL           | [Hypothesis](https://hypothesis.works/) and [grammar](https://github.com/ligurio/grammars) |
+| SQL           | [hypothesis-grammars](https://github.com/ligurio/hypothesis-grammars) |
 | QUIC: A UDP-Based Multiplexed and Secure Transport | https://github.com/QUIC-Tracker/quic-tracker |
 | Web           | [ACID](https://www.acidtests.org/) |
 | HTML 5        | https://html5test.com/        |
@@ -55,13 +55,13 @@ Conformance testing is an element of conformity assessment, and also known as co
 | IEEE 754      | [Floating-Point Arithmetic Test Programs](https://www.vinc17.net/research/fptest.en.html) |
 | IEEE 754      | [fpgen](https://www.research.ibm.com/haifa/projects/verification/fpgen/) |
 | Zoned Device ATA Command Set (ZAC) | https://zonedstorage.io/tests/zbc-tests/ |
-| RFC 1738      | [Hypothesis](https://hypothesis.works/) and [grammar](https://github.com/ligurio/grammars)
-| RFC 2396      | [Hypothesis](https://hypothesis.works/) and [grammar](https://github.com/ligurio/grammars)
-| RFC 2397      | [Hypothesis](https://hypothesis.works/) and [grammar](https://github.com/ligurio/grammars)
-| RFC 5545      | [Hypothesis](https://hypothesis.works/) and [grammar](https://github.com/ligurio/grammars)
-| RFC 822       | [Hypothesis](https://hypothesis.works/) and [grammar](https://github.com/ligurio/grammars)
-| [Robots Exclusion Protocol](https://tools.ietf.org/html/draft-rep-wg-topic-00) | [Hypothesis](https://hypothesis.works/) and [grammar](https://github.com/ligurio/grammars)
-| TAP 13        | [Hypothesis](https://hypothesis.works/) and [grammar](https://github.com/ligurio/grammars)
-| [YAML](https://yaml.org/start.html) | [Hypothesis](https://hypothesis.works/) and [grammar](https://github.com/ligurio/grammars)
+| RFC 1738      | [hypothesis-grammars](https://github.com/ligurio/hypothesis-grammars)
+| RFC 2396      | [hypothesis-grammars](https://github.com/ligurio/hypothesis-grammars)
+| RFC 2397      | [hypothesis-grammars](https://github.com/ligurio/hypothesis-grammars)
+| RFC 5545      | [hypothesis-grammars](https://github.com/ligurio/hypothesis-grammars)
+| RFC 822       | [hypothesis-grammars](https://github.com/ligurio/hypothesis-grammars)
+| [Robots Exclusion Protocol](https://tools.ietf.org/html/draft-rep-wg-topic-00) | [hypothesis-grammars](https://github.com/ligurio/hypothesis-grammars)
+| TAP 13        | [hypothesis-grammars](https://github.com/ligurio/hypothesis-grammars)
+| [YAML](https://yaml.org/start.html) | [hypothesis-grammars](https://github.com/ligurio/hypothesis-grammars)
 | [YAML](https://yaml.org/start.html) | [yaml-test-suite](https://github.com/yaml/yaml-test-suite) )
 | RFC 8259: The JavaScript Object Notation (JSON) Data Interchange Format | https://github.com/nst/JSONTestSuite
