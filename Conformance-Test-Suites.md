@@ -5,6 +5,8 @@ Conformance testing is an element of conformity assessment, and also known as co
 | WebCL         | https://github.com/KhronosGroup/WebCL-conformance |
 | WebRTC        | https://webrtc.org/testing/conformance/ |
 | SQL           | [sqllogictest](https://www.sqlite.org/sqllogictest/doc/trunk/about.wiki)  |
+| SQL           | [sqlancer](https://github.com/sqlancer/sqlancer) |
+| SQL           | [go-sqlancer](https://github.com/chaos-mesh/go-sqlancer) |
 | SQL           | [sqltest](https://github.com/elliotchance/sqltest) |
 | SQL           | https://www.itl.nist.gov/div897/ctg/sql_form.htm |
 | SQL           | [hypothesis-grammars](https://github.com/ligurio/hypothesis-grammars) |
