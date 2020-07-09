@@ -12,12 +12,12 @@
 - [Cheatsheets](cheatsheets)
 
 **Tools and Services**
+- [Duplicate Bug Reports Detection](Duplicate-Bug-Reports-Detection)
 - [Quality Assurance Tools](Tools)
 - [Features Of A Popular Test Runners](Features-of-a-popular-test-runners)
 - [Testing-As-A-Service](Testing-As-A-Service)
 - [Conformance Test Suites](conformance-test-suites)
 - [Projects With Injected Bugs](Projects-with-injected-bugs)
-- [Services For Practice In Software Testing](Services-For-Practice-In-Software-Testing)
 - [GIT Plugins](git-plugins)
 - [Test Infrastructure](Test-Infrastructure)
 - [Testcase Minimization](testcase-minimization)
