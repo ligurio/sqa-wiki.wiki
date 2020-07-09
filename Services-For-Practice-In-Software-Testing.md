@@ -12,6 +12,7 @@
 
 ### Functional Testing
 
+- https://xndev.com/palindrome/
 - http://demo.guru99.com/
 - http://automationpractice.com/
 - http://demowebshop.tricentis.com/ - Demo Web Shop
