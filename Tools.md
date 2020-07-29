@@ -143,6 +143,8 @@ Also:
 
 - `C/C++` Austin https://github.com/kiranlak/austin-sbst ([Paper](http://www0.cs.ucl.ac.uk/staff/K.Lakhotia/docs/ist12.pdf))
 - `C/C++` CAVM https://bitbucket.org/teamcoinse/cavm/src/master/
+- `Python` https://pypi.org/project/covgen/
+- `Python` https://github.com/agb94/wakanda
 
 ## Concolic Testing
 
