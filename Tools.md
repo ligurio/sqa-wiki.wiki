@@ -101,6 +101,7 @@ Also:
 
 ## Fuzzing
 
+* https://github.com/MattPD/cpplinks/blob/master/testing.fuzzing.md
 * [pythonfuzz](https://github.com/fuzzitdev/pythonfuzz)
 * csmith
 * afl
