@@ -26,3 +26,4 @@
   - [Awesome test automation frameworks, tools, libraries, and software for different programming languages](https://github.com/atinfo/awesome-test-automation)
   - [Awesome Testing Courses](https://github.com/upgundecha/awesome-testing-courses)
   - [Program Analysis](https://gist.github.com/MattPD/00573ee14bf85ccac6bed3c0678ddbef)
+  - [Awesome TLA+](https://github.com/lemmy/awesome-tlaplus)
