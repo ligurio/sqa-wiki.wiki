@@ -25,7 +25,7 @@
     - [Swift Mobile Path](https://testautomationu.applitools.com/learningpaths.html?id=mobile-swift-path)
     - [Codeless Path](https://testautomationu.applitools.com/learningpaths.html?id=codeless-path)
 
-#### Software Testing
+#### Functional Testing
 
 * [Introduction to Software Testing](https://cs.gmu.edu/~offutt/softwaretest/) - Paul Ammann and Jeff Offutt
 * [Black Box Software Testing course](http://www.testingeducation.org/BBST/) - Cem Kaner, J.D. Ph.D.
@@ -48,6 +48,7 @@
 * [Selenium WebDriver Course](https://thefriendlytester.co.uk/selenium/course/)
 * [Software Testing](https://www.youtube.com/playlist?list=PL-_cKNuVAYAWZGuyAFu8TC9I41aJ3nHIf) - Mauro Pezz
 * [CS453 Automated Software Testing, Spring 2020](https://coinse.io/teaching/2020/cs453/)
+* [Functional Programming and Property-Based Testing](http://janmidtgaard.dk/quickcheck/)
 
 #### Fuzz testing
 
