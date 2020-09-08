@@ -69,3 +69,4 @@ Conformance testing is an element of conformity assessment, and also known as co
 | [TOML](https://toml.io/) | [toml-test](https://github.com/BurntSushi/toml-test)
 | RFC 8259: The JavaScript Object Notation (JSON) Data Interchange Format | https://github.com/nst/JSONTestSuite
 | Markdown      | [mdtest](https://github.com/michelf/mdtest), [MarkdownTest](https://github.com/jgm/peg-markdown/tree/master/MarkdownTest_1.0.3/Tests) |
+| S3            | [S3 compatibility tests](https://github.com/ceph/s3-tests)
