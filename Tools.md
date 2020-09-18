@@ -94,11 +94,6 @@ Also:
 - [https://en.wikipedia.org/wiki/QuickCheck](https://en.wikipedia.org/wiki/QuickCheck)
 - [https://gist.github.com/npryce/4147916](https://gist.github.com/npryce/4147916)
 
-## Symbolic Execution
-
-- `C/C++` KLEE https://klee.github.io/
-- See https://en.wikipedia.org/wiki/Symbolic_execution
-
 ## Fuzzing
 
 * https://github.com/MattPD/cpplinks/blob/master/testing.fuzzing.md
@@ -151,6 +146,9 @@ Also:
 
 - `Python` DeepConcolic https://github.com/TrustAI/DeepConcolic
 - `C/C++` CREST https://www.burn.im/crest/
+- `C/C++` KLEE https://klee.github.io/
+- `Go` https://github.com/DieracDelta/DuckeeGO
+- See https://en.wikipedia.org/wiki/Symbolic_execution
 
 ## Test Results
 
