@@ -60,6 +60,7 @@
 
 # Code coverage tools
 
+* Compare Coverage https://github.com/zachriggle/covpare
 * coverage of patch - dgcov ([source](http://bazaar.launchpad.net/~maria-captains/mariadb-tools/trunk/annotate/head%3A/dgcov.pl))
 * [coverage2sql](https://git.openstack.org/cgit/openstack/coverage2sql/)
 * https://github.com/gabrielcsapo/lcov-server
