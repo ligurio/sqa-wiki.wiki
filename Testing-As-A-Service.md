@@ -56,6 +56,7 @@
 
 ## Fuzzing Testing
 
+- [Microsoft OneFuzz](https://github.com/microsoft/onefuzz)
 - [Microsoft Security Risk Detection](https://www.microsoft.com/en-us/security-risk-detection/)
 - [Code Intelligence](https://www.code-intelligence.com/technology.html)
 - [fuzzit.dev](https://fuzzit.dev/) - Fuzzing as a service platform that fuzzes your code continuously to find bugs and vulnerabilities before the bad guys do.
