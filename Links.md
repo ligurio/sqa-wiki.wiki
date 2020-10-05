@@ -13,7 +13,6 @@
   - [Visual regression testing](https://github.com/mojoaxel/awesome-regression-testing)
   - [UI Automation Tools](https://github.com/pywinauto/pywinauto/wiki/UI-Automation-tools-ratings)
   - [List of verification and synthesis tools](https://github.com/johnyf/tool_lists/blob/master/verification_synthesis.md)
-  - [Testing of distributed systems](https://github.com/asatarin/testing-distributed-systems)
   - [SecLists](https://github.com/danielmiessler/SecLists) - collection of multiple types of lists used during 
  security assessments, collected in one place.
   - [Awesome Falsehood](https://github.com/kdeldycke/awesome-falsehood)
