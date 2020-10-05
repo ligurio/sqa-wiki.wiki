@@ -10,16 +10,11 @@
   - [Symbolic execution](https://github.com/ksluckow/awesome-symbolic-execution)
   - [History of symbolic execution](https://github.com/enzet/symbolic-execution)
   - [awesome-provable](https://github.com/awesomo4000/awesome-provable)
-  - [Visual regression testing](https://github.com/mojoaxel/awesome-regression-testing)
-  - [UI Automation Tools](https://github.com/pywinauto/pywinauto/wiki/UI-Automation-tools-ratings)
   - [List of verification and synthesis tools](https://github.com/johnyf/tool_lists/blob/master/verification_synthesis.md)
   - [SecLists](https://github.com/danielmiessler/SecLists) - collection of multiple types of lists used during 
  security assessments, collected in one place.
   - [Awesome Falsehood](https://github.com/kdeldycke/awesome-falsehood)
-  - [Awesome Appium](https://github.com/SrinivasanTarget/awesome-appium#readme)
-  - [Awesome AutoIt](https://github.com/J2TEAM/awesome-AutoIt)
   - [Awesome Coq](https://github.com/uhub/awesome-coq)
-  - [Awesome Selenium](https://github.com/christian-bromann/awesome-selenium)
   - [Awesome Tsung](https://github.com/aliesbelik/awesome-tsung)
   - [Awesome JMeter](https://github.com/aliesbelik/awesome-jmeter)
   - [Awesome test automation frameworks, tools, libraries, and software for different programming languages](https://github.com/atinfo/awesome-test-automation)
