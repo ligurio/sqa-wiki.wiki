@@ -1,4 +1,12 @@
-Как выбрать инструмент для автоматизации тестирования UI.
+### References
+
+- [UI Automation tools ratings](https://github.com/pywinauto/pywinauto/wiki/UI-Automation-tools-ratings)
+- [Awesome Visual Regression Testing](https://github.com/mojoaxel/awesome-regression-testing)
+- [Awesome Appium](https://github.com/SrinivasanTarget/awesome-appium)
+- [Awesome AutoIt](https://github.com/J2TEAM/awesome-AutoIt)
+- [Awesome Selenium](https://github.com/christian-bromann/awesome-selenium)
+
+### Как выбрать инструмент для автоматизации тестирования UI.
 
 Основные подходы к автоматизации UI (см. еще плюсы и минусы в самом низу):
 
