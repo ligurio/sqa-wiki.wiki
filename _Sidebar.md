@@ -17,11 +17,16 @@
 - [Features Of A Popular Test Runners](Features-of-a-popular-test-runners)
 - [Testing-As-A-Service](Testing-As-A-Service)
 - [Conformance Test Suites](conformance-test-suites)
-- [GIT Plugins](git-plugins)
 - [Test Infrastructure](Test-Infrastructure)
 - [Testcase Minimization](testcase-minimization)
 - [Program Checkpointing](program-checkpointing)
 - [TTCN-3](TTCN-3)
+- [GIT Plugins](git-plugins)
+
+**Testing of ...**
+- [Distributed Systems](Testing-Distributed-Systems)
+- [UI](UI-Testing)
+- [Operating Systems](OS-Testing)
 
 **Datasets**
 - [BugRepo](https://github.com/logpai/bugrepo)
