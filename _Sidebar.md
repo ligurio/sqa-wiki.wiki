@@ -32,6 +32,7 @@
 - [BugRepo](https://github.com/logpai/bugrepo)
 - [Source code with injected Bugs](Projects-with-injected-bugs)
 - [Historical test results](https://github.com/shaman-scheduler/atcs-data)
+- [iDFlakies: Flaky Test Dataset](https://sites.google.com/view/flakytestdataset)
 
 **Community**
 - [Chats](Chats)
