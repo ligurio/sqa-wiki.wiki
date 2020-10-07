@@ -28,6 +28,7 @@
 
 #### Формальная верификация ПО
 
+* [Lectures in MIPT: intro to engineering software using model-checking](https://github.com/vasil-sd/engineering-sw-hw-model-checking-letures)
 * [Верификация программ на моделях](https://www.youtube.com/user/ksavenkov/playlists)
 * [Верификация параллельных и распределенных программных систем](https://www.lektorium.tv/course/22862?id=22862) ([Youtube](https://www.youtube.com/playlist?list=PL-_cKNuVAYAUw3pNeradNr8zwOXKQ1IZA) - Юрий Карпов
 * [Формальные методы обеспечения качества ПО](http://kspt.icc.spbstu.ru/2010/course/quality)
