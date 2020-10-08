@@ -70,3 +70,4 @@ Conformance testing is an element of conformity assessment, and also known as co
 | RFC 8259: The JavaScript Object Notation (JSON) Data Interchange Format | https://github.com/nst/JSONTestSuite
 | Markdown      | [mdtest](https://github.com/michelf/mdtest), [MarkdownTest](https://github.com/jgm/peg-markdown/tree/master/MarkdownTest_1.0.3/Tests) |
 | S3            | [S3 compatibility tests](https://github.com/ceph/s3-tests)
+| [OPDS (Open Publication Distribution System)](https://specs.opds.io/) | [OPDS Test Catalog](http://feedbooks.github.io/opds-test-catalog/)
