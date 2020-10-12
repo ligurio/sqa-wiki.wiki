@@ -10,3 +10,5 @@
 - [Weak Consistency: A Generalized Theory and Optimistic Implementations for Distributed Transactions](http://pmg.csail.mit.edu/papers/adya-phd.pdf)
 - Knossos Research https://github.com/jepsen-io/knossos/tree/master/research
 - [Elle: Inferring Isolation Anomalies from Experimental Observations](https://github.com/jepsen-io/elle/raw/master/paper/elle.pdf)
+- [Linearizability versus Serializability](http://www.bailis.org/blog/linearizability-versus-serializability)
+- [A Critique of ANSI SQL Isolation Levels](http://arxiv.org/pdf/cs/0701157.pdf) ([notes](https://blog.acolyer.org/2016/02/24/a-critique-of-ansi-sql-isolation-levels/))
