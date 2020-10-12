@@ -39,3 +39,4 @@
 * [Формальная спецификация и верификация программ](https://www.youtube.com/playlist?list=PLk5aZ4JAk_ZO32dammZRXxnSGhUSjOJzZ) ([практикум](http://mfsp.cmc.msu.ru/w/wp-content/uploads/2015/07/Deductive-Verification-Practicum.pdf))
 * [Введение в язык формальной верификации Coq](https://compsciclub.ru/courses/intro-to-coq/2019-autumn/about/) - Антон Трунов
 * [Введение в верификацию программ](https://www.youtube.com/playlist?list=PLQ-XJe6nVU5BwX1gV80aDhwW0Jt3tipIY) - Антон Трунов (спецкурс для МФТИ)
+* MIPT 2020 Инженерный подход к разработке ПО: [Лекции](https://github.com/vasil-sd/engineering-sw-hw-model-checking-letures), [Видео](https://www.youtube.com/playlist?list=PLUWxg0t04t1dxOl2Na9WWotLnTuz-AO3Q) - Васил Дядов
