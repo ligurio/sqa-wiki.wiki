@@ -121,6 +121,7 @@
 * mCRL2 [System Validation (2): Model process behaviour](https://www.coursera.org/learn/system-validation-behavior)
 * mCRL2 [System Validation (3): Requirements by modal formulas](https://www.coursera.org/learn/system-validation-modal-formulas)
 * mCRL2 [System Validation (4): Modelling Software, Protocols, and other behaviour](https://www.coursera.org/learn/system-validation-software-protocols)
+* Alloy, Spark, TLA+ [Formal Methods in Software Development](https://www.cse.msu.edu/~cse814/)
 * TLA+ [The TLA+ Video Course](http://lamport.azurewebsites.net/video/videos.html)
 * TLA+ [Dr. TLA+ Series](https://github.com/tlaplus/DrTLAPlus)
 * TLA+ [SUNY Buffalo: CSE 4/586 Distributed Systems](https://cse.buffalo.edu/~demirbas/course.pdf)  ([Notes](http://muratbuffalo.blogspot.com/2015/01/my-experience-with-using-tla-in.html))
