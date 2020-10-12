@@ -19,3 +19,4 @@
 
 * [Верификация программ методом Model Checking](http://intsys.msu.ru/staff/mironov/modelchk.pdf) - А.М.Миронов
 * [Практикум по математической логике. Coq.](http://www.mi.ras.ru/~sk/lehre/coq/coq_pract.pdf)
+* [Введение в верификацию автоматных программ на основе метода Model checking](http://is.ifmo.ru/download/modelchecking.pdf) - С.Э. Вельдер, А.А. Шалыто
