@@ -3,3 +3,10 @@
 - [Awesome Distributed Systems](https://github.com/theanalyst/awesome-distributed-systems)
 - [Testing of distributed systems](https://github.com/asatarin/testing-distributed-systems)
 - [An introduction to distributed systems](https://github.com/aphyr/distsys-class)
+
+### Safety of distributed databases, queues, consensus systems, etc. 
+
+- [Generalized Isolation Level Definitions](http://pmg.csail.mit.edu/papers/icde00.pdf)
+- [Weak Consistency: A Generalized Theory and Optimistic Implementations for Distributed Transactions](http://pmg.csail.mit.edu/papers/adya-phd.pdf)
+- Knossos Research https://github.com/jepsen-io/knossos/tree/master/research
+- [Elle: Inferring Isolation Anomalies from Experimental Observations](https://github.com/jepsen-io/elle/raw/master/paper/elle.pdf)
