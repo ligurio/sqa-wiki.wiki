@@ -22,6 +22,7 @@
 - [Program Checkpointing](program-checkpointing)
 - [TTCN-3](TTCN-3)
 - [GIT Plugins](git-plugins)
+- [Continuous Integration services](https://github.com/ligurio/awesome-ci)
 
 **Testing of ...**
 - [Distributed Systems](Testing-Distributed-Systems)
