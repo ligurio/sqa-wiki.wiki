@@ -1,9 +1,3 @@
-### References
-
-- [Awesome Distributed Systems](https://github.com/theanalyst/awesome-distributed-systems)
-- [Testing of distributed systems](https://github.com/asatarin/testing-distributed-systems)
-- [An introduction to distributed systems](https://github.com/aphyr/distsys-class)
-
 ### Safety of distributed databases, queues, consensus systems, etc. 
 
 - [Generalized Isolation Level Definitions](http://pmg.csail.mit.edu/papers/icde00.pdf)
@@ -24,3 +18,9 @@
 - `Clojure` [fast-jepsen](https://github.com/rystsov/fast-jepsen)
 - [Line-up: a complete and automatic linearizability checker](https://www.microsoft.com/en-us/research/publication/line-up-a-complete-and-automatic-linearizability-checker/)
 - `SPIN` [SPIN as a Linearizability Checker under Weak Memory Models](https://link.springer.com/chapter/10.1007/978-3-319-03077-7_21)
+
+### Collections of papers and articles about distributed systems
+
+- [Awesome Distributed Systems](https://github.com/theanalyst/awesome-distributed-systems)
+- [Testing of distributed systems](https://github.com/asatarin/testing-distributed-systems)
+- [An introduction to distributed systems](https://github.com/aphyr/distsys-class)
