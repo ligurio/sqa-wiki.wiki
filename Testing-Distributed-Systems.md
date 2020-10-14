@@ -12,3 +12,15 @@
 - [Elle: Inferring Isolation Anomalies from Experimental Observations](https://github.com/jepsen-io/elle/raw/master/paper/elle.pdf)
 - [Linearizability versus Serializability](http://www.bailis.org/blog/linearizability-versus-serializability)
 - [A Critique of ANSI SQL Isolation Levels](http://arxiv.org/pdf/cs/0701157.pdf) ([notes](https://blog.acolyer.org/2016/02/24/a-critique-of-ansi-sql-isolation-levels/))
+- [Testing for Linearizability](http://www.cs.ox.ac.uk/people/gavin.lowe/LinearizabiltyTesting/paper.pdf) - Gavin Lowe
+
+### Linearizability checkers
+
+- `C++` [Linearizability checker](https://github.com/ahorn/linearizability-checker)
+- `Java` [WatCA](https://github.com/wgolab/WatCA)
+- `Scala` [conver](https://github.com/pviotti/conver/)
+- `Clojure` [Knossos](https://github.com/jepsen-io/knossos)
+- `Clojure` [Elle](https://github.com/jepsen-io/elle)
+- `Clojure` [fast-jepsen](https://github.com/rystsov/fast-jepsen)
+- [Line-up: a complete and automatic linearizability checker](https://www.microsoft.com/en-us/research/publication/line-up-a-complete-and-automatic-linearizability-checker/)
+- `SPIN` [SPIN as a Linearizability Checker under Weak Memory Models](https://link.springer.com/chapter/10.1007/978-3-319-03077-7_21)
