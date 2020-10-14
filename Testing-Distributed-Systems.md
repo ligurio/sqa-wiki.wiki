@@ -10,6 +10,8 @@
 
 ### Linearizability checkers
 
+Linearizability checking based on pseudocode from [Lu et al., SOSP '15](http://sigops.org/s/conferences/sosp/2015/current/2015-Monterey/printable/240-lu.pdf), and checking of consistency semantics describing causality and monotonicity of operations within and across sessions (e.g., monotonic writes, monotonic reads, sequential consistency, regular semantics, causal consistency --- [survey](https://arxiv.org/abs/1512.00168) provides an overview of all these consistency semantics).
+
 - `C++` [Linearizability checker](https://github.com/ahorn/linearizability-checker)
 - `Java` [WatCA](https://github.com/wgolab/WatCA)
 - `Scala` [conver](https://github.com/pviotti/conver/)
