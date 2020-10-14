@@ -7,6 +7,7 @@
 - [Linearizability versus Serializability](http://www.bailis.org/blog/linearizability-versus-serializability)
 - [A Critique of ANSI SQL Isolation Levels](http://arxiv.org/pdf/cs/0701157.pdf) ([notes](https://blog.acolyer.org/2016/02/24/a-critique-of-ansi-sql-isolation-levels/))
 - [Testing for Linearizability](http://www.cs.ox.ac.uk/people/gavin.lowe/LinearizabiltyTesting/paper.pdf) - Gavin Lowe
+- [Principles of Eventual Consistency](https://www.microsoft.com/en-us/research/publication/principles-of-eventual-consistency/)
 
 ### Linearizability checkers
 
