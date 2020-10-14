@@ -14,7 +14,7 @@ Linearizability checking based on pseudocode from [Lu et al., SOSP '15](http://s
 
 - `C++` [Linearizability checker](https://github.com/ahorn/linearizability-checker)
 - `Java` [WatCA](https://github.com/wgolab/WatCA)
-- `Scala` [conver](https://github.com/pviotti/conver/)
+- `Scala` [conver](https://github.com/pviotti/conver/) ([Paper](https://www.info.ucl.ac.be/~pvr/papoc-2016-viotti-cr.pdf), [Slides](https://github.com/jepsen-io/knossos/blob/master/research/papoc_viotti.pdf))
 - `Clojure` [Knossos](https://github.com/jepsen-io/knossos)
 - `Clojure` [Elle](https://github.com/jepsen-io/elle)
 - `Clojure` [fast-jepsen](https://github.com/rystsov/fast-jepsen)
