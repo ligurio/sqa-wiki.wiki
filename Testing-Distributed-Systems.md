@@ -22,6 +22,8 @@ Linearizability checking based on pseudocode from [Lu et al., SOSP '15](http://s
 - `Clojure` [fast-jepsen](https://github.com/rystsov/fast-jepsen)
 - [Line-up: a complete and automatic linearizability checker](https://www.microsoft.com/en-us/research/publication/line-up-a-complete-and-automatic-linearizability-checker/)
 - `SPIN` [SPIN as a Linearizability Checker under Weak Memory Models](https://link.springer.com/chapter/10.1007/978-3-319-03077-7_21)
+- `Go` https://github.com/pingcap/tipocket/tree/master/pkg/elle
+- `Go` [porcupine](https://github.com/anishathalye/porcupine)
 
 ### Collections of papers and articles about distributed systems
 
