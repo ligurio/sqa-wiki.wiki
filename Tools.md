@@ -1,5 +1,6 @@
 ## Static Analysis
 
+* [GenMC](https://github.com/MPI-SWS/genmc) - is a stateless model checker for C programs that works on the level of LLVM Intermediate Representation.
 * [CBMC](http://www.cprover.org/cbmc/) - bounded model-checker for C programs, user-defined assertions, standard assertions, several coverage metric analyses
 * [clang-tidy](http://clang.llvm.org/extra/clang-tidy/) - clang static analyser
 * [CMetrics](https://github.com/MetricsGrimoire/CMetrics) - Measures size and complexity for C files
