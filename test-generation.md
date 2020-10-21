@@ -74,6 +74,7 @@
 - `C/C++` KLEE https://klee.github.io/
 - `Go` https://github.com/DieracDelta/DuckeeGO
 - See https://en.wikipedia.org/wiki/Symbolic_execution
+- See https://github.com/ksluckow/awesome-symbolic-execution
 
 ## Grammar Testing
 
