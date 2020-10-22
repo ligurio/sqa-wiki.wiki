@@ -20,7 +20,7 @@ Linearizability checking based on pseudocode from [Lu et al., SOSP '15](http://s
 - `Scala` [conver](https://github.com/pviotti/conver/) ([Paper](https://www.info.ucl.ac.be/~pvr/papoc-2016-viotti-cr.pdf), [Slides](https://github.com/jepsen-io/knossos/blob/master/research/papoc_viotti.pdf))
 - `Clojure` [Knossos](https://github.com/jepsen-io/knossos)
 - `Clojure` [Elle](https://github.com/jepsen-io/elle)
-- `Clojure` [fast-jepsen](https://github.com/rystsov/fast-jepsen)
+- `Clojure` [fast-jepsen](https://github.com/rystsov/fast-jepsen/blob/master/jepsen/src/src/mongo_http/fchecker.clj)
 - [Line-up: a complete and automatic linearizability checker](https://www.microsoft.com/en-us/research/publication/line-up-a-complete-and-automatic-linearizability-checker/)
 - `SPIN` [SPIN as a Linearizability Checker under Weak Memory Models](https://link.springer.com/chapter/10.1007/978-3-319-03077-7_21)
 - `Go` https://github.com/pingcap/tipocket/tree/master/pkg/elle
