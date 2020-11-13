@@ -1,4 +1,3 @@
-
 ## Измерение latency для пользовательских продуктов
 
 **Мышь**
@@ -8,7 +7,7 @@
 
 **Клавиатура**
 
-- [Typing with pleasure](https://pavelfatin.com/typing-with-pleasure/), [перевод](Печатать с удовольствием)
+- [Typing with pleasure](https://pavelfatin.com/typing-with-pleasure/)
 - https://danluu.com/input-lag/
 - https://pavelfatin.com/typometer
 - [Latency mitigation strategies (by John Carmack)](https://danluu.com/latency-mitigation/)
