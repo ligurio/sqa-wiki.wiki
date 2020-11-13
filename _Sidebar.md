@@ -31,6 +31,7 @@
 - [Operating Systems](OS-Testing)
 - [Localization](Localization)
 - [UX](UX-Testing)
+- [Machine Learning Models](Machine-Learning-Models)
 
 **Datasets**
 - [BugRepo](https://github.com/logpai/bugrepo)
