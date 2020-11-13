@@ -29,6 +29,8 @@
 - [Distributed Systems](Testing-Distributed-Systems)
 - [UI](UI-Testing)
 - [Operating Systems](OS-Testing)
+- [Localization](Localization)
+- [UX](UX-Testing)
 
 **Datasets**
 - [BugRepo](https://github.com/logpai/bugrepo)
