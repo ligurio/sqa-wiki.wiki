@@ -6,6 +6,17 @@
 - [Awesome AutoIt](https://github.com/J2TEAM/awesome-AutoIt)
 - [Awesome Selenium](https://github.com/christian-bromann/awesome-selenium)
 
+### Инструменты для тестирования GUI
+
+- https://www.ranorex.com/help/latest/interfaces-connectivity/technology-instrumentation/qt-testing/
+- https://pedromateo.github.io/tug_qt_unit_testing_fw/
+- https://pedromateo.github.io/openhmitester/
+- [Comparison of GUI testing tools](https://en.wikipedia.org/wiki/Comparison_of_GUI_testing_tools)
+- Xnee? https://en.wikipedia.org/wiki/Xnee
+- QT Webdriver
+- https://pywinauto.github.io/
+- https://github.com/sibson/vncdotool
+
 ### Как выбрать инструмент для автоматизации тестирования UI.
 
 Основные подходы к автоматизации UI (см. еще плюсы и минусы в самом низу):
