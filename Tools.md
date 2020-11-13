@@ -45,6 +45,25 @@
 
 ## Mutation Testing
 
+- [Mutation Testing: From Theory to Practice](https://repository.uantwerpen.be/docman/irua/479e80/161581.pdf) - Ali Parsai
+
+Table: Reduced-set mutation operators (adapted from Yu-Seung Ma, Jeff Offutt, and Yong-Rae Kwon. MuJava.)
+
+| Operator     | Description    |
+| ------------- |:-------------:| 
+| AOR  | Arithmetic Operator Replacement  |
+| AOD  | Arithmetic Operator Deletion  |
+| AOI   | Arithmetic Operator Insertion  |
+| ROR  | Relational Operator Replacement  |
+| COR  | Conditional Operator Replacement |
+| COD |  Conditional Operator Deletion |
+| COI  |  Conditional Operator Insertion |
+| SOR   |  Shift Operator Replacement |
+| LOR   |  Logical Operator Replacement |
+| LOD  |  Logical Operator Deletion |
+| LOI  |  Logical Operator Insertion |
+| ASR   |  Assignment Operator Replacement |
+
 - [Mull](https://github.com/mull-project/mull)
 - [Frama-C plugin](https://github.com/gpetiot/Frama-C-Mutation/)
 - [mutate_cpp](https://github.com/nlohmann/mutate_cpp)
