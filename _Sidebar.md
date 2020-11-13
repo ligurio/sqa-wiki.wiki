@@ -32,6 +32,7 @@
 - [Localization](Localization)
 - [UX](UX-Testing)
 - [Machine Learning Models](Machine-Learning-Models)
+- [Compilers](Compilers)
 
 **Datasets**
 - [BugRepo](https://github.com/logpai/bugrepo)
