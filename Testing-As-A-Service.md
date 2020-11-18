@@ -5,7 +5,6 @@
 - [checkbot.io](https://www.checkbot.io/) — Browser extension that tests if your website follows 50+ SEO, speed and security best practices. Free tier for smaller websites.
 - [crossbrowsertesting.com](https://crossbrowsertesting.com/) - Manual, Visual, and Selenium Browser Testing in the cloud - free for Open Source
 - [everystep-automation.com](https://www.everystep-automation.com/) — Records and replays all steps made in a web browser and creates scripts.
-- [Gremlin](https://www.gremlin.com/) — Gremlin's Chaos Engineering tools allow you to safely, securely, and simply inject failure into your systems to find weaknesses before they cause customer-facing issues. Gremlin Free provides access to Shutdown and CPU attacks on up to 5 hosts or containers.
 - [gridlastic.com](https://www.gridlastic.com/) — Selenium Grid testing with free plan up to 4 simultaneous selenium nodes/10 grid starts/4,000 test minutes/month
 - [percy.io](https://percy.io/) - Add visual testing to any web app, static site, style guide, or component library. 10 team members, Demo app and unlimited projects, 5,000 snapshots / month.
 - [saucelabs.com](https://saucelabs.com/) — Provides the world's largest automation cloud for testing web and native/hybrid mobile applications. Founded by the original creator of Selenium, Sauce Labs helps companies accelerate software development cycles, improve application quality and deploy with confidence across 450+ browser / OS platforms, including Windows, Linux, iOS, Android & Mac OS X.
@@ -30,6 +29,7 @@
 
 ## Performance and Load Testing
 
+* [Perfvane](https://perfvane.com/docs/), the service to detect performance anomalies in your software projects.
 * [BlazeMeter](http://blazemeter.com/) - A self-service performance & load testing cloud, 100% JMeter-compatible. Easily run tests of 30k, 50k, 80k or more concurrent users, on-demand!
 * [BlazeMeter Sense](https://sense.blazemeter.com/) - performance testing analytics.
 * [Yandex Overload](https://overload.yandex.net/) - a performance analytics service.
@@ -121,11 +121,12 @@
 
 ## Failure as a Service
 
-- https://www.gremlin.com/
+- [Gremlin](https://www.gremlin.com/) — Gremlin's Chaos Engineering tools allow you to safely, securely, and simply inject failure into your systems to find weaknesses before they cause customer-facing issues. Gremlin Free provides access to Shutdown and CPU attacks on up to 5 hosts or containers.
 
 ## Functional Testing
 
-- [Symflower](https://symflower.com/en/features/overview/)
+- [Symflower](https://symflower.com/en/features/overview/) - automatically finds, writes, runs and analyses all relevant unit tests revealing bugs, security issues and performance problems.
+- [HypoFuzz](https://hypofuzz.com/) - putting smart fuzzing into the world's best testing workflow for Python.
 
 ## Formal Verification
 
