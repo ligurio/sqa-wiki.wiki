@@ -9,6 +9,7 @@
 
 ### Learning
 
+- [My First TTCN-3 Project](https://www.spirent.cn/-/media/datasheets/tt/guides/ttworkbench-first-steps-guide.pdf?la=zh-CN&hash=A6B84803F511E4C4606E5F968BDFF04C7801F66E)
 - Course: [Titan TTCN-3 Test Executor](http://eclipse.mirror.garr.it/eclipse/titan/TTCN3_Course_PartII_EclipseLicensed.pdf), [mirror](http://download.eclipse.org/titan/TTCN3\_Course_PartII\_EclipseLicensed.pdf) [TTCN-3 Course]( http://eclipse.mirror.garr.it/eclipse/titan/TTCN3_Course_PartI_EclipseLicensed.pdf) [mirror](http://download.eclipse.org/titan/TTCN3_Course_PartI_EclipseLicensed.pdf)
 - [TTCN-3 Course](http://www.ttcn-3.org/files/TTCN3_P.pdf)
 
