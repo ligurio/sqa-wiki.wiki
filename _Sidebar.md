@@ -44,7 +44,7 @@
 **Community**
 - [Chats](Chats)
 - [Podcasts](Podcasts)
-- [Mailing Lists](lists)
+- [Mailing Lists](Mailing-Lists)
 
 **Links**
 - [Links](Links)
