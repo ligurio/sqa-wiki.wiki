@@ -1,3 +1,5 @@
+Community wiki about performance - https://github.com/qaload/qaload.github.io
+
 ### Tuning 
 
 - https://perf.readthedocs.io/en/latest/system.html#pin-cpu
