@@ -31,6 +31,7 @@
 
 ## Performance and Load Testing
 
+* [Lighthouse](https://developers.google.com/web/tools/lighthouse/) -  is an open-source, automated tool for improving the quality of web pages. You can run it against any web page, public or requiring authentication. It has audits for performance, accessibility, progressive web apps, SEO and more.
 * [Perfvane](https://perfvane.com/docs/), the service to detect performance anomalies in your software projects.
 * [BlazeMeter](http://blazemeter.com/) - A self-service performance & load testing cloud, 100% JMeter-compatible. Easily run tests of 30k, 50k, 80k or more concurrent users, on-demand!
 * [BlazeMeter Sense](https://sense.blazemeter.com/) - performance testing analytics.
