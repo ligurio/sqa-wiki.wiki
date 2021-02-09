@@ -1,4 +1,4 @@
-[[https://raw.githubusercontent.com/ligurio/awesome-software-quality/master/sqaunderhood-logo.svg|alt="SQA underhood"]]
+<img src="https://raw.githubusercontent.com/ligurio/awesome-software-quality/master/sqaunderhood-logo.svg" alt="drawing" style="width:100px;"/>
 
 **Learning**
 - Books:
