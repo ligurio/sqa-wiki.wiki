@@ -6,7 +6,7 @@
 | Device Mapper   | Kernel space       | Disk I/O     | Use Device Mapper's error/flakey/delay/dm-dust devices to return errors/corruption from, or delay/split IO to a synthesized block device (kernel, requires kernel to have been built with device mapper support, appropriate additional device mapper modules (dm-dust is only available on kernel >=5.2) and to have device mapper userspace bits). https://www.kernel.org/doc/Documentation/device-mapper/delay.txt
 | QEMU            | Hardware           | Disk, Memory | `blkdebug` https://github.com/qemu/qemu/blob/master/docs/devel/blkdebug.txt
 | sysrq           | Kernel space       | OS crash     | `echo c > /proc/sysrq-trigger`, https://www.kernel.org/doc/html/latest/admin-guide/sysrq.html
-| BSOD            | Kernel space       | OS crash     | https://docs.microsoft.com/en-us/windows-hardware/drivers/debugger/forcing-a-system-crash-from-the-keyboard
+| BSOD            | Kernel space       | OS crash     | Windows only, https://docs.microsoft.com/en-us/windows-hardware/drivers/debugger/forcing-a-system-crash-from-the-keyboard
 | strace          | Userspace          | POSIX API calls | https://strace.io/
 | libfui          | Userspace (LD_PRELOAD)  | POSIX API calls | Use libfiu to perform fault injection on POSIX API calls, http://blitiri.com.ar/p/libfiu/
 | SystemTap       | Userspace          | POSIX API calls | Using SystemTap to do fault injection (kernel, requires a kernel to have been built with lots of stuff), https://lwn.net/Articles/289932/
