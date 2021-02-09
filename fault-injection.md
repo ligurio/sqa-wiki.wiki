@@ -15,3 +15,6 @@
 | Linux kernel's fault injector | Kernel space |         | Use the Linux kernel's fault injector to inject an error into the underlying block device (kernel, requires kernel to have been built with `FAIL_MAKE_REQUEST`=y).
 | trickle         | Userspace          | Network bandwidth | Bandwidth shaper for Unix-like systems, https://github.com/mariusae/trickle
 | `tc` (Linux), `dummynet` (FreeBSD) | Kernel space | Network bandwidth | https://man7.org/linux/man-pages/man8/tc.8.html, https://www.freebsd.org/cgi/man.cgi?dummynet
+| Linux kernel NVMe fault injection | Kernel space | NVMe | https://www.kernel.org/doc/html/latest/fault-injection/nvme-fault-injection.html
+| Linux kernel notifier fault injection | Kernel space | Kernel events | https://www.kernel.org/doc/html/latest/fault-injection/notifier-error-inject.html
+| Linux kernel fault injection capabilities infrastructure | Kernel space | Memory | https://www.kernel.org/doc/html/latest/fault-injection/fault-injection.html
