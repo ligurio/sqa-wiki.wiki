@@ -47,7 +47,7 @@
 
 ## Static Analysis
 
-- [sonacloud.com](https://sonarcloud.io/) - is the leading product for Continuous Code Quality online, totally free for open-source projects. It supports all major programming languages, including Java, C#, JavaScript, TypeScript, C/C++ and many more.
+- [sonarcloud.com](https://sonarcloud.io/) - is the leading product for Continuous Code Quality online, totally free for open-source projects. It supports all major programming languages, including Java, C#, JavaScript, TypeScript, C/C++ and many more.
 - [coverity.com](https://scan.coverity.com/) - is a free static-analysis cloud-based service for the open source community. The tool analyzes over 3900 open-source projects and is integrated with GitHub and Travis CI. Supported languages: C, C++, C#, Java, JavaScript, PHP, Python, .Net Core, ASP.NET, Objective-C, Go, JSP, Ruby, Swift, Fortran, Scala, VB.NET, ioS, and Typescript. 
 - [kiuwan.com](https://www.kiuwan.com/) - is a software as a service (SaaS) static program analysis multi-technology software for software analytics, quality and security measurement and management. Kiuwan is one of the tools in the Open Web Application Security Project (OWASP) source code analysis tools list.
 - [shellcheck.net](https://www.shellcheck.net/) - finds bugs in your shell scripts.
