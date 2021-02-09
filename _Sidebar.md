@@ -18,12 +18,13 @@
 - [Testing-As-A-Service](Testing-As-A-Service)
 - [Conformance Test Suites](conformance-test-suites)
 - [Test Infrastructure](Test-Infrastructure)
+- [Test Generation](test-generation)
 - [Testcase Minimization](testcase-minimization)
+- [Fault injection](fault-injection)
 - [Program Checkpointing](program-checkpointing)
 - [TTCN-3](TTCN-3)
 - [GIT Plugins](git-plugins)
 - [Continuous Integration services](https://github.com/ligurio/awesome-ci)
-- [Test Generation](test-generation)
 - [Performance](performance)
 
 **Testing of ...**
