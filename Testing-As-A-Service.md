@@ -1,6 +1,9 @@
 ## Web Testing
 
-- [applitools.com](https://applitools.com/) Automating visual software testing
+- [percy.io](https://percy.io) - Visual testing
+ - [rainforestqa.com](https://www.rainforestqa.com/)
+- [testRigo.comr](https://testrigor.com/home) - Create your tests in plain English emulating end-user's way to use your application. 
+- [applitools.com](https://applitools.com/) - Automating visual software testing
 - [browserstack.com](https://www.browserstack.com/) — Manual and automated browser testing, free for Open Source
 - [checkbot.io](https://www.checkbot.io/) — Browser extension that tests if your website follows 50+ SEO, speed and security best practices. Free tier for smaller websites.
 - [crossbrowsertesting.com](https://crossbrowsertesting.com/) - Manual, Visual, and Selenium Browser Testing in the cloud - free for Open Source
@@ -12,7 +15,6 @@
 - [tesults.com](https://www.tesults.com/) — Test results reporting and test case management. Integrates with popular test frameworks. Open Source software developers, individuals, educators, and small teams getting started can request discounted and free offerings beyond basic free project.
 - [Browserstack](http://www.browserstack.com/) - Online tool which allows users to test their website from different browsers. The list of supported browsers includes Google Chrome, Internet Explorer, Opera and Safari. This even includes different browser versions as well including the beta versions as well. With Browserstack, you can test every aspect of your website like flash, CSS, Java and more.
 - [CrossBrowserTesting](https://crossbrowsertesting.com/) Another one cloud platform for automated testing of web applications. Provides a wide range of browsers, systems and more.
-- [TestAnywhere](https://testanywhere.co/) - Test Anywhere is a cloud service that helps test your website or web application continuously and catch bugs in the early stages
 - [Assertible](https://assertible.com/) - Assertible is an API and website testing service for teams and individuals. Create tests for your business logic, run them on a schedule or after deployments, and get alerted of failures as they occur.
 - [Mailosaur](https://mailosaur.com/) - Allows you to automate email testing. Perform end-to-end tests on password reset, email verification and any area where you send email.
 - [testim.io](https://www.testim.io/) - Automated functional testing platform with a GUI for authoring and machine learning based self-maintenance.
@@ -81,33 +83,7 @@
 
 - [Auriga](http://www.auriga.com/)
 - [EPAM](http://epam.com/)
-
-<details><summary>More</summary>
-<p>
-
-- http://sdclabs.com/
-- http://quality-lab.ru/
-- https://exactpro.com/ru
-- http://aerokube.com/
-- http://auto-testing.ru
-- http://www.performance-lab.ru/moscow
-- https://qapl.ru/
-- http://qala.io/
-- https://smartbear.ru/
-- http://getbug.ru/
-- https://sqalab.ru/article/services
-- https://www.alliedtesting.com/
-- http://nimbleresearch.com/
-- контрактная разработка https://www.thirdpin.io/images/slides/ThirdpinLLC_rus.pdf
-- https://parasoft.com/
-- http://www.stefansperling.de/
-- https://www.rainforestqa.com/
-- https://qawerk.com/
-- https://testco.com/
-- https://www.aversan.com/about-us/
-
-</p>
-</details>
+- Luxoft
 
 ## Crowdsource Testing
 
@@ -117,11 +93,11 @@
 - [qamentor.com](https://www.qamentor.com/qa-services/crowdsourced-testing-services/)
 - [testlio.com](http://testlio.com/)
 - [test.io](https://get.test.io/crowdtesting/)
-- [rainforestqa.com](https://www.rainforestqa.com/)
 
 ## Failure as a Service
 
 - [Gremlin](https://www.gremlin.com/) — Gremlin's Chaos Engineering tools allow you to safely, securely, and simply inject failure into your systems to find weaknesses before they cause customer-facing issues. Gremlin Free provides access to Shutdown and CPU attacks on up to 5 hosts or containers.
+- [Amazon Fault Injection Simulator](https://aws.amazon.com/fis/) - chaos engineering as a service
 
 ## Functional Testing
 
