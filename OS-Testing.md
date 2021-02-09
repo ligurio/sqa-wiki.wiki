@@ -10,11 +10,10 @@
 
 |  CPU     | URL              | Price  |
 |----------|:----------------:|-------:|
-| Baikal   | https://baik.al/ | Free 
 | Cavium   | https://www.packet.net/bare-metal/servers/ | 0.07-2$ USD
 | ARM      | https://www.packet.net/bare-metal/servers/ |  -
+| ARM      | https://www.scaleway.com/baremetal-cloud-servers/  | -
 | Power    | https://www.ibm.com/cloud/bare-metal-servers/power | -
-| Scaleway | https://www.scaleway.com/baremetal-cloud-servers/  | -
 | MIPS     | https://cloud.oracle.com/tryit?intcmp=ocom-cloud   | -
 
 Также см. https://github.com/sanxiyn/blog/blob/master/posts/2019-11-12.md
