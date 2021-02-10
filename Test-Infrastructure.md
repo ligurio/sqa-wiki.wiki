@@ -6,7 +6,6 @@
 - [FAI](http://fai-project.org/)
 - Cobbler, [Terraform + Cobbler](https://www.terraform.io/docs/providers/cobbler/r/system.html)
 - [OpenStack Ironic](https://wiki.openstack.org/wiki/Ironic)
-- [pxe-pilot](https://github.com/ggiamarchi/pxe-pilot/blob/master/USECASE.md)
 - [bacio](https://github.com/phips/bacio)
 - [iPXE](http://www.ipxe.org/) https://gist.github.com/robinsmidsrod/2234639
 - [Stamper](https://github.com/jetbrains-infra/stamper)
@@ -14,6 +13,8 @@
 
 # Power Management
 
+- [pxe-pilot](https://github.com/ggiamarchi/pxe-pilot/blob/master/USECASE.md)
+- [pdu-gateway](https://gitlab.freedesktop.org/mupuf/pdu-gateway/)
 - [pdudaemon](https://github.com/pdudaemon/pdudaemon)
 
 # Performance Evaluation Services
