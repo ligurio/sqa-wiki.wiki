@@ -1,5 +1,7 @@
 <img src="https://raw.githubusercontent.com/ligurio/awesome-software-quality/master/sqaunderhood-logo.svg" alt="drawing" style="width:100px;"/>
 
+### [Main page](https://github.com/ligurio/software-quality-wiki/wiki)
+
 **Learning**
 - Books:
   - [English](books-in-english)
