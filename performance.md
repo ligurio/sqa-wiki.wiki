@@ -5,6 +5,8 @@
 ### Performance results analysis
 
 - (!) https://github.com/AndreyAkinshin/perfolizer
+- [Change Point Detection in Software Performance Testing](https://arxiv.org/abs/2003.00584)
+- Chrome: [Regression Detection for Performance Tests](https://www.chromium.org/chromium-os/testing/perf-regression-detection)
 
 ### Methodology
 
