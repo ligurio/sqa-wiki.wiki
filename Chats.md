@@ -43,15 +43,17 @@
 | Russian  | Telegram  | @sqadays		| Чат конференции SQA Days |
 | Russian  | Telegram  | [QA alliance](https://t.me/joinchat/AAAAAD-Bi62HiQjEQ9FIqA) | |
 | Russian  | Telegram  | @qa_siberia | Сообщество тестировщиков Сибири |
+| English | Zulip            | https://coq.zulipchat.com/ | Coq official chat
+| English  | Zulip           | https://talk.tlapl.us/ | TLA+ official chat
 |          | Slack     | https://softwaretesters.slack.com/		| |
 |          | Slack     | https://ministryoftesting.slack.com/		| |
 |          | Slack     | https://testersio.signup.team/			| |
-|          | Slack     | https://mutation-testing.slack.com/		| |
-|          | Slack     | https://mutation-testing-slack.herokuapp.com/	| |
+| English | Discord | https://discord.com/invite/Hphp7dW  | Mutation testing chats
+| English  | Slack     | https://mutation-testing.slack.com/		| |
 | Russian  | Slack     | https://slack-spb-qa.herokuapp.com/		| |
-|          | Slack     | https://software-testers.herokuapp.com/	| |
+| English  | Slack     | https://software-testers.herokuapp.com/	| |
 | English  | Skype     | http://bit.ly/test-automation-chat		| |
-|          | Skype     | https://join.skype.com/ivtvbl4t6r9K		| |
+| English  | Skype     | https://join.skype.com/ivtvbl4t6r9K		| |
 | English  | Gitter    | https://gitter.im/ethereum/formal-methods	| |
 | English  | Gitter    | https://gitter.im/atinfo/awesome-test-automation	| |
-|          | Gitter    | https://gitter.im/pywinauto-russian-users/Lobby	| |
+| Russian | Gitter    | https://gitter.im/pywinauto-russian-users/Lobby	| |
