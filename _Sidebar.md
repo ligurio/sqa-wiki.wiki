@@ -26,6 +26,7 @@
 - [GIT Plugins](git-plugins)
 - [Continuous Integration services](https://github.com/ligurio/awesome-ci)
 - [Performance](performance)
+- [Software Testing Report Formats](test-report-formats)
 
 **Testing of ...**
 - [Distributed Systems](Testing-Distributed-Systems)
