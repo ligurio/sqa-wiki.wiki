@@ -1,6 +1,5 @@
 | Tool        | Level           | Target  | Comment     |
 | --------------- |:------------------:| ------------:| ----------:|
-| stress-ng  | Userspace | CPU, Memory | CPU eat: `stress-ng --class cpu --sequential 8 --timeout 60s --metrics-brief`, memory eat: `stress-ng --class memory --sequential 8 --timeout 60s --metrics-brief`
 | CharybdeFS      | Userspace (FUSE)   | Filesystem   | Requires Thrift
 | PetardFS        | Userspace (FUSE)   | Filesystem   | https://github.com/jrandall/petardfs
 | UnreliableFS    | Userspace (FUSE)   | Filesystem   | https://github.com/ligurio/unreliablefs
