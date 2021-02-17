@@ -43,6 +43,7 @@
 | Russian  | Telegram  | @sqadays		| Чат конференции SQA Days |
 | Russian  | Telegram  | [QA alliance](https://t.me/joinchat/AAAAAD-Bi62HiQjEQ9FIqA) | |
 | Russian  | Telegram  | @qa_siberia | Сообщество тестировщиков Сибири |
+| English  | Zulip     | https://podc-disc.zulipchat.com/ | Канал о распределенных системах, в нём публикуется важная информация о таких конференциях как PODC, DISC
 | English | Zulip            | https://coq.zulipchat.com/ | Coq official chat
 | English  | Zulip           | https://talk.tlapl.us/ | TLA+ official chat
 |          | Slack     | https://softwaretesters.slack.com/		| |
