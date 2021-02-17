@@ -13,6 +13,7 @@
 - https://phptravels.com/demo/
 - `performance` http://computer-database.gatling.io/ - Computer database
 - `performance` http://blazedemo.com/ - Simple Travel Agency
+- chaos engineering https://chaos-mesh.org/interactiveTutorial
 
 ### Anki
 
