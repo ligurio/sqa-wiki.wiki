@@ -1,3 +1,5 @@
+[Fault injection](https://en.wikipedia.org/wiki/Fault_injection) is a technique for improving the coverage of a test by introducing faults to test code paths, in particular, error handling code paths. It is widely considered as an important part of developing robust software. There are many ways to do fault injection to assess the system.
+
 | Tool        | Level           | Target  | Comment     |
 | --------------- |:------------------:| ------------:| ----------:|
 | CharybdeFS      | Userspace (FUSE)   | Filesystem   | Requires Thrift
@@ -25,3 +27,4 @@
 ## References:
 
 1. Restricting program memory https://alex.dzyoba.com/blog/restrict-memory/
+2. Chaos Engineering tools https://github.com/dastergon/awesome-chaos-engineering#notable-tools
