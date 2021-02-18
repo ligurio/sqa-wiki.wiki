@@ -21,13 +21,11 @@ in a learning process take a look on [learning Tools](learning-tools). [Cheatshe
 - [Test Generation](test-generation)
 - [Testcase Minimization](testcase-minimization)
 - [Fault injection](fault-injection)
-- [Program Checkpointing](program-checkpointing)
-- [TTCN-3](TTCN-3)
-- [GIT Plugins](git-plugins)
 - [Continuous Integration services](https://github.com/ligurio/awesome-ci)
 - [Performance](performance)
 
 ## Testing of ...
+
 - [Distributed Systems](Testing-Distributed-Systems)
 - [UI](UI-Testing)
 - [Operating Systems](OS-Testing)
@@ -36,18 +34,5 @@ in a learning process take a look on [learning Tools](learning-tools). [Cheatshe
 - [Machine Learning Models](Machine-Learning-Models)
 - [Compilers](Compilers)
 
-### Datasets
-
-- [BugRepo](https://github.com/logpai/bugrepo)
-- [Source code with injected Bugs](Projects-with-injected-bugs)
-- [Historical test results](https://github.com/shaman-scheduler/atcs-data)
-- [iDFlakies: Flaky Test Dataset](https://sites.google.com/view/flakytestdataset)
-
-### Community
-
-This sections collects online places where community lives: [chats](Chats) and  [mailing Lists](Mailing-Lists).
+Community section collects online places where community lives: [chats](Chats) and  [mailing Lists](Mailing-Lists).
 [Podcasts](Podcasts)
-
-### Links
-
-- [Links](Links)
