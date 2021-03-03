@@ -39,11 +39,7 @@
 - [Machine Learning Models](Machine-Learning-Models)
 - [Compilers](Compilers)
 
-**Datasets**
-- [BugRepo](https://github.com/logpai/bugrepo)
-- [Source code with injected Bugs](Projects-with-injected-bugs)
-- [Historical test results](https://github.com/shaman-scheduler/atcs-data)
-- [iDFlakies: Flaky Test Dataset](https://sites.google.com/view/flakytestdataset)
+- [Datasets](datasets)
 
 **Community**
 - [Chats](Chats)
