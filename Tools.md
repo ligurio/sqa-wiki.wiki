@@ -54,32 +54,23 @@
 
 - [Mutation Testing: From Theory to Practice](https://repository.uantwerpen.be/docman/irua/479e80/161581.pdf) - Ali Parsai
 
-Table: Reduced-set mutation operators (adapted from Yu-Seung Ma, Jeff Offutt, and Yong-Rae Kwon. MuJava.)
+| Tool        | Operators     | Engine  | Description     | Mutant generation level 
+| --------------- |:---------------------:| ------------:| ----------:| ----------:|
+| Mull      | [Supported mutations](https://mull.readthedocs.io/en/latest/SupportedMutations.html) | LLVM   |
+| Frama-C mutation plugin        | Replacement of a binary operator, Condition reversal, Loop invariant deletion, Postcondition deletion, Conjunction pruning, Replacement of numerical values   | Frama-C   | 
+| Mutate++ | 
+| accmut     | [Supported mutations](https://github.com/wangbo15/accmut#mutant-opreators) | LLVM-IR | http://sei.pku.edu.cn/~xiongyf04/papers/ISSTA17.pdf
+| MUSIC    |    | LLVM
+| dextool   |   | LLVM | 
+| CCMutator | [Supported operators](https://github.com/markus-kusano/CCMutator#operators)  | LLVM | 
+| MuCPP | 
 
-| Operator     | Description    |
-| ------------- |:-------------:| 
-| AOR  | Arithmetic Operator Replacement  |
-| AOD  | Arithmetic Operator Deletion  |
-| AOI   | Arithmetic Operator Insertion  |
-| ROR  | Relational Operator Replacement  |
-| COR  | Conditional Operator Replacement |
-| COD |  Conditional Operator Deletion |
-| COI  |  Conditional Operator Insertion |
-| SOR   |  Shift Operator Replacement |
-| LOR   |  Logical Operator Replacement |
-| LOD  |  Logical Operator Deletion |
-| LOI  |  Logical Operator Insertion |
-| ASR   |  Assignment Operator Replacement |
-
-- [Mull](https://github.com/mull-project/mull)
+- [Mull](https://github.com/mull-project/mull), publication - [Mull it over: mutation testing based on LLVM](https://lowlevelbits.org/pdfs/Mull_Mutation_2018.pdf).
 - [Frama-C plugin](https://github.com/gpetiot/Frama-C-Mutation/)
 - [mutate_cpp](https://github.com/nlohmann/mutate_cpp)
-- [MuCPP](https://neptuno.uca.es/redmine/projects/mucpp-mutation-tool/wiki)
-- [Assessment of Class Mutation Operators for C++ with the MuCPP Mutation System](https://pdfs.semanticscholar.org/05d5/2ba68ed4ba8505cc92e4f27ad68c1b944842.pdf)
-- [accmut](https://github.com/wangbo15/accmut)
-- [Faster mutation analysis via equivalence modulo states](http://sei.pku.edu.cn/%7Exiongyf04/papers/ISSTA17.pdf)
-- [MUSIC](https://github.com/swtv-kaist/MUSIC)
-- [MUSIC: Mutation Analysis Tool with High Configurability and Extensibility](http://swtv.kaist.ac.kr/publications/music-mutation18.pdf)
+- [MuCPP](https://neptuno.uca.es/redmine/projects/mucpp-mutation-tool/wiki), publication - [Assessment of Class Mutation Operators for C++ with the MuCPP Mutation System](https://pdfs.semanticscholar.org/05d5/2ba68ed4ba8505cc92e4f27ad68c1b944842.pdf)
+- [accmut](https://github.com/wangbo15/accmut), publication - [Faster mutation analysis via equivalence modulo states](http://sei.pku.edu.cn/%7Exiongyf04/papers/ISSTA17.pdf)
+- [MUSIC](https://github.com/swtv-kaist/MUSIC), publication - [MUSIC: Mutation Analysis Tool with High Configurability and Extensibility](http://swtv.kaist.ac.kr/publications/music-mutation18.pdf)
 - [yuejia/Milu](https://github.com/yuejia/Milu) [abandoned]
 - [MILU: A Customizable, Runtime-Optimized Higher Order Mutation Testing Tool for the Full C Language](https://www.researchgate.net/publication/228609925_MILU_A_Customizable_Runtime-Optimized_Higher_Order_Mutation_Testing_Tool_for_the_Full_C_Language)
 - [dextool](https://github.com/joakim-brannstrom/dextool)
