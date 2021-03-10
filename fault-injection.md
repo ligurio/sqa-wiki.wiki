@@ -45,3 +45,24 @@ DSL (poor) | 70 | 2000 | 2
 DSL (good) | 40 | 8000 | 0.5
 WIFI (good) | 40 | 30000 | 0.2
 Satellite | 1500 | - | 0.2
+
+## Statistics of bugs in distributed systems
+
+[What Bugs Live in the Cloud? A Study of 3000+ Issues in Cloud Systems](https://ucare.cs.uchicago.edu/pdf/socc14-cbs.pdf), see [transcription](https://muratbuffalo.blogspot.com/2019/01/paper-review-empirical-study-on-crash.html), [Usenix](https://www.usenix.org/system/files/login/articles/login_aug15_08_gunawi.pdf)
+
+Crash recovery bugs are caused by five types of bug patterns:
+- incorrect backup (17%)
+- incorrect crash/reboot detection (18%)
+- incorrect state identification (16%)
+- incorrect state recovery (28%) 
+- concurrency (21%)
+
+Almost all (97%) of crash recovery bugs involve no more than four nodes. This finding indicates that we can detect crash recovery bugs in a small set of nodes, rather than thousands.
+
+A majority (87%) of crash recovery bugs require a combination of no more than three crashes and no more than one reboot. It suggests that we can systematically test almost all node crash scenarios with very limited crashes and reboots.
+
+Crash recovery bugs are difficult to fix. 12% of the fixes are incomplete, and 6% of the fixes only reduce the possibility of bug occurrence. This indicates that new approaches to validate crash recovery bug fixes are necessary.
+
+[Uncovering Bugs in Distributed Storage Systems during Testing (not in Production!)](https://www.usenix.org/system/files/conference/fast16/fast16-papers-deligiannis.pdf) ([slides](https://www.usenix.org/conference/fast16/technical-sessions/presentation/deligiannis))
+
+[Using fault injection for testing Linux kernel components](http://www.mathnet.ru/php/archive.phtml?wshow=paper&jrnid=tisp&paperid=177&option_lang=eng) ([slides](http://linuxtesting.org/downloads/20141015-LinuxCon-LFSV.pdf))
