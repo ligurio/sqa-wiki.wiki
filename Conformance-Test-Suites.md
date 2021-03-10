@@ -50,10 +50,29 @@ Conformance testing is an element of conformity assessment, and also known as co
 | TCP           | [Network Semantics](https://www.cl.cam.ac.uk/~pes20/Netsem/)
 | TCP           | [packetdrill testcases](https://github.com/ligurio/packetdrill-testcases)
 | UDP           | [packetdrill testcases](https://github.com/ligurio/packetdrill-testcases)
+| TCP           | TTCN-3 and [intel/net-test-suites](https://github.com/intel/net-test-
+suites), [zephyrproject-rtos/net-tools](https://github.com/zephyrproject-rtos/net-tools), echo server - https://github.com/zephyrproject-rtos/zephyr/tree/master/samples/net/sockets/echo_server/src
 | SMTP          | [smtpscript](https://github.com/OpenSMTPD/smtpscript)     
 | [MQTT](https://mqtt.org/documentation)          | [Eclipse IoT-Testware](https://projects.eclipse.org/proposals/eclipse-iot-testware) |
+| POSIX.1       | https://github.com/managarm/mlibc/tree/master/tests
 | POSIX.1       | [openposixsuite](http://posixtest.sourceforge.net/) |
+| POSIX.1       | (benchmarks) https://git.musl-libc.org/cgit/libc-bench/
+| POSIX.1       | https://git.musl-libc.org/cgit/libc-testsuite/
+| POSIX.1       | (regex) https://github.com/kokke/tiny-regex-c/tree/master/tests
 | POSIX.1       | [IEEE 1003.3-1991 - IEEE Standard for Information Technology--Test Methods for Measuring Conformance to POSIX(R)](https://standards.ieee.org/standard/1003_3-1991.html) |
+| POSIX.1       | (regex) https://wiki.haskell.org/Regex_Posix
+| POSIX.1       | https://github.com/mpieuchot/libpthread-regress
+| POSIX.1       | [modernish](https://github.com/modernish/modernish) - Library for writing robust, portable, readable, and powerful programs for POSIX-based shells and utilities.
+| POSIX.1       | https://sortix.org/os-test/
+| POSIX.1       | ~~[Open Posix Tests](http://posixtest.sourceforge.net/)~~
+| POSIX.1       | [POSIX regex](https://wiki.haskell.org/Regex_Posix), [re_bench](https://github.com/vstakhov/re_bench)
+| POSIX.1       | [PCTS:151-2, POSIX Test Suite](https://www.itl.nist.gov/div897/ctg/posix_form.htm)
+| POSIX.1       | [https://git.musl-libc.org/cgit/libc-testsuite/](https://git.musl-libc.org/cgit/libc-testsuite/)
+| POSIX.1       | [https://github.com/linux-test-project/ltp/tree/master/testcases/open_posix_testsuite/conformance/interfaces](https://github.com/linux-test-project/ltp/tree/master/testcases/open_posix_testsuite/conformance/interfaces)
+| POSIX.1       | Using a model-based test generator to test for standard conformance (10 vs 12 person months)
+| POSIX.1       | https://github.com/daanx/mimalloc-bench
+| POSIX.1       | [mimalloc tests](https://github.com/microsoft/mimalloc/tree/master/test)
+| IEEE 754      | [fpspy](http://presciencelab.org/FPSpy/fpspy-1.0.tgz) ([paper](http://pdinda.org/Papers/hpdc20.pdf))
 | IEEE 754      | [Floating-Point Arithmetic Test Programs](https://www.vinc17.net/research/fptest.en.html) |
 | IEEE 754      | [fpgen](https://www.research.ibm.com/haifa/projects/verification/fpgen/) |
 | Zoned Device ATA Command Set (ZAC) | https://zonedstorage.io/tests/zbc-tests/ |
