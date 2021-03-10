@@ -36,7 +36,6 @@
   - https://github.com/yugr/libdebugme
   - https://github.com/yugr/sigcheck
   - https://github.com/zardus/preeny
-  - [fpspy](http://presciencelab.org/FPSpy/fpspy-1.0.tgz) ([paper](http://pdinda.org/Papers/hpdc20.pdf))
   - Memory: [failmalloc](https://www.nongnu.org/failmalloc/), [mi-malloc](https://microsoft.github.io/mimalloc/overrides.html)
 
 Если сделать обёртку для вызовов `malloc()` и `free()`, то можно собирать статистику о потреблении памяти и выявлять утечки памяти. Можете написать свою обёртку, а можете взять `libtcmalloc`.
