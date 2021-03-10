@@ -50,8 +50,7 @@ Conformance testing is an element of conformity assessment, and also known as co
 | TCP           | [Network Semantics](https://www.cl.cam.ac.uk/~pes20/Netsem/)
 | TCP           | [packetdrill testcases](https://github.com/ligurio/packetdrill-testcases)
 | UDP           | [packetdrill testcases](https://github.com/ligurio/packetdrill-testcases)
-| TCP           | TTCN-3 and [intel/net-test-suites](https://github.com/intel/net-test-
-suites), [zephyrproject-rtos/net-tools](https://github.com/zephyrproject-rtos/net-tools), echo server - https://github.com/zephyrproject-rtos/zephyr/tree/master/samples/net/sockets/echo_server/src
+| TCP           | TTCN-3 and [intel/net-test-suites](https://github.com/intel/net-test-suites), [zephyrproject-rtos/net-tools](https://github.com/zephyrproject-rtos/net-tools), echo server - https://github.com/zephyrproject-rtos/zephyr/tree/master/samples/net/sockets/echo_server/src
 | SMTP          | [smtpscript](https://github.com/OpenSMTPD/smtpscript)     
 | [MQTT](https://mqtt.org/documentation)          | [Eclipse IoT-Testware](https://projects.eclipse.org/proposals/eclipse-iot-testware) |
 | POSIX.1       | https://github.com/managarm/mlibc/tree/master/tests
