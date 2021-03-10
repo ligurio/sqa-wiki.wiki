@@ -121,23 +121,6 @@
 * `Батарея` Win: [BatteryEater](http://www.batteryeater.com/)
 * `Батарея` BLTK <https://www.systutorials.com/docs/linux/man/1-bltk/>
 
-### Conformance Tests (System Libraries and Interfaces)
-
-- `TCP` [packetdrill](https://github.com/google/packetdrill):
-- `TCP` TTCN-3 and [intel/net-test-suites](https://github.com/intel/net-test-
-suites), [zephyrproject-rtos/net-tools](https://github.com/zephyrproject-rtos/net-tools), echo server - https://github.com/zephyrproject-rtos/zephyr/tree/master/samples/net/sockets/echo_server/src
-- `POSIX Conformance` https://github.com/mpieuchot/libpthread-regress
-- `POSIX Conformance` [modernish](https://github.com/modernish/modernish) - Library for writing robust, portable, readable, and powerful programs for POSIX-based shells and utilities.
-- `POSIX Conformance`  https://sortix.org/os-test/
-- `POSIX Conformance`  ~~[Open Posix Tests](http://posixtest.sourceforge.net/)~~
-- `POSIX Conformance` [POSIX regex](https://wiki.haskell.org/Regex_Posix), [re_bench](https://github.com/vstakhov/re_bench)
-- `POSIX Conformance` [PCTS:151-2, POSIX Test Suite](https://www.itl.nist.gov/div897/ctg/posix_form.htm)
-- `POSIX Conformance` [https://git.musl-libc.org/cgit/libc-testsuite/](https://git.musl-libc.org/cgit/libc-testsuite/)
-- `POSIX Conformance` [https://github.com/linux-test-project/ltp/tree/master/testcases/open_posix_testsuite/conformance/interfaces](https://github.com/linux-test-project/ltp/tree/master/testcases/open_posix_testsuite/conformance/interfaces)
-- `POSIX Conformance` Using a model-based test generator to test for standard conformance (10 vs 12 person months)
-- `POSIX Conformance` https://github.com/daanx/mimalloc-bench
-- [mimalloc tests](https://github.com/microsoft/mimalloc/tree/master/test)
-
 ### Testing of operating systems
 
 * `Android` [cs.android.com](https://cs.android.com/android/platform/superproject/+/master:kernel/tests/net/test/multinetwork_test.py)
