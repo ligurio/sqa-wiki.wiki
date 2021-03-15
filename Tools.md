@@ -29,6 +29,7 @@
 - https://dyninst.org/
 - https://www.frida.re/
 - DynInst https://dyninst.github.io/scalable_tools_workshop/petascale2018/assets/slides/dyninst_updates.pdf
+- [Online Decision Table for testing](http://decision-table.com/)
 - LD_PRELOAD
   - more https://github.com/gaul/awesome-ld-preload
   - https://github.com/yugr/valgrind-preload
