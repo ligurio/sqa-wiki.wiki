@@ -19,7 +19,6 @@ in a learning process take a look on [learning Tools](learning-tools). [Cheatshe
 - [Conformance Test Suites](conformance-test-suites)
 - [Test Infrastructure](Test-Infrastructure)
 - [Test Generation](test-generation)
-- [Testcase Minimization](testcase-minimization)
 - [Fault injection](fault-injection)
 - [Continuous Integration services](https://github.com/ligurio/awesome-ci)
 - [Performance](performance)
