@@ -13,6 +13,7 @@ Conformance testing is an element of conformity assessment, and also known as co
 | QUIC: A UDP-Based Multiplexed and Secure Transport | https://github.com/QUIC-Tracker/quic-tracker |
 | Web           | [ACID](https://www.acidtests.org/) |
 | HTML 5        | https://html5test.com/        |
+| HTML 5        | https://github.com/lexborisov/benchmark-html-persers
 | RFC 4918: HTTP Extensions for Web Distributed Authoring and Versioning (WebDAV) | http://www.webdav.org/neon/litmus/  |
 | WebSocket     | [autobahn](https://github.com/crossbario/autobahn-testsuite) |
 | ECMAScript    | [test262](https://github.com/tc39/test262) |
