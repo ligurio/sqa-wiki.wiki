@@ -14,9 +14,9 @@ in a learning process take a look on [learning Tools](learning-tools). [Cheatshe
 
 - [Duplicate Bug Reports Detection](Duplicate-Bug-Reports-Detection)
 - [Quality Assurance Tools](Tools)
-- [Features Of A Popular Test Runners](Features-of-a-popular-test-runners)
+- [Features Of A Popular Test Runners](https://bronevichok.ru/posts/test-runners.html)
 - [Testing-As-A-Service](Testing-As-A-Service)
-- [Conformance Test Suites](conformance-test-suites)
+- [Conformance Test Suites](https://bronevichok.ru/posts/conformance.html)
 - [Test Infrastructure](Test-Infrastructure)
 - [Test Generation](test-generation)
 - [Fault injection](fault-injection)
