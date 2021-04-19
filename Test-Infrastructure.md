@@ -1,5 +1,6 @@
 # Test Environment Provisioning
 
+- https://github.com/DSpeichert/netbootd
 - [Pixie](https://github.com/google/netboot/blob/master/pixiecore/README.booting.md)
 - [Waitron](https://github.com/jhaals/waitron) (see https://jhaals.se/2015/11/14/replacing-foreman-with-waitron.html)
 - [Foreman](https://theforeman.org/)
@@ -61,6 +62,7 @@
 
 # Code coverage tools
 
+* https://github.com/uber/uberalls
 * Compare Coverage https://github.com/zachriggle/covpare
 * coverage of patch - dgcov ([source](http://bazaar.launchpad.net/~maria-captains/mariadb-tools/trunk/annotate/head%3A/dgcov.pl))
 * [coverage2sql](https://git.openstack.org/cgit/openstack/coverage2sql/)
