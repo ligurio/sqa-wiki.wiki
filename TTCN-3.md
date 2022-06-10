@@ -1,4 +1,11 @@
-- [AN INTRODUCTION TO TTCN-3](http://www.iot-t.de/wp-content/uploads/sites/11/2018/06/TTCN3-Rennoch.pdf)
+### Tools
+
+- ntt, https://nokia.github.io/ntt/docs/reference/
+- Eclipse Titan, https://projects.eclipse.org/projects/tools.titan
+
+### Learning
+
+- TTCN-3 Language Specification https://www.etsi.org/deliver/etsi_es/201800_201899/20187301/04.11.01_60/es_20187301v041101p.pdf
 - [Testing Hybrid Systems with TTCN-3](https://d-nb.info/1067386513/34)
 - [Network Element Testing Using TTCN-3: Benefits and Comparison](https://grothoff.org/christian/teaching/2008/4704/ttcn3.pdf)
 - [Titan, the advent of an industrial-strength test system for multiple domains](https://youtu.be/2knzZuwzn-Y?t=303)
@@ -6,12 +13,17 @@
 - http://site.uottawa.ca/~bernard/ttcn.html
 - [TTCN-3 STANDARDS](http://www.ttcn-3.org/index.php/downloads/standards)
 - [TTCN-3 and Eclipse TITAN for testing protocol stacks](https://www.netdevconf.org/2.2/session.html?welte-ttcn3-talk)
+- My First TTCN-3 Project, TTworkbench First Steps User’s Guide
 
-### Learning
+### Support in IDE
 
-- [My First TTCN-3 Project](https://www.spirent.cn/-/media/datasheets/tt/guides/ttworkbench-first-steps-guide.pdf?la=zh-CN&hash=A6B84803F511E4C4606E5F968BDFF04C7801F66E)
-- Course: [Titan TTCN-3 Test Executor](http://eclipse.mirror.garr.it/eclipse/titan/TTCN3_Course_PartII_EclipseLicensed.pdf), [mirror](http://download.eclipse.org/titan/TTCN3\_Course_PartII\_EclipseLicensed.pdf) [TTCN-3 Course]( http://eclipse.mirror.garr.it/eclipse/titan/TTCN3_Course_PartI_EclipseLicensed.pdf) [mirror](http://download.eclipse.org/titan/TTCN3_Course_PartI_EclipseLicensed.pdf)
-- [TTCN-3 Course](http://www.ttcn-3.org/files/TTCN3_P.pdf)
+- VSCode, https://github.com/nokia/vscode-ttcn3
+- Sublime Text, https://github.com/HuiMi24/TtcnComplete
+- https://nokia.github.io/ntt/editors/
+
+### TTCN3 on practice
+
+- https://github.com/osmocom/osmo-ttcn3-hacks
 
 ### Testsuites
 
