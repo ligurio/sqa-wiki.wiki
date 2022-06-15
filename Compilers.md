@@ -1,4 +1,4 @@
-## Тестирование компиляторов
+## Papers
 
 - [Practical Testing of a C99 Compiler Using Output Comparison](http://www.rahul.net/flash/Practical_Testing_of_C99.pdf)
 - [compilers.correctness.md](https://github.com/MattPD/cpplinks/blob/master/compilers.correctness.md#testing)
