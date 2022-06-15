@@ -1,1 +1,1 @@
-Copyright © 2014-2022 Sergey Bronnikov, Follow me on [Twitter](https://twitter.com/sqaunderhood), [Telegram](https://t.me/sqaunderhood), [Facebook](https://fb.me/sqaunderhood) and [VK](https://vk.com/sqaunderhood)
+Copyright © 2014-2022 [Sergey Bronnikov](https://bronevichok.ru/), Follow me on [Twitter](https://twitter.com/sqaunderhood), [Telegram](https://t.me/sqaunderhood), [Facebook](https://fb.me/sqaunderhood) and [VK](https://vk.com/sqaunderhood)
