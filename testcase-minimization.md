@@ -1,5 +1,3 @@
-# Testcase minimization
-
 ### C/C++
 
 - C-Reduce http://embed.cs.utah.edu/creduce/, according to [comparison](https://blog.regehr.org/extra_files/creduce21.png) C-Reduce is significantly better than Delta.
