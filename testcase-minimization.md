@@ -11,10 +11,12 @@
   - Python https://github.com/br0ns/ddmin
   - https://en.wikipedia.org/wiki/Delta_debugging#Software
   - https://github.com/MarkusTeufelberger/afl-ddmin-mod
+  - [picire](https://github.com/renatahodovan/picire) - Parallel Delta Debugging Framework
 - halfempty https://github.com/googleprojectzero/halfempty
 - DustMite https://dlang.org/blog/2020/04/13/dustmite-the-general-purpose-data-reduction-tool/
 - [afl-tmin](https://github.com/google/AFL/blob/master/afl-tmin.c), [description](https://github.com/google/AFL/blob/61037103ae3722c8060ff7082994836a794f978e/docs/technical_details.txt#L281-L313)
 - [lithium](https://github.com/MozillaSecurity/lithium/) (testcase reduction algorithm is a modified version of the "ddmin" algorithm in Andreas Zeller's paper, Simplifying and Isolating Failure-Inducing Input)
+- [picipreny](https://github.com/renatahodovan/picireny) - Hierarchical Delta Debugging Framework
 
 ### C/C++ amalgamation 
 
