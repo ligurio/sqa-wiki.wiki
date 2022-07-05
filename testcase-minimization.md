@@ -13,11 +13,6 @@
 - [lithium](https://github.com/MozillaSecurity/lithium/) (testcase reduction algorithm is a modified version of the "ddmin" algorithm in Andreas Zeller's paper, Simplifying and Isolating Failure-Inducing Input)
 - [picipreny](https://github.com/renatahodovan/picireny) - Hierarchical Delta Debugging Framework
 
-### Corpus distillation
-
-- [MoonShine](https://github.com/shankarapailoor/moonshine) 
-- [MoonLight](https://gitlab.anu.edu.au/lunar/moonlight) is a fuzzing corpus distillation tool.
-
 ### C/C++ amalgamation 
 
 - https://github.com/rindeal/Amalgamate
