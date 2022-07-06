@@ -12,7 +12,7 @@
 - [afl-tmin](https://github.com/google/AFL/blob/master/afl-tmin.c), [description](https://github.com/google/AFL/blob/61037103ae3722c8060ff7082994836a794f978e/docs/technical_details.txt#L281-L313)
 - [lithium](https://github.com/MozillaSecurity/lithium/) (testcase reduction algorithm is a modified version of the "ddmin" algorithm in Andreas Zeller's paper, Simplifying and Isolating Failure-Inducing Input)
 - [picipreny](https://github.com/renatahodovan/picireny) - Hierarchical Delta Debugging Framework.
-- [perses](https://github.com/uw-pluverse/perses) - language-agnostic program reducer.
+- [perses](https://github.com/uw-pluverse/perses) - language-agnostic program reducer using ANTLR grammar.
 
 ### C/C++ amalgamation 
 
