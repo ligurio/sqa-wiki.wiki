@@ -4,8 +4,10 @@
 - [C-Reduce](http://embed.cs.utah.edu/creduce/), according to [comparison](https://blog.regehr.org/extra_files/creduce21.png) C-Reduce is significantly better than Delta
 - Delta-Debugging algorithm, see paper *Simplifying Failure-Inducing Input*, Ralf Hildebrandt and Andreas Zeller, 2000. Implementations:
   - https://www.st.cs.uni-saarland.de/dd/
+  - Python https://www.st.cs.uni-saarland.de/dd/DD.py
   - Python https://github.com/br0ns/ddmin
   - Python [picire](https://github.com/renatahodovan/picire) - Parallel Delta Debugging Framework
+  - Perl https://github.com/mpflanzer/delta/blob/master/delta
   - JS https://github.com/wala/jsdelta
   - https://en.wikipedia.org/wiki/Delta_debugging#Software
   - https://github.com/MarkusTeufelberger/afl-ddmin-mod
