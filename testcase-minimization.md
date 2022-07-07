@@ -1,4 +1,8 @@
-### Implementations
+### Books
+
+- https://www.debuggingbook.org/
+
+### Algorithms and Implementations
 
 - [preduce](https://github.com/fitzgen/preduce). Language-agnostic.
 - [C-Reduce](http://embed.cs.utah.edu/creduce/), according to [comparison](https://blog.regehr.org/extra_files/creduce21.png) C-Reduce is significantly better than Delta
