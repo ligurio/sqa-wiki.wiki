@@ -1,8 +1,9 @@
 ### Implementations
 
 - [preduce](https://github.com/fitzgen/preduce). Language-agnostic.
-- [C-Reduce](http://embed.cs.utah.edu/creduce/), according to [comparison](https://blog.regehr.org/extra_files/creduce21.png) C-Reduce is significantly better than Delta, see https://www.st.cs.uni-saarland.de/dd/
+- [C-Reduce](http://embed.cs.utah.edu/creduce/), according to [comparison](https://blog.regehr.org/extra_files/creduce21.png) C-Reduce is significantly better than Delta
 - Delta-Debugging algorithm, see paper *Simplifying Failure-Inducing Input*, Ralf Hildebrandt and Andreas Zeller, 2000. Implementations:
+  - https://www.st.cs.uni-saarland.de/dd/
   - Python https://github.com/br0ns/ddmin
   - Python [picire](https://github.com/renatahodovan/picire) - Parallel Delta Debugging Framework
   - JS https://github.com/wala/jsdelta
