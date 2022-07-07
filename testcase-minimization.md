@@ -14,6 +14,11 @@
 - [lithium](https://github.com/MozillaSecurity/lithium/) (testcase reduction algorithm is a modified version of the "ddmin" algorithm in Andreas Zeller's paper, Simplifying and Isolating Failure-Inducing Input)
 - [picipreny](https://github.com/renatahodovan/picireny) - Hierarchical Delta Debugging Framework.
 - [perses](https://github.com/uw-pluverse/perses) - language-agnostic program reducer using ANTLR grammar.
+- Generalized Tree Reduction (GTR), Jibesh Patra Satia Herfert and Michael Pradel -- Automatically Reducing
+Tree-Structured Test Inputs.
+- "ORBS: language-independent program slicing"
+
+![image](https://user-images.githubusercontent.com/1151557/177765418-538d1e40-2fbd-4d85-9ea4-98c4a7fdcf1d.png)
 
 ### C/C++ amalgamation 
 
