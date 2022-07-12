@@ -11,6 +11,7 @@
   - Python (reference implementation) https://www.st.cs.uni-saarland.de/dd/DD.py
   - Python https://github.com/br0ns/ddmin
   - Python [picire](https://github.com/renatahodovan/picire) - Parallel Delta Debugging Framework
+  - Python https://github.com/MarkusTeufelberger/afl-ddmin-mod/blob/master/afl-ddmin-mod.py
   - Perl https://github.com/mpflanzer/delta/blob/master/delta
   - JS https://github.com/wala/jsdelta
   - https://en.wikipedia.org/wiki/Delta_debugging#Software
