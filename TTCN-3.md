@@ -1,10 +1,12 @@
 ### Tools
 
 - ntt, https://nokia.github.io/ntt/docs/reference/
+- TRex - the TTCN-3 Refactoring and Metrics Tool https://www.trex.informatik.uni-goettingen.de/trac
 - Eclipse Titan, https://projects.eclipse.org/projects/tools.titan
 
 ### Learning
 
+- http://www.ttcn-3.org/
 - https://site.uottawa.ca/~bernard/ttcn.html
 - TTCN-3 Language Specification https://www.etsi.org/deliver/etsi_es/201800_201899/20187301/04.11.01_60/es_20187301v041101p.pdf
 - [Testing Hybrid Systems with TTCN-3](https://d-nb.info/1067386513/34)
