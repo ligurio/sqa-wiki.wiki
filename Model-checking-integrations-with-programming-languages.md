@@ -10,6 +10,10 @@ See also https://github.com/johnyf/tool_lists/blob/main/verification_synthesis.m
 
 [Modex](https://spinroot.com/modex/) can be used to mechanically extract verification models from implementation level C code. The model extractor is guided by a user-defined test-harness, specified in a separate file with extension ".prx".
 
+## Erlang
+
+[erlang-verifier](https://github.com/martin-neuhaeusser/erlang-verifier) - LTL model checking of Core-Erlang using term rewriting techniques.
+
 ## Go
 
 [Goose](https://github.com/tchajed/goose) is a subset of Go equipped with a semantics in Coq, as well as a translator to automatically convert Go programs written in Go to a model in Coq. The model plugs into [Perennial](https://github.com/mit-pdos/perennial) for carrying out verification of concurrent storage systems.
