@@ -4,6 +4,8 @@ With model checking integrations with programming languages, I mean the followin
 - program generation from model
 - model checking of programs without creating model (like CBMC)
 
+See also https://github.com/johnyf/tool_lists/blob/main/verification_synthesis.md
+
 ## C/C++
 
 [Modex](https://spinroot.com/modex/) can be used to mechanically extract verification models from implementation level C code. The model extractor is guided by a user-defined test-harness, specified in a separate file with extension ".prx".
