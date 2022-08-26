@@ -8,6 +8,7 @@ The challenge binaries, valid test inputs, and sample vulnerabilities create an 
 
 Software projects with injected defects:
 
+- `C/C++` FuzzBench https://google.github.io/fuzzbench/
 - `C/C++` [Memory sanitizer benchmark](https://github.com/mediakind-video/memory-sanitizer-benchmark)
 - `C/C++`, `Java` [Juliet Test Suite](https://samate.nist.gov/SARD/testsuite.php)
 - `Java` [droixbench](https://github.com/stan6/droixbench) is a benchmark that contains 24 reproducible crashes in open source Android apps.
