@@ -28,6 +28,7 @@
 - [GIT Plugins](git-plugins)
 - [Continuous Integration services](https://github.com/ligurio/awesome-ci)
 - [Performance](performance)
+- [Benchmarking testing tools](benchmarking-testing-tools)
 - [Software Testing Report Formats](test-report-formats)
 - [Model checking integrations with programming languages](https://github.com/ligurio/software-quality-wiki/wiki/Model-checking-integrations-with-programming-languages)
 
