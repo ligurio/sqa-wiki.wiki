@@ -8,3 +8,4 @@
 - Javascript https://github.com/guidovranken/libfuzzer-js
 - Rust https://github.com/rust-fuzz/cargo-fuzz
 - Go https://github.com/dvyukov/go-fuzz
+- Lua https://github.com/ligurio/luzer/
