@@ -31,6 +31,7 @@
 - [Benchmarking testing tools](benchmarking-testing-tools)
 - [Software Testing Report Formats](test-report-formats)
 - [Model checking integrations with programming languages](https://github.com/ligurio/software-quality-wiki/wiki/Model-checking-integrations-with-programming-languages)
+- [Fuzzing](fuzzing)
 
 **Testing of ...**
 - [Distributed Systems](Testing-Distributed-Systems)
