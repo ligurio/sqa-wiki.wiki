@@ -10,3 +10,4 @@
 - Rust https://github.com/rust-fuzz/cargo-fuzz
 - Go https://github.com/dvyukov/go-fuzz
 - Lua (LPM) https://github.com/ligurio/luzer/
+- WASM https://github.com/jonathanmetzman/wasm-fuzzing-demo/
