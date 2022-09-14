@@ -81,6 +81,7 @@
 
 - [reviewdog.app](https://reviewdog.app/) - Automated code review integrated with any code analysis tools
 - [deepcode.ai](https://www.deepcode.ai/) - DeepCode alerts you about critical vulnerabilities you need to solve in your code. Don't let security bugs go to production.
+- [DependaBot](https://github.com/features/security) - Get security feedback with every git push.
 
 ## Outsource Testing
 
