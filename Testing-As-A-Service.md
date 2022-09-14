@@ -110,3 +110,8 @@
 ## Formal Verification
 
 - https://cpachecker.appspot.com/
+
+## See also
+
+- https://github.com/jixserver/free-for-dev#automated-browser-testing
+- https://github.com/ripienaar/free-for-dev#testing
