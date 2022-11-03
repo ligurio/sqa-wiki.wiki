@@ -11,3 +11,4 @@
 - Go https://github.com/dvyukov/go-fuzz
 - Lua (LPM) https://github.com/ligurio/luzer/
 - WASM https://github.com/jonathanmetzman/wasm-fuzzing-demo/
+- C# https://github.com/ispras/FuzzedDataProviderCS
