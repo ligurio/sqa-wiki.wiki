@@ -1,4 +1,4 @@
-### libFuzer integrations
+### libFuzer integrations with languages
 
 - Swift https://github.com/apple/swift/blob/main/docs/libFuzzerIntegration.md
 - Java https://github.com/CodeIntelligenceTesting/jazzer
@@ -12,3 +12,8 @@
 - Lua (LPM) https://github.com/ligurio/luzer/
 - WASM https://github.com/jonathanmetzman/wasm-fuzzing-demo/
 - C# https://github.com/ispras/FuzzedDataProviderCS
+- Rust https://github.com/rust-fuzz/cargo-fuzz
+
+### libFuzzer drop-in replacements
+
+- Fazi https://github.com/landaire/fazi
