@@ -9,10 +9,9 @@
 - Javascript https://github.com/guidovranken/libfuzzer-js
 - Rust https://github.com/rust-fuzz/cargo-fuzz
 - Go https://github.com/dvyukov/go-fuzz
-- Lua (LPM) https://github.com/ligurio/luzer/
+- Lua https://github.com/ligurio/luzer/
 - WASM https://github.com/jonathanmetzman/wasm-fuzzing-demo/
 - C# https://github.com/ispras/FuzzedDataProviderCS
-- Rust https://github.com/rust-fuzz/cargo-fuzz
 
 ### libFuzzer drop-in replacements
 
