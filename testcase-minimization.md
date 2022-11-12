@@ -1,6 +1,7 @@
-### Books
+### Books / Materials
 
 - https://www.debuggingbook.org/
+- https://blog.trailofbits.com/2019/11/11/test-case-reduction/
 
 ### Algorithms and Implementations
 
