@@ -1,4 +1,13 @@
-### libFuzer integrations with languages
+## Projects utilizing or inspired by libFuzzer
+
+### libFuzzer-based engines and frameworks
+
+- Fazi https://github.com/landaire/fazi
+- Nezha https://github.com/nezha-dt/nezha
+- DeepState https://github.com/trailofbits/deepstate
+- Library for structured fuzzing with ProtoBuf https://github.com/google/libprotobuf-mutator
+
+### libFuzzer-based integrations with programming languages
 
 - Swift https://github.com/apple/swift/blob/main/docs/libFuzzerIntegration.md
 - Java https://github.com/CodeIntelligenceTesting/jazzer
@@ -12,7 +21,3 @@
 - Lua https://github.com/ligurio/luzer/
 - WASM https://github.com/jonathanmetzman/wasm-fuzzing-demo/
 - C# https://github.com/ispras/FuzzedDataProviderCS
-
-### libFuzzer drop-in replacements
-
-- Fazi https://github.com/landaire/fazi
