@@ -9,19 +9,14 @@
 
 #### Тестирование ПО
 
-* [Основы тестирования ПО от СКБ Контур](https://ulearn.me/Course/Testing/)
-* [Software Testing - Base Course](https://learn.by/courses/course-v1:EPAM+STI+ext/) - курс Святослава Куликова в ЕПАМ Svyatoslav Kulikov и [книга](http://svyatoslav.biz/software_testing_book/)
-* [Основы тестирования программного обеспечения](https://universarium.org/course/1005)
-* [Основы тестирования ПО](https://itvdn.com/ru/video/testing-process)
+* Курс Святослава Куликова в ЕПАМ и [книга](http://svyatoslav.biz/software_testing_book/)
 * [Основы тестирования программного обеспечения](http://www.intuit.ru/studies/courses/48/48/info)
-* [Школа автоматизации процессов разработки](https://academy.yandex.ru/events/testing/spb-2014/)
-* [Школа тестирования баннерной системы](https://academy.yandex.ru/events/testing/msk-2014/)
 * [Software Testing](http://compsciclub.ru/courses/softwaretesting/2008-spring/)
 * Software Testing 101 ([на английском](http://kspt.ftk.spbstu.ru/media/files/people/akhin/lectures/Software-Testing-101.pdf), [на русском](http://kspt.icc.spbstu.ru/media/files/people/akhin/lectures/Software-Testing-101-ru.pdf))
 * [Software Testing 102](http://kspt.icc.spbstu.ru/media/files/people/akhin/lectures/Software-Testing-102v2.pdf)
 * [Software Testing 103](http://kspt.icc.spbstu.ru/media/files/people/akhin/lectures/Software-Testing-102v3.pdf)
 * [Тестирование ПО](http://kspt.icc.spbstu.ru/2014/course/software-testing)
-* Школа тестирования: [Ручное тестирование и Автоматизация тестирования](https://academy.yandex.ru/events/testing/spb-2016/) ([Youtube](https://www.youtube.com/playlist?list=PLJMRN_6MT0JYItlUeor7YRa0r6-lI8MMR))
+* Школа тестирования: [Youtube](https://www.youtube.com/playlist?list=PLJMRN_6MT0JYItlUeor7YRa0r6-lI8MMR)
 * [Тестирование на основе моделей](https://www.lektorium.tv/course/22774) ([слайды](http://compsciclub.ru/media/slides/modelbasedtesting_2010_spring/2010_04_25_modelbasedtesting_2010_spring_m98ClS2.pdf)), [Youtube](https://www.youtube.com/playlist?list=PL-_cKNuVAYAU1LAGzq5S0ARQjXs3TAY3K) - Кулямин Виктор
 * [Серия семинаров по тестированию (автоматизация)](https://www.youtube.com/playlist?list=PL-_cKNuVAYAV4VSQQK5AWMBImQ8kf6cnr) - Сергей Андреев
 * [Тестирование ПО: Базовый уровень](https://stepik.org/course/16478) - курс основан на официальной программе обучения "Сертифицированный тестировщик ПО Базового уровня" ISTQB и предназначен для подготовки к сдаче сертификационных экзаменов
