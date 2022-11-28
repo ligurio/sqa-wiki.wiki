@@ -2,3 +2,4 @@
 - http://alazar.people.ysu.edu/msr14data/
 - https://github.com/ghasemieh/Duplicated-Bug-Report-Detection-System
 - https://github.com/mozilla/bugbug
+- https://github.com/ispras/casr
