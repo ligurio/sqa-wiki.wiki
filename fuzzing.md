@@ -15,7 +15,9 @@
     - https://github.com/google/atheris
     - https://pypi.org/project/pyfuzzer/
     - (LPM) https://pypi.org/project/atheris-libprotobuf-mutator/
-- Javascript https://github.com/guidovranken/libfuzzer-js
+- Javascript
+    - https://github.com/guidovranken/libfuzzer-js
+    - https://github.com/CodeIntelligenceTesting/jazzer.js
 - Rust https://github.com/rust-fuzz/cargo-fuzz
 - Go https://github.com/dvyukov/go-fuzz
 - Lua https://github.com/ligurio/luzer/
