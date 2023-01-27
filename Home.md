@@ -1,4 +1,4 @@
-Hello, friend and welcome to a wiki!
+Hello, friend, and welcome to a wiki!
 
 This is a place with different articles about software quality and software testing. Feel free to edit articles and participate in writing new ones.
 
@@ -9,18 +9,3 @@ This section collects and organize books in [english](books-in-english) and in [
 Many learning courses in [english](courses-in-english) and in [russian](courses-in-russian) languages. If you like gamification
 in a learning process, take a look at [learning Tools](learning-tools). [Cheatsheets](cheatsheets) can be useful in learning tools.
 [Bugs And Learned Lessons](bugs-and-learned-lessons) helps to study mistakes in software projects.
-
-## Tools and Services
-
-- [Duplicate Bug Reports Detection](Duplicate-Bug-Reports-Detection)
-- [Quality Assurance Tools](Tools)
-- [Features Of A Popular Test Runners](https://bronevichok.ru/posts/test-runners.html)
-- [Testing-As-A-Service](Testing-As-A-Service)
-- [Conformance Test Suites](https://bronevichok.ru/posts/conformance.html)
-- [Test Infrastructure](Test-Infrastructure)
-- [Fault injection](fault-injection)
-- [Continuous Integration services](https://github.com/ligurio/awesome-ci)
-- [Performance](performance)
-
-Community section collects online places where community lives: [chats](Chats) and [mailing lists](Mailing-Lists).
-[Podcasts](Podcasts)
