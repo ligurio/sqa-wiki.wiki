@@ -20,8 +20,6 @@
 - [Testing-As-A-Service](Testing-As-A-Service)
 - [Conformance Test Suites](https://bronevichok.ru/posts/conformance.html)
 - [Test Infrastructure](Test-Infrastructure)
-- [Test Generation](test-generation)
-- [Testcase Minimization](testcase-minimization)
 - [Fault injection](fault-injection)
 - [Program Checkpointing](program-checkpointing)
 - [TTCN-3](TTCN-3)
@@ -31,7 +29,7 @@
 - [Benchmarking testing tools](benchmarking-testing-tools)
 - [Software Testing Report Formats](test-report-formats)
 - [Model checking integrations with programming languages](https://github.com/ligurio/software-quality-wiki/wiki/Model-checking-integrations-with-programming-languages)
-- [Fuzzing](fuzzing)
+- [Automated testing]
 
 **Testing of ...**
 - [Distributed Systems](Testing-Distributed-Systems)
