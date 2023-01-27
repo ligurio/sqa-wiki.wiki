@@ -1,0 +1,25 @@
+### Fuzzing targets generation
+
+- Golang
+    - [Ngolo-fuzzing](https://github.com/catenacyber/ngolo-fuzzing) - Automatic fuzz targets generation for Golang packages
+- C/C++
+    - [UTopia](https://github.com/Samsung/UTopia) - is a tool for automatically generating fuzz drivers from unit tests.
+    - [FUTAG](https://github.com/ispras/Futag) - FUzzing Target Automated Generator.
+    - https://github.com/HexHive/FuzzGen
+    - [FuzzBuilder](https://github.com/hksecurity/FuzzBuilder)
+- Python
+    - HypoFuzz https://hypofuzz.com/docs/roadmap.html
+    - Hypothesis - https://hypothesis.readthedocs.io/en/latest/ghostwriter.html
+    - Hypothesys, https://timothycrosley.github.io/hypothesis-auto/
+- Java
+    - Jazzer with autofuzz, https://www.code-intelligence.com/blog/autofuzz
+- Haskell
+    - https://github.com/nick8325/quickspec
+    - https://hackage.haskell.org/package/quickspec-2.1.5/docs/QuickSpec.html
+    - https://smallbone.se/papers/quickspec2.pdf
+- Lua
+    - Unit test code generator for lua programming language, Conference: 2015 International Conference on Data and Software Engineering (ICoDSE)
+
+References:
+
+- A Case Study on Automated Fuzz Target Generation for Large Codebases - https://arxiv.org/pdf/1907.12214.pdf
