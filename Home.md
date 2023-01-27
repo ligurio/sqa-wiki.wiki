@@ -7,7 +7,7 @@ This is a place with different articles about software quality and software test
 There are many useful learning resources related to software testing, formal methods, static and dynamic analysis and so on.
 This section collects and organize books in [english](books-in-english) and in [russian](books-in-russian) languages.
 Many learning courses in [english](courses-in-english) and in [russian](courses-in-russian) languages. If you like gamification
-in a learning process take a look on [learning Tools](learning-tools). [Cheatsheets](cheatsheets) can be useful in learning tools.
+in a learning process, take a look at [learning Tools](learning-tools). [Cheatsheets](cheatsheets) can be useful in learning tools.
 [Bugs And Learned Lessons](bugs-and-learned-lessons) helps to study mistakes in software projects.
 
 ## Tools and Services
@@ -22,15 +22,5 @@ in a learning process take a look on [learning Tools](learning-tools). [Cheatshe
 - [Continuous Integration services](https://github.com/ligurio/awesome-ci)
 - [Performance](performance)
 
-## Testing of ...
-
-- [Distributed Systems](Testing-Distributed-Systems)
-- [UI](UI-Testing)
-- [Operating Systems](OS-Testing)
-- [Localization](Localization)
-- [UX](UX-Testing)
-- [Machine Learning Models](Machine-Learning-Models)
-- [Compilers](Compilers)
-
-Community section collects online places where community lives: [chats](Chats) and  [mailing Lists](Mailing-Lists).
+Community section collects online places where community lives: [chats](Chats) and [mailing lists](Mailing-Lists).
 [Podcasts](Podcasts)
