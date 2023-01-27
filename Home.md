@@ -18,7 +18,6 @@ in a learning process take a look on [learning Tools](learning-tools). [Cheatshe
 - [Testing-As-A-Service](Testing-As-A-Service)
 - [Conformance Test Suites](https://bronevichok.ru/posts/conformance.html)
 - [Test Infrastructure](Test-Infrastructure)
-- [Test Generation](test-generation)
 - [Fault injection](fault-injection)
 - [Continuous Integration services](https://github.com/ligurio/awesome-ci)
 - [Performance](performance)
