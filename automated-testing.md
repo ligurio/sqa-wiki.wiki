@@ -1,3 +1,4 @@
 - [Fuzzing](fuzzing)
 - [Test Generation](test-generation)
 - [Testcase Minimization](testcase-minimization)
+- [Duplicate Bug Reports Detection](Duplicate-Bug-Reports-Detection)
