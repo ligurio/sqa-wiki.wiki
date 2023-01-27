@@ -1,5 +1,4 @@
 - [libFuzzer ecosystem](libfuzzer-ecosystem)
-- [Fuzzing](fuzzing)
 - [Test Generation](test-generation)
 - [Fuzzing targets generation](fuzzing-targets-generation)
 - [Testcase Minimization](testcase-minimization)
