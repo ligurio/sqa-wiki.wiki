@@ -41,6 +41,8 @@
 
 ## Coq
 
+- https://www.cs.cornell.edu/courses/cs3110/2018sp/a5/coq-tactics-cheatsheet.html
+- https://www.inf.ed.ac.uk/teaching/courses/tspl/cheatsheet.pdf
 - https://github.com/andrejbauer/Homotopy/blob/master/OberwolfachTutorial/cheatsheet.tex
 - https://github.com/tmiya/coq/blob/master/totorial20120216/coqcheatsheet.pdf
 
