@@ -41,11 +41,12 @@ It’s common that new teams or projects start with slow and inefficient pipelin
 - Profile build system to eliminate bottlenecks:
   - [ninjatracing](https://github.com/nico/ninjatracing) - converts `.ninja_log` files to chrome's `about:tracing` format.
   - [buildbloat](https://github.com/nico/buildbloat) converts [ninja](http://martine.github.io/ninja/) build logs to [webtreemap](https://github.com/martine/webtreemap) JSON files.
+  - [Debugging Build Performance](https://android.googlesource.com/platform/build/soong/+/HEAD/docs/perf.md)
 - Use parallel mode.
   - Make - option `-j`
   - Ninja - option `-j`
   - CMake - https://www.kitware.com//cmake-building-with-all-your-cores/
-- Replace Make with Ninja.
+- Use fast build system. In some projects, Ninja could be faster than Make. CMake supports both build systems, so you could compare build time for both and choose a fastest.
 - Replace default linker with [Mold](https://github.com/rui314/mold). Faster in 17 times in comparison with GNU gold and 3-5 times in comparison with LLVM lld.
 - [Include what you use](https://include-what-you-use.org/) - is a tool for use with clang to analyze `#includes` in C and C++ source files.
 - Use cache
@@ -65,14 +66,18 @@ It’s common that new teams or projects start with slow and inefficient pipelin
 
 ##  Running e2e tests
 
+- Test frameworks:
+  - Speeding up pytest: https://github.com/zupo/awesome-pytest-speedup
+  - Javascript: [Speeding up Javascript Test Time 1000x](https://medium.com/shyp-engineering/speeding-up-javascript-test-time-1000x-460c528418e7)
+- Profile your tests to eliminate bottlenecks:
+  - Python [pytest-profiling](https://pypi.org/project/pytest-profiling/), read [Profiling and improving the runtime of a large pytest test suite](https://www.niklas-meinzer.de/post/2019-07_pytest-performance/).
+  - Ruby [test-prof](https://github.com/test-prof/test-prof)
 - Fail fast
 - Parallel execution
-- Profile your tests to eliminate bottlenecks:
-  - Python [pytest-profiling](https://pypi.org/project/pytest-profiling/)
-  - Ruby [test-prof](https://github.com/test-prof/test-prof)
-- Test prioritization
-- Test minimization
-- Test impact analysis
+- Test prioritization (TODO)
+- Test minimization (TODO)
+- Test impact analysis (TODO)
 
 ## Setup test environment
 
+- [DjangoCon 2021 | Speed up your tests with setUpTestData](https://www.youtube.com/watch?v=_8qLxaWMdzE)
