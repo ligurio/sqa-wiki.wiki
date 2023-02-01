@@ -1,6 +1,14 @@
 There is an [article](https://bronevichok.ru/posts/regression.html) in Russian about speeding up building and testing in CI.
 This page contains a list of tools that helps with speedup.
 
+CI/CD Pipelines are the fundamental building blocks for CI/CD. Making pipelines more efficient helps you save developer time, which:
+
+- Speeds up your DevOps processes
+- Reduces costs
+- Shortens the development feedback loop
+
+It’s common that new teams or projects start with slow and inefficient pipelines, and improve their configuration over time through trial and error. A better process is to use pipeline features that improve efficiency right away, and get a faster software development lifecycle earlier.
+
 ## Fast source code checkout
 
 - Use `--depth N` in Git.
@@ -10,8 +18,16 @@ This page contains a list of tools that helps with speedup.
 
 ## Hints with CI setup
 
+- Profile your CI to eliminate bottlenecks:
+  - [github-actions-profile](https://github.com/utgwkk/github-actions-profiler) - is a profiler for GitHub Actions workflow.
+- Analyze the performance of your pipeline to find ways to improve efficiency.
+  - [Spendesk/github-actions-exporter](https://github.com/Spendesk/github-actions-exporter) - github-actions-exporter for Prometheus.
+  - [mvisonneau/gitlab-ci-pipelines-exporter](https://github.com/mvisonneau/gitlab-ci-pipelines-exporter) - Prometheus / OpenMetrics exporter for GitLab CI pipelines insights.
+  - [cpanato/github_actions_exporter](https://github.com/cpanato/github_actions_exporter) - Prometheus exporter exposing [GitHub Actions](https://github.com/features/actions) metrics.
+  - [Gitlab CI](https://docs.gitlab.com/ee/ci/pipelines/pipeline_efficiency.html) helps with pipeline efficiency.
 - Ignoring paths with non-relevant files
   - Github CI: `paths-ignore` ([Documentation](https://docs.github.com/en/actions/using-workflows/workflow-syntax-for-github-actions#example-excluding-paths))
+  - Gitlab CI: `rules:changes` ([Documentation](https://docs.gitlab.com/ee/ci/yaml/index.html#ruleschanges))
 - Use caching dependencies
   - Github Actions ([Documentation](https://docs.github.com/en/actions/using-workflows/caching-dependencies-to-speed-up-workflows))
 
@@ -22,7 +38,7 @@ This page contains a list of tools that helps with speedup.
 
 ## Compilation and linking
 
-- Profile build system
+- Profile build system to eliminate bottlenecks:
   - [ninjatracing](https://github.com/nico/ninjatracing) - converts `.ninja_log` files to chrome's `about:tracing` format.
   - [buildbloat](https://github.com/nico/buildbloat) converts [ninja](http://martine.github.io/ninja/) build logs to [webtreemap](https://github.com/martine/webtreemap) JSON files.
 - Use parallel mode.
@@ -51,13 +67,12 @@ This page contains a list of tools that helps with speedup.
 
 - Fail fast
 - Parallel execution
-- Profile your tests
+- Profile your tests to eliminate bottlenecks:
   - Python [pytest-profiling](https://pypi.org/project/pytest-profiling/)
   - Ruby [test-prof](https://github.com/test-prof/test-prof)
 - Test prioritization
 - Test minimization
 - Test impact analysis
-
 
 ## Setup test environment
 
