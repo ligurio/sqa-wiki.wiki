@@ -22,6 +22,7 @@
 - [Fault injection](fault-injection)
 - [TTCN-3](TTCN-3)
 - [Continuous Integration](https://github.com/ligurio/awesome-ci)
+- [Speedup your CI](speedup-your-ci)
 - [Performance](performance)
   - [Benchmarking testing tools](benchmarking-testing-tools)
 - [Software Testing Report Formats](test-report-formats)
