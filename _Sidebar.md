@@ -29,6 +29,10 @@
 
 **Functional testing**
 - [Automated testing](automated-testing)
+  - [libFuzzer ecosystem](libfuzzer-ecosystem)
+  - [Fuzzing targets generation](fuzzing-targets-generation)
+  - [Testcase Minimization](testcase-minimization)
+  - [Duplicate Bug Reports Detection](Duplicate-Bug-Reports-Detection)
 - By type:
   - [Distributed Systems](Testing-Distributed-Systems)
   - [UI](UI-Testing)
