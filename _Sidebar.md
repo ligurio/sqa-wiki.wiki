@@ -26,6 +26,8 @@
 - [Performance](performance)
   - [Benchmarking testing tools](benchmarking-testing-tools)
 - [Software Testing Report Formats](test-report-formats)
+- Formal Specification
+  - [Alloy Analyzer](alloy-analyzer)
 
 **Functional testing**
 - [Automated testing](automated-testing)
