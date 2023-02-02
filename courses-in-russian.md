@@ -16,15 +16,15 @@
 * [Серия семинаров по тестированию (автоматизация)](https://www.youtube.com/playlist?list=PL-_cKNuVAYAV4VSQQK5AWMBImQ8kf6cnr) - cерия семинаров по тестированию (автоматизация) в CSC.
 * [Тестирование ПО: Базовый уровень](https://stepik.org/course/16478) - курс на платформе Stepik, основан на официальной программе обучения "Сертифицированный тестировщик ПО Базового уровня" ISTQB и предназначен для подготовки к сдаче сертификационных экзаменов.
 
-#### Формальная верификация ПО
+#### Формальная верификация и спецификация ПО
 
 * [Верификация программ на моделях](https://www.youtube.com/user/ksavenkov/playlists) - курс Константина Савенкова в МГУ о моделировании с помощью SPIN/Promela.
 * [Верификация параллельных и распределенных программных систем](https://www.lektorium.tv/course/22862?id=22862) ([Youtube](https://www.youtube.com/playlist?list=PL-_cKNuVAYAUw3pNeradNr8zwOXKQ1IZA)) - Юрий Карпов
 * [Верификация программного обеспечения](http://www.intuit.ru/studies/courses/1040/209/info) - курс от ИНТУИТ от Никиты Налютина и Сергея Синицына.
-* [Software Verification](http://compsciclub.ru/courses/softwareverification/2008-spring/)
+* [Software Verification](http://compsciclub.ru/courses/softwareverification/2008-spring/) - курс в CSC Натальи Шарыгиной про model checking.
 * [Введение в формальные методы верификации программ](http://sp.cs.msu.ru/courses/vmp/kamkin_mc2018.pdf) -- А.С. Камкин
 * [Методы верификации программного обеспечения](https://www.ispras.ru/publications/2008/methods_of_software_verification/) -- В.В. Кулямин
 * [Формальная спецификация и верификация программ](https://www.youtube.com/playlist?list=PLk5aZ4JAk_ZO32dammZRXxnSGhUSjOJzZ) ([практикум](http://mfsp.cmc.msu.ru/w/wp-content/uploads/2015/07/Deductive-Verification-Practicum.pdf)) - курс лекций Александра Петренко из ИСП РАН на ВМК МГУ.
 * [Введение в язык формальной верификации Coq](https://compsciclub.ru/courses/intro-to-coq/2019-autumn/about/) - Антон Трунов
 * [Введение в верификацию программ](https://www.youtube.com/playlist?list=PLQ-XJe6nVU5BwX1gV80aDhwW0Jt3tipIY) - Антон Трунов (спецкурс для МФТИ)
-* MIPT 2020 Инженерный подход к разработке ПО: [Лекции](https://github.com/vasil-sd/engineering-sw-hw-model-checking-letures), [Видео](https://www.youtube.com/playlist?list=PLUWxg0t04t1dxOl2Na9WWotLnTuz-AO3Q) - Васил Дядов
+* Инженерный подход к разработке ПО - курс Васила Дядова в MIPT 2020. Во время курса студенты разрабатывают формальные спецификации аллокатора памяти и сборщика мусора в Alloy Analyzer. [Лекции](https://github.com/vasil-sd/engineering-sw-hw-model-checking-letures), [видео](https://www.youtube.com/playlist?list=PLUWxg0t04t1dxOl2Na9WWotLnTuz-AO3Q).
