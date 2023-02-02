@@ -10,9 +10,3 @@
 - [A Survey of Compiler Testing](https://software-lab.org/publications/csur2019_compiler_testing.pdf)
 - [EMI-based Compiler Testing](https://web.cs.ucdavis.edu/~su/emi-project/)
 - Equivalence Modulo Inputs
-
-## Tools
-
-- csmith
-- [creduce](https://github.com/csmith-project/creduce)
-- yarpgen https://github.com/intel/yarpgen
