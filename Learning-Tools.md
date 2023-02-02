@@ -42,15 +42,6 @@
 - [Verigames](http://verigames.com/)
 - [Edukera](https://www.edukera.com/)
 
-### Coq
-
-- https://math-comp.github.io/mcb/
-
-### TLA+
-
-- [Learn TLA](https://learntla.com/introduction/)
-- [tla_workshop](https://github.com/parlarjb/tla_workshop)
-
 ### Software Testing
 
 - PathCrawler Online http://pathcrawler-online.com:8080/
