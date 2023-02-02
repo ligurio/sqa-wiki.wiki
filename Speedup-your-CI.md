@@ -13,6 +13,7 @@ It’s common that new teams or projects start with slow and inefficient pipelin
 
 - Code layout
   Good structure of files in a project helps to make proper dependencies. The rule of thumb is putting tests on the same level with source code that these tests covers. See recommendations for CMake in [How to structure your project](https://cliutils.gitlab.io/modern-cmake/chapters/basics/structure.html).
+- Replace asynchronous synchronization (`sleep()`) with synchronous one in tests and production source code.
 
 ## Fast source code checkout
 
