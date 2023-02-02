@@ -101,6 +101,9 @@
 
 ##### Model Checking
 
+
+### TLA+
+
 * SPIN/Promela [Model Checking Concurrent Programs](http://cnx.org/content/col10294/1.3)
 * [Software Verification](https://www.youtube.com/playlist?list=PL-_cKNuVAYAUsh0QIh_zd58V4Ekmer23D) - Natasha Sharygina
 * [Alloy Courses](http://alloytools.org/citations/courses.html)
@@ -115,3 +118,5 @@
 * TLA+ [SUNY Buffalo: CSE 4/586 Distributed Systems](https://cse.buffalo.edu/~demirbas/course.pdf)  ([Notes](http://muratbuffalo.blogspot.com/2015/01/my-experience-with-using-tla-in.html))
 * TLA+ [Portland State: CS410/510 Practical Specification and Verification](https://web.cecs.pdx.edu/~apt/cs510spec/)
 * TLA+ [University of Wellington: SWEN421 - Formal Software Engineering](https://ecs.wgtn.ac.nz/Courses/SWEN421_2020T1/CourseOutline)
+* TLA+ [Learn TLA](https://learntla.com/introduction/)
+* TLA+ [tla_workshop](https://github.com/parlarjb/tla_workshop)
