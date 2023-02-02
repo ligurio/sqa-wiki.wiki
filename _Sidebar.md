@@ -24,7 +24,6 @@
 - [Continuous Integration](https://github.com/ligurio/awesome-ci)
 - [Speedup your CI](speedup-your-ci)
 - [Performance](performance)
-  - [Benchmarking testing tools](benchmarking-testing-tools)
 - [Software Testing Report Formats](test-report-formats)
 - Formal Specification
   - [Alloy Analyzer](alloy-analyzer)
