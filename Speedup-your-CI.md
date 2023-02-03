@@ -57,13 +57,13 @@ It’s common that new teams or projects start with slow and inefficient pipelin
 - Replace default linker with [Mold](https://github.com/rui314/mold). Faster in 17 times in comparison with GNU gold and 3-5 times in comparison with LLVM lld.
 - [Include what you use](https://include-what-you-use.org/) - is a tool for use with clang to analyze `#includes` in C and C++ source files.
 - Use cache
-  - [ccache](https://ccache.dev/) - is cache is a compiler cache. ccache could speed up your build in 30 (!) times. See [performance](https://ccache.dev/performance.html) results.
+  -[ccache](https://ccache.dev/) - is cache is a compiler cache. `ccache` could speed up your build in 30 (!) times. See [performance](https://ccache.dev/performance.html) results.
   - [sccache](https://github.com/mozilla/sccache) - is ccache with cloud storage. Supported C, C++ and Rust.
   - [firebuild](https://firebuild.com/) - is an automatic build accelerator. It works by caching the outputs of executed commands and replaying the results when the same commands are executed with the same parameters within the same environment.
 - Use distributed compilation (boost 2-4 times)
   - [Goma](https://chromium.googlesource.com/infra/goma/) (C/C++) - is a distributed compiler service for open-source project such as Chromium and Android. It's some kind of replacement of distcc+ccache. Used by Google.
   - [nocc](https://github.com/VKCOM/nocc) (C/C++) - is distributed C++ compiler. Used by VK.
-  - [distcc](https://www.distcc.org/) is a fast, free distributed C/C++ compiler.
+  - [distcc](https://www.distcc.org/) is a fast, free distributed C/C++ compiler. See performance [results].(https://www.distcc.org/benchmark.html)
   - [icecream](https://github.com/icecc/icecream) - is a distributed compiler with a central scheduler to share build load. Created by SUSE.
 
 ## Running unit tests
@@ -84,7 +84,9 @@ It’s common that new teams or projects start with slow and inefficient pipelin
 - Parallel execution
 - Test prioritization (TODO)
 - Test minimization (TODO)
-- Test impact analysis (TODO)
+- Use test selection
+  - Ruby: [Crystalball](https://github.com/toptal/crystalball)
+  - Python: https://python-tia.readthedocs.io/en/latest/alternatives.html
 
 ## Setup test environment
 
