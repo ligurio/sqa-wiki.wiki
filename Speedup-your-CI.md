@@ -63,7 +63,7 @@ It’s common that new teams or projects start with slow and inefficient pipelin
 - Use distributed compilation (boost 2-4 times)
   - [Goma](https://chromium.googlesource.com/infra/goma/) (C/C++) - is a distributed compiler service for open-source project such as Chromium and Android. It's some kind of replacement of distcc+ccache. Used by Google.
   - [nocc](https://github.com/VKCOM/nocc) (C/C++) - is distributed C++ compiler. Used by VK.
-  - [distcc](https://www.distcc.org/) is a fast, free distributed C/C++ compiler. See performance [results].(https://www.distcc.org/benchmark.html)
+  - [distcc](https://www.distcc.org/) is a fast, free distributed C/C++ compiler. See performance [results](https://www.distcc.org/benchmark.html).
   - [icecream](https://github.com/icecc/icecream) - is a distributed compiler with a central scheduler to share build load. Created by SUSE.
 
 ## Running unit tests
