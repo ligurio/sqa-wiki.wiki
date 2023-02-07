@@ -48,7 +48,8 @@
 - [LibFuzzer Wokshop](https://github.com/Dor1s/libfuzzer-workshop)
 - [LibFuzzer Tutorial](https://github.com/google/fuzzer-test-suite/blob/master/tutorial/libFuzzerTutorial.md)
 
-### Z3
+### Formal verification and specification
 
+- Lean: [Proofs about programs](https://busy-beavers.tigyog.app/proofs-about-programs)
 - [Interactive Z3 Guide](https://rise4fun.com/z3/tutorial/guide)
 - [Z3 Tutorial](https://github.com/philzook58/z3_tutorial_2020)
