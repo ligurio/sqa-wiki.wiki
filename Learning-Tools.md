@@ -1,20 +1,21 @@
-### Software Testing
+### Web Testing
 
-- https://todomvc.com/examples
 - http://testingchallenges.thetestingmap.org - Testing Challenges
 - https://playground.learnqa.ru/puzzle/triangle - Тестирование программы, которая определяет тип треугольника по трем его сторонам.
 - http://qainterview.pythonanywhere.com/ - The greatest factorial calculator
-- `API` https://reqres.in/ - Test your front-end against a real API
-- `API` http://httpbin.org/ - A simple HTTP Request & Response Service.
-- `API` http://petstore.swagger.io/ - This is a sample server Petstore server
 - https://xndev.com/palindrome/
-- http://demo.guru99.com/
-- http://automationpractice.com/
-- http://demowebshop.tricentis.com/ - Demo Web Shop
-- https://phptravels.com/demo/
-- `performance` http://computer-database.gatling.io/ - Computer database
-- `performance` http://blazedemo.com/ - Simple Travel Agency
-- chaos engineering https://chaos-mesh.org/interactiveTutorial
+- Demo Web Shop http://demowebshop.tricentis.com/
+
+#### Load Testing
+
+- http://computer-database.gatling.io/ - Computer database
+- http://blazedemo.com/ - Simple Travel Agency
+
+#### API 
+
+- https://reqres.in/ - Test your front-end against a real API
+- http://httpbin.org/ - A simple HTTP Request & Response Service.
+- http://petstore.swagger.io/ - This is a sample server Petstore server
 
 ### Anki
 
@@ -42,7 +43,7 @@
 - [Verigames](http://verigames.com/)
 - [Edukera](https://www.edukera.com/)
 
-### Software Testing
+### Fuzzing Tutorials
 
 - PathCrawler Online http://pathcrawler-online.com:8080/
 - [LibFuzzer Wokshop](https://github.com/Dor1s/libfuzzer-workshop)
