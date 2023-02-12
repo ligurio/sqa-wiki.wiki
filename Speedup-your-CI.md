@@ -56,8 +56,8 @@ It’s common that new teams or projects start with slow and inefficient pipelin
 - Use fast build system. In some projects, Ninja could be faster than Make. CMake supports both build systems, so you could compare build time for both and choose the fastest. See [build time comparison](https://mesonbuild.com/Simple-comparison.html). 
 - Replace default linker with [Mold](https://github.com/rui314/mold). Faster in 17 times in comparison with GNU gold and 3-5 times in comparison with LLVM lld.
 - [Include what you use](https://include-what-you-use.org/) - is a tool for use with clang to analyze `#includes` in C and C++ source files.
-- Use cache
-  -[ccache](https://ccache.dev/) - is cache is a compiler cache. `ccache` could speed up your build in 30 (!) times. See [performance](https://ccache.dev/performance.html) results.
+- Use cache:
+  -[ccache](https://ccache.dev/) - is a compiler cache. `ccache` could speed up your build in 30 (!) times. See [performance](https://ccache.dev/performance.html) results.
   - [sccache](https://github.com/mozilla/sccache) - is ccache with cloud storage. Supported C, C++ and Rust.
   - [firebuild](https://firebuild.com/) - is an automatic build accelerator. It works by caching the outputs of executed commands and replaying the results when the same commands are executed with the same parameters within the same environment.
 - Use distributed compilation (boost 2-4 times)
