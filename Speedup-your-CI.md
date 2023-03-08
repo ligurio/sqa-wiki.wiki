@@ -91,3 +91,9 @@ It’s common that new teams or projects start with slow and inefficient pipelin
 ## Setup test environment
 
 - [DjangoCon 2021 | Speed up your tests with setUpTestData](https://www.youtube.com/watch?v=_8qLxaWMdzE)
+
+
+
+### References
+
+- [Get up to speed with partial clone and shallow clone](https://github.blog/2020-12-21-get-up-to-speed-with-partial-clone-and-shallow-clone/)
