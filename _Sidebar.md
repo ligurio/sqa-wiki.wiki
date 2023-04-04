@@ -27,6 +27,7 @@
 - [Software Testing Report Formats](test-report-formats)
 - Formal Specification
   - [Alloy Analyzer](alloy-analyzer)
+- [Glossary](Glossary)
 
 **Functional testing**
 - [Automated testing](automated-testing)
