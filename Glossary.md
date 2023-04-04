@@ -2,11 +2,9 @@
 ![image](https://user-images.githubusercontent.com/1151557/201519610-f2a088b9-2954-471c-b0f0-606216cd30fd.png)
 -->
 
-# Glossary
-
 ### C
 
-Coverage: Some information about the behaviour of the target when it executes a given input. Coverage is usually represented as feature set that the input has triggered in the target.
+Coverage: Some information about the behaviour of the target when it executes a given input. Coverage is usually represented as the feature set that the input has triggered in the target.
 
 <strong><a id="Corpus" href="#Corpus">Corpus</a></strong>: (also **test corpus**, or **fuzzing corpus**) (*plural*: corpora) A set of [test inputs](#test-input). In most contexts, it refers to a set of minimal test inputs that generate maximal code coverage.
 
