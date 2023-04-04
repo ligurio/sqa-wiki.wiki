@@ -3,6 +3,7 @@
 ### [Main page](https://github.com/ligurio/software-quality-wiki/wiki)
 
 **Learning**
+- [Glossary](Glossary)
 - Books:
   - [English](books-in-english)
   - [Russian](books-in-russian)
@@ -27,7 +28,6 @@
 - [Software Testing Report Formats](test-report-formats)
 - Formal Specification
   - [Alloy Analyzer](alloy-analyzer)
-- [Glossary](Glossary)
 
 **Functional testing**
 - [Automated testing](automated-testing)
