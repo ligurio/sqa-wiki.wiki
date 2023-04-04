@@ -1,6 +1,4 @@
-<!--
 ![image](https://user-images.githubusercontent.com/1151557/201519610-f2a088b9-2954-471c-b0f0-606216cd30fd.png)
--->
 
 ### C
 
