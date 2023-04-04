@@ -10,7 +10,7 @@
 - Python
     - HypoFuzz https://hypofuzz.com/docs/roadmap.html
     - Hypothesis - https://hypothesis.readthedocs.io/en/latest/ghostwriter.html
-    - Hypothesys, https://timothycrosley.github.io/hypothesis-auto/
+    - Hypothesis, https://timothycrosley.github.io/hypothesis-auto/
 - Java
     - Jazzer with autofuzz, https://www.code-intelligence.com/blog/autofuzz
 - Haskell
