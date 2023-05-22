@@ -5,6 +5,8 @@
 - C/C++
     - [UTopia](https://github.com/Samsung/UTopia) - is a tool for automatically generating fuzz drivers from unit tests.
     - [FUTAG](https://github.com/ispras/Futag) - FUzzing Target Automated Generator.
+    - https://github.com/UnitTestBot/UTBotCpp- tool that generates unit test by C/C++ source code,
+      trying to reach all branches and maximize code coverage.
     - https://github.com/HexHive/FuzzGen
     - [FuzzBuilder](https://github.com/hksecurity/FuzzBuilder)
 - Python
