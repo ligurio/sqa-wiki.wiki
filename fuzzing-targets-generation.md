@@ -19,6 +19,8 @@
     - https://smallbone.se/papers/quickspec2.pdf
 - Lua
     - Unit test code generator for lua programming language, Conference: 2015 International Conference on Data and Software Engineering (ICoDSE)
+- Golang
+    - https://github.com/thepudds/fzgen - auto-generation Go 1.18 fuzzing wrappers from normal code. Finds buggy call sequences, including data races & deadlocks. Supports rich signature types.
 
 References:
 
