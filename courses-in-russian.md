@@ -9,13 +9,31 @@
 
 ## Тестирование ПО
 
-* Курс Святослава Куликова в ЕПАМ и [книга](http://svyatoslav.biz/software_testing_book/)
-* [Основы тестирования программного обеспечения](http://www.intuit.ru/studies/courses/48/48/info)
-* [Software Testing](http://compsciclub.ru/courses/softwaretesting/2008-spring/) - небольшой курс в рамках CSC по тестированию ПО от Mauro Pezzo.
-* Школа автоматизации процессов разработки 2014 - курс для начинающих от инженеров Яндекса. Плейлист на [Youtube](https://www.youtube.com/playlist?list=PLJMRN_6MT0JYItlUeor7YRa0r6-lI8MMR).
-* [Тестирование на основе моделей](https://www.lektorium.tv/course/22774) - Кулямин Виктор. Материалы: [слайды](http://compsciclub.ru/media/slides/modelbasedtesting_2010_spring/2010_04_25_modelbasedtesting_2010_spring_m98ClS2.pdf), [видео](https://www.youtube.com/playlist?list=PL-_cKNuVAYAU1LAGzq5S0ARQjXs3TAY3K)
-* [Серия семинаров по тестированию (автоматизация)](https://www.youtube.com/playlist?list=PL-_cKNuVAYAV4VSQQK5AWMBImQ8kf6cnr) - cерия семинаров по тестированию (автоматизация) в CSC.
-* [Тестирование ПО: Базовый уровень](https://stepik.org/course/16478) - курс на платформе Stepik, основан на официальной программе обучения "Сертифицированный тестировщик ПО Базового уровня" ISTQB и предназначен для подготовки к сдаче сертификационных экзаменов.
+**Видеолекции для специалистов в области информационной безопасности**
+
+Короткие видеолекции на тему фаззинга, статического анализа, динамического символьного выполнения и др. То, что надо, если вы хотите погрузиться в тему или планируете внедрять SDL в проекте. И не обращайте внимание на пометку "для специалистов в области информационной безопасности", лекции будут полезны всем, кто так или иначе связан с разработкой безопасного ПО. Видеозаписи: https://bdu.fstec.ru/education
+
+**Курс Святослава Куликова в ЕПАМ и [книга](http://svyatoslav.biz/software_testing_book/)**
+
+**[Основы тестирования программного обеспечения](http://www.intuit.ru/studies/courses/48/48/info)**
+
+**[Software Testing](http://compsciclub.ru/courses/softwaretesting/2008-spring/)**
+
+Небольшой курс в рамках CSC по тестированию ПО от Mauro Pezzo.
+
+**Школа автоматизации процессов разработки**
+
+Курс для начинающих тестировщиков от инженеров Яндекса. Материалы: [видео](https://www.youtube.com/playlist?list=PLJMRN_6MT0JYItlUeor7YRa0r6-lI8MMR).
+
+**[Тестирование на основе моделей](https://www.lektorium.tv/course/22774)** - Кулямин Виктор. Материалы: [слайды](http://compsciclub.ru/media/slides/modelbasedtesting_2010_spring/2010_04_25_modelbasedtesting_2010_spring_m98ClS2.pdf), [видео](https://www.youtube.com/playlist?list=PL-_cKNuVAYAU1LAGzq5S0ARQjXs3TAY3K)
+
+**[Серия семинаров по тестированию (автоматизация)](https://www.youtube.com/playlist?list=PL-_cKNuVAYAV4VSQQK5AWMBImQ8kf6cnr)**
+
+Серия семинаров по тестированию (автоматизация) в CSC.
+
+**[Тестирование ПО: Базовый уровень](https://stepik.org/course/16478)**
+
+Курс на платформе Stepik, основан на официальной программе обучения "Сертифицированный тестировщик ПО Базового уровня" ISTQB и предназначен для подготовки к сдаче сертификационных экзаменов.
 
 ## Формальная верификация и спецификация ПО
 
