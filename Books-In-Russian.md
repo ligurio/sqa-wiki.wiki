@@ -2,9 +2,9 @@
 
 Практически исчерпывающий список литературы с 1973 года по настоящее время по тестированию ПО с небольшими рецензиями - [Что почитать о тестировании ПО?](https://bronevichok.ru/posts/books-sqa.html.)
 
-**[Основы программной инженерии](https://github.com/ligurio/swebok-ru)**
+**Основы программной инженерии**
 
-Перевод на русский язык SWEBOK 2004, Software Engineering Body of Knowledge (Свод знаний по программной инженерии).
+Перевод на русский язык SWEBOK 2004, Software Engineering Body of Knowledge (Свод знаний по программной инженерии). Материалы: https://github.com/ligurio/swebok-ru.
 
 **[Test-Driven Development in Practice](https://github.com/risik/tdd-book)** - Сергей Борисов
 
