@@ -11,7 +11,7 @@
 
 * Курс Святослава Куликова в ЕПАМ и [книга](http://svyatoslav.biz/software_testing_book/)
 * [Основы тестирования программного обеспечения](http://www.intuit.ru/studies/courses/48/48/info)
-* [Software Testing](http://compsciclub.ru/courses/softwaretesting/2008-spring/)- небольшой курс в рамках CSC по тестированию ПО от Mauro Pezzo.
+* [Software Testing](http://compsciclub.ru/courses/softwaretesting/2008-spring/) - небольшой курс в рамках CSC по тестированию ПО от Mauro Pezzo.
 * Школа автоматизации процессов разработки 2014 - курс для начинающих от инженеров Яндекса. Плейлист на [Youtube](https://www.youtube.com/playlist?list=PLJMRN_6MT0JYItlUeor7YRa0r6-lI8MMR).
 * [Тестирование на основе моделей](https://www.lektorium.tv/course/22774) - Кулямин Виктор. Материалы: [слайды](http://compsciclub.ru/media/slides/modelbasedtesting_2010_spring/2010_04_25_modelbasedtesting_2010_spring_m98ClS2.pdf), [видео](https://www.youtube.com/playlist?list=PL-_cKNuVAYAU1LAGzq5S0ARQjXs3TAY3K)
 * [Серия семинаров по тестированию (автоматизация)](https://www.youtube.com/playlist?list=PL-_cKNuVAYAV4VSQQK5AWMBImQ8kf6cnr) - cерия семинаров по тестированию (автоматизация) в CSC.
