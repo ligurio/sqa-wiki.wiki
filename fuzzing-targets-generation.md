@@ -9,6 +9,7 @@
       trying to reach all branches and maximize code coverage.
     - https://github.com/HexHive/FuzzGen
     - [FuzzBuilder](https://github.com/hksecurity/FuzzBuilder)
+    - [Auto-Fuzz](https://github.com/ossf/fuzz-introspector/tree/main/tools/auto-fuzz) (JVM, Python, C/C++)
 - Python
     - HypoFuzz https://hypofuzz.com/docs/roadmap.html
     - Hypothesis - https://hypothesis.readthedocs.io/en/latest/ghostwriter.html
