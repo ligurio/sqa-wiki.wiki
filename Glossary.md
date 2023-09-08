@@ -67,6 +67,7 @@ a [fuzzer build](#fuzzer_build).
 
 ### References
 
+- https://github.com/ossf/fuzz-introspector/blob/main/doc/Glossary.md
 - (Fuzzing) https://github.com/google/centipede#terminology
 - (Fuzzing) https://github.com/google/fuzzing/blob/master/docs/glossary.md
 - (Fuzzing) https://google.github.io/clusterfuzz/reference/glossary/
