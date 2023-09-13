@@ -78,6 +78,7 @@
 * parallel lcov https://github.com/mozilla/grcov
 * https://github.com/Telmo/thong
 * https://github.com/mavak/trucov
+* **(!)** https://github.com/xaizek/uncov
 
 # Test Runners
 
