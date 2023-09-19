@@ -20,6 +20,7 @@ Comparison: https://langston-barrett.github.io/treereduce/overview.html#comparis
   - Python https://github.com/MarkusTeufelberger/afl-ddmin-mod/blob/master/afl-ddmin-mod.py
   - Perl https://github.com/mpflanzer/delta/blob/master/delta
   - JS https://github.com/wala/jsdelta
+  - Rust https://github.com/jubnzv/dd
   - https://en.wikipedia.org/wiki/Delta_debugging#Software
   - https://github.com/MarkusTeufelberger/afl-ddmin-mod
 - [halfempty](https://github.com/googleprojectzero/halfempty)
