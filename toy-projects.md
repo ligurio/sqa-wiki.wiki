@@ -5,6 +5,9 @@
 
 ### SMT
 
+- SAT-MICRO: petit mais costaud! - Sylvain Conchon, Johannes Kanig, Stéphane Lescuyer, https://inria.hal.science/inria-00202831/document
+  - Haskell version, https://hackage.haskell.org/package/sat-micro-hs
+  - OCaml version, https://gist.github.com/Drup/4dc772ff82940608834fc65e3b80f583
 - Semantics and applications to verification - Sylvain Conchon, Antoine Miné and Xavier Rival, https://www.di.ens.fr/~rival/semverif-2016/
   - toy-smt in OCaml, https://github.com/Ekdohibs/toy-smt
 - A poor man’s MaxSMT, https://yurichev.com/blog/maxsmt/
@@ -19,6 +22,7 @@
 ### Model Checker
 
 - Build your own model checker in one month - Jin Song Dong, Jun Sun, https://ieeexplore.ieee.org/document/6606751
+- X.21 Analysis Revisited: the Micro-Tracer, AT&T Bell Laboratories, Technical Memorandum 11271-8710230-12, October 23, 1987. [(PDF)](https://spinroot.com/gerard/pdf/micro87.pdf). Source code - https://spinroot.com/gerard/micro.html
 
 ### Fuzzing Engine
 
