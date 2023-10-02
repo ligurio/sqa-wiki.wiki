@@ -1,6 +1,6 @@
 ### Theorem Prover
 
-- [Designing a Theorem Prover](https://www.cl.cam.ac.uk/techreports/UCAM-CL-TR-192.pdf), Lawrence C Paulson
+- [Designing a Theorem Prover](https://www.cl.cam.ac.uk/techreports/UCAM-CL-TR-192.pdf), Lawrence C Paulson, [slides](https://www.inf.ed.ac.uk/teaching/courses/ar/LCFSlides2016.pdf)
   - Implementation in OCaml, https://github.com/jubnzv/folderol
 
 ### SMT
@@ -10,7 +10,7 @@
 - A poor man’s MaxSMT, https://yurichev.com/blog/maxsmt/
 - SMT Solvers: Theory and Implementation, https://leodemoura.github.io/files/oregon08.pdf
 - Internals of SMT Solvers, https://leodemoura.github.io/files/SATSMT2013.pdf
-- [kissat][https://github.com/arminbiere/kissat] is an SMT solver written by Armin Biere on a plain C. Simple enough for understanding.
+- [kissat](https://github.com/arminbiere/kissat) is an SMT solver written by Armin Biere on a plain C. Simple enough for understanding.
 
 ### Static Analyzer
 
