@@ -7,6 +7,7 @@
 
 Comparison: https://langston-barrett.github.io/treereduce/overview.html#comparison-to-other-tools
 
+- (Language-agnostic) https://github.com/comby-tools/comby-reducer
 - Rust [treereduce](https://github.com/langston-barrett/treereduce) - A fast, parallel, syntax-aware test case reducer based on tree-sitter grammars.
 - Python [shrinkray](https://github.com/DRMacIver/shrinkray)
 - Python [preduce](https://github.com/fitzgen/preduce). Language-agnostic.
