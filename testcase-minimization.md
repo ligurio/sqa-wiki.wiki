@@ -21,7 +21,7 @@ Comparison: https://langston-barrett.github.io/treereduce/overview.html#comparis
   - Python https://github.com/MarkusTeufelberger/afl-ddmin-mod/blob/master/afl-ddmin-mod.py
   - Perl https://github.com/mpflanzer/delta/blob/master/delta
   - JS https://github.com/wala/jsdelta
-  - Rust https://github.com/jubnzv/dd
+  - Rust https://github.com/jubnzv/dd, `dd` mplements basic delta debugging technique for tools that work with the Lua language. It modifies the AST of the given Lua program to find bugs in the tool.
   - https://en.wikipedia.org/wiki/Delta_debugging#Software
   - https://github.com/MarkusTeufelberger/afl-ddmin-mod
 - [halfempty](https://github.com/googleprojectzero/halfempty)
