@@ -15,6 +15,7 @@ Comparison: https://langston-barrett.github.io/treereduce/overview.html#comparis
 - C-Vise https://github.com/marxin/cvise
 - Delta-Debugging algorithm, see paper *Simplifying Failure-Inducing Input*, Ralf Hildebrandt and Andreas Zeller, 2000. Implementations:
   - https://www.st.cs.uni-saarland.de/dd/
+  - SMT-LIB https://github.com/ddsmt/ddSMT, a delta debugger for SMT benchmarks in SMT-LIB v2. 
   - Python (reference implementation) https://www.st.cs.uni-saarland.de/dd/DD.py
   - Python https://github.com/br0ns/ddmin
   - Python [picire](https://github.com/renatahodovan/picire) - Parallel Delta Debugging Framework
