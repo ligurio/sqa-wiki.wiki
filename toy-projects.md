@@ -14,6 +14,7 @@
 - SMT Solvers: Theory and Implementation, https://leodemoura.github.io/files/oregon08.pdf
 - Internals of SMT Solvers, https://leodemoura.github.io/files/SATSMT2013.pdf
 - [kissat](https://github.com/arminbiere/kissat) is an SMT solver written by Armin Biere on a plain C. Simple enough for understanding.
+- [SATurne](https://github.com/acorrenson/SATurne) - is a simple, purely functional SAT solver written and verified in [Coq](https://coq.inria.fr/). It's a tiny solver, absolutely not designed for performances nor scalability. It is, however, intended to be well-documented, easy to understand and extremely trustworthy.
 
 ### Static Analyzer
 
