@@ -1,0 +1,276 @@
+# Debugging Tarantool
+
+**Status:** Work-in-progress
+
+## General Recommendations
+
+### Git bisection
+
+If you suspect that the problem is a regression, let's check and, if so, just bisect it. It is semi-automatic action that may give much more information about the problem without any real investigation.
+
+There are good examples, where git bisect allows to better understand the problem in a short time:
+
+- https://github.com/tarantool/tarantool/issues/3747
+- https://github.com/tarantool/tarantool/issues/4179
+- https://github.com/tarantool/tarantool/issues/4736
+- https://github.com/tarantool/tarantool/issues/4774
+
+```sh
+$ git clone --recurse-submodules git@github.com:tarantool/tarantool.git
+$ cd tarantool
+
+$ git bisect start
+$ git clean -xffd; git submodule foreach --recursive 'git clean -xffd'
+$ cmake . -DCMAKE_BUILD_TYPE=Debug -DENABLE_BACKTRACE=ON -DENABLE_DIST=ON -DENABLE_FEEDBACK_DAEMON=OFF -DENABLE_BUNDLED_LIBCURL=OFF && make -j
+$ ./src/tarantool ../repro.lua # !! BUG !!
+$ git bisect bad
+
+$ git clean -xffd; git submodule foreach --recursive 'git clean -xffd'
+$ git checkout <..commit hash..>
+$ git submodule update --recursive --init
+$ cmake . -DCMAKE_BUILD_TYPE=Debug -DENABLE_BACKTRACE=ON -DENABLE_DIST=ON -DENABLE_FEEDBACK_DAEMON=OFF -DENABLE_BUNDLED_LIBCURL=OFF && make -j
+$ ./src/tarantool ../repro.lua # !! OK !!
+$ git bisect good
+w
+<..repeat git clean, cmake && make, repro.lua..>
+```
+
+### Debug build
+
+A weird someone-breaks-a-memory problem may be caught early on some assertion in the Debug build. Our packages are built with `-DCMAKE_BUILD_TYPE=RelWithDebInfo`: it has debugging info, but has no assertions and built with `-O2`. Debug mode could be enabled with `-DCMAKE_BUILD_TYPE=Debug`. Use debug build for a module if the problem may be there.
+
+### tarabrt.sh + gdb.sh
+
+FIXME: `tarabrt.sh` / `gdb.sh` можно поменять на `tt coredump` уже, see https://www.tarantool.io/en/doc/latest/reference/tooling/tt_cli/coredump/
+
+Give the following link to a customer: https://raw.githubusercontent.com/tarantool/tarantool/master/tools/tarabrt.sh
+Basically, usage is the following:
+
+```sh
+$ /path/to/tarabrt.sh -c /path/to/core -d /target/dir
+```
+
+The customer sends us a tarball with coredump file, executable, libraries.
+
+Now use `tools/gdb.sh` from tarantool repository to run `gdb` with collected executable and libraries. Basically, usage is the following:
+
+```sh
+$ tar -xvf /path/to/archive.tar.gz
+$ /path/to/gdb.sh
+```
+
+I have a 'screencast' of usage of a preliminary version of the script: see https://lists.tarantool.org/tarantool-patches/20210315163046.lobxpj7pgy7tvgiu@tkn_work_nb/. But most of the highlighted problems are already fixed.
+
+### Reproducing tips
+
+Reproduced locally? If so, nice. If not, whether it reproduces on a given OS or distro? If so, good.
+`strace` and `gdb` requires `ptrace` capacity of a Docker container: use `docker run --privileged -it blah:blah` (or `--cap-add SYS_PTRACE`).
+If you setup everything already in a container, but forgot `--privileged`, stop it, add `ptrace` capacity into json, start again.
+
+```sh
+grep -o CapAdd /var/lib/docker/containers/6b842b1290f5ca4e7b6a46bc6b985a93ab52f70d68804c75cc5c180e113126f8/hostconfig.json`
+CapAdd:["SYS_PTRACE"]
+```
+
+## GDB/LLDB extensions
+
+There are two debugger extensions: LuaJIT-specific `luajit-gdb.py` and Tarantool-specific `tarantool-gdb.py`.
+NOTE: В ближайшее время расширения `luajit-gdb.py` и `luajit_lldb.py` будут объединены.
+
+```
+$ cat ~/.gdbinit
+
+# https://stackoverflow.com/a/3176802/1598057
+
+set history save on
+set history size unlimited
+set history remove-duplicates 100
+set history filename ~/.gdb_history
+```
+
+### LuaJIT-specific
+
+`source ~/tools/tarantool/luajit/luajit-gdb.py`
+
+### Tarantool-specific
+
+`source tools/tarantool-gdb.py`
+
+Inspect arbitrary fiber
+
+Host stack
+
+I don't know how to switch to another fiber. But it would be a great thing, need to investigate.
+
+Guest stack (Lua)
+
+Ищем файбер по `fid` (`fiber id`):
+
+```
+(gdb) p ((struct fiber *)((char *)cord_ptr->alive->next - 144))->fid
+$98 = 125
+(gdb) p ((struct fiber *)((char *)cord_ptr->alive->next->next - 144))->fid
+$99 = 119
+```
+
+Начинать с одного `->next`. Добавлять `->next` до попадания.
+
+Посмотреть гостевой стек:
+
+```
+(gdb) lj-stack ((struct fiber *)((char *)cord_ptr->alive->next->next - 144))->storage.lua.stack
+```
+
+Отсюда 144:
+
+```
+(gdb) p &cord_ptr->fiber->link
+$94 = (rlist *) 0x55a29fb92488 <main_cord+1160>
+(gdb) p cord_ptr->fiber
+$95 = (fiber *) 0x55a29fb923f8 <main_cord+1016>
+(gdb) p 0x55a29fb923f8-0x55a29fb92488
+$96 = -144
+```
+
+## Networking
+
+- https://www.tarantool.io/en/doc/latest/how-to/other/iproto/
+- Wireshark + Lua extension
+- tcpdump
+
+## Profiling
+
+1. Попыриться в htop, увидеть, где bottleneck по CPU (если он есть).
+1. Еще есть 'l' вместо 'f' — дает file:lino вместо названий функций.
+1. Сам не пробовал, но есть рецепт от Сергоса:
+
+### Poor man's profiler
+
+see https://www.tarantool.io/en/doc/latest/book/admin/server_introspection/#poor-mans-profilers
+
+### jit.p
+
+- `require('jit.p').start('f', 'profile.txt')`
+- дать ворклоад
+- `require('jit.p').stop()`
+- остановить инстанс (иначе профиль не записывается)
+
+https://www.tarantool.io/en/doc/latest/book/admin/server_introspection/#jit-p
+
+### Sysprof
+
+```
+require('jit.p').start('FG','output')
+```
+
+плюс `flamegraph.pl output > output.svg` и вуаля
+
+https://github.com/brendangregg/FlameGraph
+
+Если в Lua не видно явно горячей функции, то тут возможны варианты: bottleneck вообще не там (см. пункт 6) или нагрузка размазана (см. пункт 7).
+
+See https://habr.com/ru/companies/vk/articles/758128/
+
+### Memprof
+
+See https://www.tarantool.io/en/doc/latest/reference/tooling/luajit_memprof/
+
+### perf
+
+`perf record -a -g` and `perf report`. Тут можно увидеть, например, упираемся ли мы в декодинг tls на nginx, принимающем входящие соединения. Хотя процессными мерами (см. пункт 7) это тоже можно выяснить.
+
+https://www.tarantool.io/en/doc/latest/book/admin/server_introspection/#perf
+
+7. Это общая рекомендация: отрезать крупные куски, затыкать их заглушками и смотреть, что изменилось (по RPS, по профилю — но не одновременно). Можно делать заглушки с сопоставимыми по размеру данными, можно намеренно с маленькими.
+
+Тут клево оторвать вообще все, кроме сетевых походов, и посмотреть на недостижимый идеал. Потом отрезаниями кода понять, где сколько до идеала скрывается.
+
+### gperftools
+
+see https://www.tarantool.io/en/doc/latest/book/admin/server_introspection/#gperftools
+
+### TODO
+
+- `require('fiber').top_enable()`
+- (gperftools?)
+
+Надо еще будет набросить про поиск утечек и «утечек»:
+
+- Через Valgrind с изменением размера ворклоада.
+- Большие readahead.
+- Много таплов в runtime arena.
+- Инспектирование Lua-памяти (это lango team умеет).
+
+Простые шаги, которые экономят время:
+
+- Дебаг-билд помогает: ассерты, забивание освобожденной памяти символами '#'. И тарантул и, если релевантно модуль/проект.
+- Воспроизводится без JIT? Воспроизводится с GC32/64 (GC64 можно и на Linux/amd64 включить)?
+
+Ещё можно в ванильном луа включить трейс. Не нашел этого в доке, обошелся этим https://www.lua.org/pil/23.2.html
+
+## LuaJIT
+
+### Is LuaJIT-specific?
+
+- попробовать выполнить скрипт в PUC Rio Lua
+
+### Is LuaJIT the Problem?
+
+### Is it reproduced on the latest version?
+
+### Component localisation
+
+Попробовать выключить разные компоненты и выяснить их влияние:
+
+- OSX/arm64 -> GC64
+- FFI
+- GC64
+- Enable / disable JIT, компиляция (`jit.off`)
+- уровни оптимизации и виды оптимизации, см. https://ujit.readthedocs.io/en/latest/public/test-reduce-cases.html
+- is it arch-specific
+
+### Debug build
+
+### Minimizing test case
+
+**амальгамация Lua скрипта**
+
+- `luarocks install amalg` 
+- https://github.com/siffiejoe/lua-amalg
+- https://github.com/rindeal/Amalgamate
+- https://github.com/vinniefalco/Amalgamate
+- https://github.com/edlund/amalgamate
+- https://www.mikeash.com/pyblog/friday-qa-2018-06-29-debugging-with-c-reduce.html
+
+**минимизация тестового примера**
+
+- избавиться от использования внешних модулей в Lua скрипте
+- минимизировать руками или автоматически
+
+Create a script `interestingness.sh`:
+
+```
+#!/bin/sh
+
+<fullpath>/src/luajit crash.lua 2>&1 | tee output.txt
+grep "LuaJIT ASSERT lj_asm.c:147: checkmclim: red zone overflow:" output.txt
+```
+
+Execute `creduce`:
+
+```sh
+$ creduce interestingness.sh crash.lua
+```
+
+`creduce` is good enough in reducing Lua snippets. However, one could replace `creduce` with another one reducer. Consider these        - alternatives: `cvise`, `treereduce` and [jubnzv/dd](https://github.com/jubnzv/dd). Note, testcases produced by fuzzing tests could be reduced automatically by test itself, pass `-minimize_crash=1` option and wait.
+
+For other alternatives, see https://github.com/ligurio/sqa-wiki/wiki/testcase-minimization.
+
+**formatting**
+
+- применить форматирование к crash.lua
+
+### TODO
+
+- https://staff.fnwi.uva.nl/h.vandermeer/docs/lua/luajit/luajit_debug.html
+- если не получается получить репродьюсер, то записать поведение с помощью rr
