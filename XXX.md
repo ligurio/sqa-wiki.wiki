@@ -4,6 +4,8 @@
 
 ## General Recommendations
 
+Try to reproduce a problem on the latest version. Probably it is already fixed.
+
 ### Git bisection
 
 If you suspect that the problem is a regression, let's check and, if so, just bisect it. It is semi-automatic action that may give much more information about the problem without any real investigation.
@@ -231,7 +233,7 @@ see https://www.tarantool.io/en/doc/latest/book/admin/server_introspection/#gper
 
 ### Debug build
 
-### Minimizing test case
+### Reducing test case
 
 **амальгамация Lua скрипта**
 
@@ -274,3 +276,7 @@ For other alternatives, see https://github.com/ligurio/sqa-wiki/wiki/testcase-mi
 
 - https://staff.fnwi.uva.nl/h.vandermeer/docs/lua/luajit/luajit_debug.html
 - если не получается получить репродьюсер, то записать поведение с помощью rr
+
+## References
+
+- [Tarantool Documentation: Server introspection](https://www.tarantool.io/en/doc/latest/book/admin/server_introspection/)
