@@ -276,6 +276,11 @@ For other alternatives, see https://github.com/ligurio/sqa-wiki/wiki/testcase-mi
 
 - https://staff.fnwi.uva.nl/h.vandermeer/docs/lua/luajit/luajit_debug.html
 - если не получается получить репродьюсер, то записать поведение с помощью rr
+- https://staff.fnwi.uva.nl/h.vandermeer/docs/lua/luajit/luajit_debug.html
+- https://blast.hk/moonloader/luajit/ext_profiler.html
+- https://ujit.readthedocs.io/en/latest/public/test-benchmark.html
+- https://ujit.readthedocs.io/en/latest/public/test-reduce-cases.html
+- https://github.com/geoffleyland/luatrace
 
 ## References
 
