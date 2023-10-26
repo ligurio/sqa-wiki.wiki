@@ -6,7 +6,7 @@
 
 Try to reproduce a problem on the latest version. Probably it is already fixed.
 
-### Git bisection
+### Using Git bisection
 
 If you suspect that the problem is a regression, let's check and, if so, just bisect it. It is semi-automatic action that may give much more information about the problem without any real investigation.
 
@@ -37,9 +37,14 @@ w
 <..repeat git clean, cmake && make, repro.lua..>
 ```
 
-### Debug build
+### Using debug build
 
 A weird someone-breaks-a-memory problem may be caught early on some assertion in the Debug build. Our packages are built with `-DCMAKE_BUILD_TYPE=RelWithDebInfo`: it has debugging info, but has no assertions and built with `-O2`. Debug mode could be enabled with `-DCMAKE_BUILD_TYPE=Debug`. Use debug build for a module if the problem may be there.
+
+### Using Address Sanitizer/Valgrind
+
+Build Tarantool with enabled Address Sanitizer (`ENABLE_ASAN`) or Valgrind (`ENABLE_VALGRIND`).
+Note, Valgrind cannot run executables that were built by Clang compiler. It was fixed in Valgrind 3.19, see https://bugs.kde.org/show_bug.cgi?id=452758.
 
 ### tarabrt.sh + gdb.sh
 
