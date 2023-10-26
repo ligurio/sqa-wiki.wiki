@@ -39,6 +39,7 @@ w
 
 ### Using logging
 
+FIXME
 
 
 ### Using debug build
@@ -120,6 +121,10 @@ If you setup everything already in a container, but forgot `--privileged`, stop 
 grep -o CapAdd /var/lib/docker/containers/6b842b1290f5ca4e7b6a46bc6b985a93ab52f70d68804c75cc5c180e113126f8/hostconfig.json`
 CapAdd:["SYS_PTRACE"]
 ```
+
+## Using Lua debugger
+
+FIXME
 
 ## Using GDB/LLDB extensions
 
