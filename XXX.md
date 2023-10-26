@@ -37,6 +37,10 @@ w
 <..repeat git clean, cmake && make, repro.lua..>
 ```
 
+### Using logging
+
+
+
 ### Using debug build
 
 A weird someone-breaks-a-memory problem may be caught early on some assertion in the Debug build. Our packages are built with `-DCMAKE_BUILD_TYPE=RelWithDebInfo`: it has debugging info, but has no assertions and built with `-O2`. Debug mode could be enabled with `-DCMAKE_BUILD_TYPE=Debug`. Use debug build for a module if the problem may be there.
@@ -45,6 +49,44 @@ A weird someone-breaks-a-memory problem may be caught early on some assertion in
 
 Build Tarantool with enabled Address Sanitizer (`ENABLE_ASAN`) or Valgrind (`ENABLE_VALGRIND`).
 Note, Valgrind cannot run executables that were built by Clang compiler. It was fixed in Valgrind 3.19, see https://bugs.kde.org/show_bug.cgi?id=452758.
+
+```
+==532476== Memcheck, a memory error detector
+==532476== Copyright (C) 2002-2017, and GNU GPL'd, by Julian Seward et al.
+==532476== Using Valgrind-3.18.1 and LibVEX; rerun with -h for copyright info
+==532476== Command: /home/sergeyb/sources/MRG/tarantool/build/src/tarantool /home/sergeyb/sources/MRG/tarantool-ee/tarantool/test-run/lib/luatest/bin/luatest -c test/integration/general_test.lua
+==532476== 
+### unhandled dwarf2 abbrev form code 0x25
+### unhandled dwarf2 abbrev form code 0x25
+### unhandled dwarf2 abbrev form code 0x25
+### unhandled dwarf2 abbrev form code 0x23
+### unhandled dwarf2 abbrev form code 0x25
+### unhandled dwarf2 abbrev form code 0x25
+### unhandled dwarf2 abbrev form code 0x25
+### unhandled dwarf2 abbrev form code 0x1b
+==532476== Valgrind: debuginfo reader: ensure_valid failed:
+==532476== Valgrind:   during call to ML_(img_get)
+==532476== Valgrind:   request for range [299270124, +4) exceeds
+==532476== Valgrind:   valid image size of 23591872 for image:
+==532476== Valgrind:   "/home/sergeyb/sources/MRG/tarantool/build/src/tarantool"
+==532476== 
+==532476== Valgrind: debuginfo reader: Possibly corrupted debuginfo file.
+==532476== Valgrind: I can't recover.  Giving up.  Sorry.
+==532476==
+```
+
+
+- LuaJIT supports ASAN partially, see an issue (FIXME)
+- SMALL supports ASAN without limitations.
+
+Fun fact: there is a Lua variable `tarantoool.build.asan` that controls max slice check, see commit [232c28f333ac75be26abb54dc308e2e5813b7acd:](https://github.com/tarantool/tarantool/commit/232c28f333ac75be26abb54dc308e2e5813b7acd)
+```
+commit 232c28f333ac75be26abb54dc308e2e5813b7acd
+Author: Nikolay Shirokovskiy <nshirokovskiy@tarantool.org>
+Date:   Tue Jul 11 17:36:37 2023 +0300
+
+    fiber: turn off max slice check with ASAN
+```
 
 ### tarabrt.sh + gdb.sh
 
@@ -79,7 +121,7 @@ grep -o CapAdd /var/lib/docker/containers/6b842b1290f5ca4e7b6a46bc6b985a93ab52f7
 CapAdd:["SYS_PTRACE"]
 ```
 
-## GDB/LLDB extensions
+## Using GDB/LLDB extensions
 
 There are two debugger extensions: LuaJIT-specific `luajit-gdb.py` and Tarantool-specific `tarantool-gdb.py`.
 NOTE: В ближайшее время расширения `luajit-gdb.py` и `luajit_lldb.py` будут объединены.
@@ -139,13 +181,13 @@ $95 = (fiber *) 0x55a29fb923f8 <main_cord+1016>
 $96 = -144
 ```
 
-## Networking
+## Using network sniffing
 
 - https://www.tarantool.io/en/doc/latest/how-to/other/iproto/
 - Wireshark + Lua extension
 - tcpdump
 
-## Profiling
+## Using profiling
 
 1. Попыриться в htop, увидеть, где bottleneck по CPU (если он есть).
 1. Еще есть 'l' вместо 'f' — дает file:lino вместо названий функций.
