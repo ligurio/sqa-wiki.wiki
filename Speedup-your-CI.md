@@ -88,6 +88,10 @@ It’s common that new teams or projects start with slow and inefficient pipelin
   - Ruby: [Crystalball](https://github.com/toptal/crystalball)
   - Python: https://python-tia.readthedocs.io/en/latest/alternatives.html
 
+## Code coverage
+
+- [fastcov](https://github.com/RPGillespie6/fastcov) - a massively parallelized gcov wrapper. Time to process all gcda and parse all gcov: fastcov: ~700ms, lcov: ~90s, gcovr: ~30s.
+
 ## Setup test environment
 
 - [DjangoCon 2021 | Speed up your tests with setUpTestData](https://www.youtube.com/watch?v=_8qLxaWMdzE)
