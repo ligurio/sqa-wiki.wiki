@@ -81,6 +81,12 @@ ASAN vs Valgrind: https://developers.redhat.com/blog/2021/05/05/memory-error-che
 
 Note, Valgrind cannot run executables that were built by Clang compiler. It was fixed in Valgrind 3.19, see https://bugs.kde.org/show_bug.cgi?id=452758.
 
+Tarantool has a suppression list with known memory leaks, this list should be specified in environment variable on Tarantool start:
+```
+LSAN_OPTIONS=suppressions=${PWD}/asan/lsan.supp tarantool
+```
+Otherwise Addres Sanitizer will report about memory leaks to stdout.
+
 ```
 ==532476== Memcheck, a memory error detector
 ==532476== Copyright (C) 2002-2017, and GNU GPL'd, by Julian Seward et al.
@@ -106,11 +112,9 @@ Note, Valgrind cannot run executables that were built by Clang compiler. It was 
 ==532476==
 ```
 
-Note, LuaJIT supports ASAN partially, see an issue (FIXME)
-
 Valgrind limitation: https://github.com/tarantool/tarantool/issues/3071
 
-Fun fact: there is a Lua variable `tarantoool.build.asan` that controls max slice check, see commit [232c28f333ac75be26abb54dc308e2e5813b7acd:](https://github.com/tarantool/tarantool/commit/232c28f333ac75be26abb54dc308e2e5813b7acd)
+Fun fact: there is a built in Lua variable `tarantoool.build.asan` that controls max slice check, see commit [232c28f333ac75be26abb54dc308e2e5813b7acd:](https://github.com/tarantool/tarantool/commit/232c28f333ac75be26abb54dc308e2e5813b7acd)
 ```
 commit 232c28f333ac75be26abb54dc308e2e5813b7acd
 Author: Nikolay Shirokovskiy <nshirokovskiy@tarantool.org>
@@ -273,9 +277,42 @@ $96 = -144
 
 ## Using network sniffing
 
-- https://www.tarantool.io/en/doc/latest/how-to/other/iproto/
-- Wireshark + Lua extension
-- tcpdump
+Tarantool speaks with clients using IPROTO protocol based on MsgPack. See IPROTO description in [Tarantool Documentation](https://www.tarantool.io/en/doc/latest/how-to/other/iproto/). Inspecting binary traffic is a boring task. There are two network sniffers that supports IPROTO decoding: Wireshark and Tcpdump. Wireshark supports custom dissectors written in Lua, tcpdump has a work-in-progress IPROTO support.
+
+### Wireshark
+
+![image](https://github.com/ligurio/sqa-wiki/assets/1151557/7168d1e4-9049-4a79-8529-5fdf9659c8be)
+
+To enable the plugin, follow the steps below:
+
+Clone the `tarantool-dissector` repository:
+
+```
+git clone https://github.com/tarantool/tarantool-dissector.git
+```
+
+Copy or symlink the plugin files into the Wireshark plugin directory:
+```
+mkdir -p ~/.local/lib/wireshark/plugins
+cd ~/.local/lib/wireshark/plugins
+ln -s /path/to/tarantool-dissector/MessagePack.lua ./
+ln -s /path/to/tarantool-dissector/tarantool.dissector.lua ./
+```
+
+(For the location of the plugin directory on macOS and Windows, please refer to the [Plugin folders](https://www.wireshark.org/docs/wsug_html_chunked/ChPluginFolders.html) chapter in the Wireshark documentation.)
+
+Run the Wireshark GUI and ensure that the plugins are loaded:
+
+    Open Help > About Wireshark > Plugins.
+    Find MessagePack.lua and tarantool.dissector.lua in the list.
+
+Now you can inspect incoming and outgoing Tarantool packets with user-friendly annotations.
+
+Visit the project page for details: https://github.com/tarantool/tarantool-dissector.
+
+### Tcpdump
+
+To use tcpdump with IPROTO support one need to build tcpdump with applied [patch](https://github.com/the-tcpdump-group/tcpdump/pull/1023). See steps to build in https://github.com/the-tcpdump-group/tcpdump/blob/master/INSTALL.md.
 
 ## Using profiling
 
@@ -289,22 +326,25 @@ see https://www.tarantool.io/en/doc/latest/book/admin/server_introspection/#poor
 
 ### jit.p
 
-- `require('jit.p').start('f', 'profile.txt')`
-- дать ворклоад
-- `require('jit.p').stop()`
-- остановить инстанс (иначе профиль не записывается)
+LuaJIT has a builtin [profiler](https://luajit.org/ext_profiler.html
+). It generates simple textual summaries or source code annotations. It can be accessed with the [-jp](https://luajit.org/ext_profiler.html#j_p) command line option or from Lua code by loading the underlying `jit.p` module.
 
-https://www.tarantool.io/en/doc/latest/book/admin/server_introspection/#jit-p
+Note: Sampling works for both interpreted and JIT-compiled code. The results for JIT-compiled code may sometimes be surprising. LuaJIT heavily optimizes and inlines Lua code — there's no simple one-to-one correspondence between source code lines and the sampled machine code.
+
+- `require('jit.p').start('f', 'profile.txt')`
+- <generate workload>
+- `require('jit.p').stop()`
+
+It is possible to gnerate flamegraph using bundled profiler:
+
+- `require('jit.p').start('FG','output')`
+- `flamegraph.pl output > output.svg`
+
+`flamegraph.pl` is a script that can be obtained in repository https://github.com/brendangregg/FlameGraph.
+
+See notes about `jit.p` in [Tarantool Documentation](https://www.tarantool.io/en/doc/latest/book/admin/server_introspection/#jit-p).
 
 ### Sysprof
-
-```
-require('jit.p').start('FG','output')
-```
-
-плюс `flamegraph.pl output > output.svg` и вуаля
-
-https://github.com/brendangregg/FlameGraph
 
 Если в Lua не видно явно горячей функции, то тут возможны варианты: bottleneck вообще не там (см. пункт 6) или нагрузка размазана (см. пункт 7).
 
