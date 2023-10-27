@@ -64,7 +64,10 @@ See https://www.tarantool.io/en/doc/latest/reference/reference_lua/log/
 
 Enabling verbose mode in third party components:
 
-- Curl: [curl_global_trace](https://curl.se/libcurl/c/curl_global_trace.html), [CURLOPT_VERBOSE](https://curl.se/libcurl/c/CURLOPT_VERBOSE.html), [CURLOPT_DEBUGFUNCTION](https://curl.se/libcurl/c/CURLOPT_DEBUGFUNCTION.html).
+- Curl
+  - [curl_global_trace](https://curl.se/libcurl/c/curl_global_trace.html);
+  - [CURLOPT_VERBOSE](https://curl.se/libcurl/c/CURLOPT_VERBOSE.html) (could be enabled in Lua: `require('http.client').new():request(method, url, body, { verbose=true })`, see [documentation](https://www.tarantool.io/en/doc/latest/reference/reference_lua/http/#lua-data.request_options.verbose));
+  - [CURLOPT_DEBUGFUNCTION](https://curl.se/libcurl/c/CURLOPT_DEBUGFUNCTION.html);
 
 ### Using debug build
 
