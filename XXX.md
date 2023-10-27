@@ -6,6 +6,25 @@
 
 Try to reproduce a problem on the latest version. Probably it is already fixed.
 
+### Debugging environment
+
+Sometimes Tarantool has a problem that triggered in CI runner and cannot be reproduced locally. There is a helpful Github Action `action-tmate` ([doc](https://github.com/mxschmitt/action-tmate)) that helps to debug your GitHub Actions via SSH by using `tmate`.
+
+By default a [failed](https://docs.github.com/en/actions/learn-github-actions/expressions#failure) step will cause all following steps to be skipped. You can specify that the `tmate` session only starts if a previous step failed.
+
+```
+  - name: Setup tmate session
+    if: ${{ failure() }}
+    uses: mxschmitt/action-tmate@v3
+```
+
+Reproduced locally? If so, nice. If not, whether it reproduces on a given OS or distro? If so, good. `strace` and `gdb` requires `ptrace` capacity of a Docker container: use `docker run --privileged -it blah:blah` (or `--cap-add SYS_PTRACE`). If you setup everything already in a container, but forgot `--privileged`, stop it, add `ptrace` capacity into json, start again.
+
+```sh
+grep -o CapAdd /var/lib/docker/containers/6b842b1290f5ca4e7b6a46bc6b985a93ab52f70d68804c75cc5c180e113126f8/hostconfig.json`
+CapAdd:["SYS_PTRACE"]
+```
+
 ### Using Git bisection
 
 If you suspect that the problem is a regression, let's check and, if so, just bisect it. It is semi-automatic action that may give much more information about the problem without any real investigation.
@@ -37,10 +56,15 @@ w
 <..repeat git clean, cmake && make, repro.lua..>
 ```
 
-### Using logging
+### Using verbose mode
 
-FIXME
+Use `say_debug` in C, `io.stderr:write()` or `log`-methods in Lua.
 
+See https://www.tarantool.io/en/doc/latest/reference/reference_lua/log/
+
+Enabling verbose mode in third party components:
+
+- Curl: [curl_global_trace](https://curl.se/libcurl/c/curl_global_trace.html), [CURLOPT_VERBOSE](https://curl.se/libcurl/c/CURLOPT_VERBOSE.html), [CURLOPT_DEBUGFUNCTION](https://curl.se/libcurl/c/CURLOPT_DEBUGFUNCTION.html).
 
 ### Using debug build
 
@@ -76,9 +100,7 @@ Note, Valgrind cannot run executables that were built by Clang compiler. It was 
 ==532476==
 ```
 
-
-- LuaJIT supports ASAN partially, see an issue (FIXME)
-- SMALL supports ASAN without limitations.
+Note, LuaJIT supports ASAN partially, see an issue (FIXME)
 
 Fun fact: there is a Lua variable `tarantoool.build.asan` that controls max slice check, see commit [232c28f333ac75be26abb54dc308e2e5813b7acd:](https://github.com/tarantool/tarantool/commit/232c28f333ac75be26abb54dc308e2e5813b7acd)
 ```
@@ -111,22 +133,77 @@ $ /path/to/gdb.sh
 
 I have a 'screencast' of usage of a preliminary version of the script: see https://lists.tarantool.org/tarantool-patches/20210315163046.lobxpj7pgy7tvgiu@tkn_work_nb/. But most of the highlighted problems are already fixed.
 
-### Reproducing tips
-
-Reproduced locally? If so, nice. If not, whether it reproduces on a given OS or distro? If so, good.
-`strace` and `gdb` requires `ptrace` capacity of a Docker container: use `docker run --privileged -it blah:blah` (or `--cap-add SYS_PTRACE`).
-If you setup everything already in a container, but forgot `--privileged`, stop it, add `ptrace` capacity into json, start again.
-
-```sh
-grep -o CapAdd /var/lib/docker/containers/6b842b1290f5ca4e7b6a46bc6b985a93ab52f70d68804c75cc5c180e113126f8/hostconfig.json`
-CapAdd:["SYS_PTRACE"]
-```
-
 ## Using Lua debugger
 
-FIXME
+Tarantool написан на языке С, но пользователь может работать с ним с помощью Lua. Ранее отлаживать исходники на Lua с помощью стандартных средств консоли Tarantool было очень сложно. В этом релизе 2.11 добавили оболочку консольного отладчика, которая значительно упрощает отладку модулей Lua.
 
-## Using GDB/LLDB extensions
+Отладчик Lua поддерживает все стандартные отладочные операции: 
+
+- пошаговое выполнение; 
+- проверку значений переменных в локальном или глобальном контексте;
+- обход кадров стека;
+- установку точек остановки и многое другое. 
+
+```lua
+local dbg = require("luadebug")
+
+dbg() -- Вызов оболочки отладчика
+
+local a = 1
+
+local function b()
+    print("hello")
+
+    local m = 1
+    local b = 2
+    local a = 1
+    local c = m + b
+    if c == 2 then
+        b = 22
+    end
+end
+
+if a == 1 then
+    b()
+    a = 2
+    b()
+end
+```
+
+```lua
+$ tarantool dbg-example.lua 
+luadebug: Loaded for 2.11.0-entrypoint-1031-gdc451913f
+break via dbg() => debug-dbg.lua:3 in chunk at debug-dbg.lua:0
+   1    local debugger = require 'luadebug'
+   2    debugger()
+   3 => local date = require 'datetime'
+   4
+   5    local T = date.new{hour = 3, tzoffset = '+0300'}
+   6    print(T)
+luadebug>
+```
+
+В дополнение к использованию отладчика через вызов require('luadebug')(), о котором говорилось выше, можно использовать менее инвазивный подход — новый параметр -d. Таким образом, вы можете отлаживать Lua-скрипты напрямую:
+
+```lua
+$ tarantool -d debug.lua
+Tarantool debugger 2.11.0-entrypoint-1031-gdc451913f
+type 'help' for interactive help
+luadebug: Loaded for 2.11.0-entrypoint-1031-gdc451913f
+break via debug.lua => debug.lua:1 in chunk at debug.lua:0
+   1 => local date = require 'datetime'
+   2
+   3    local T = date.new{hour = 3, tzoffset = '+0300'}
+   4    print(T)
+```
+
+Screencast: https://asciinema.org/a/560039
+
+Note, Lua debugger has a limitations - there is no fiber support yet.
+
+## Using GDB/LLDB with extensions
+
+Note, SMALL allocators poisons deallocated memory regions by certain symbols. It could be helpful on debugging session.
 
 There are two debugger extensions: LuaJIT-specific `luajit-gdb.py` and Tarantool-specific `tarantool-gdb.py`.
 NOTE: В ближайшее время расширения `luajit-gdb.py` и `luajit_lldb.py` будут объединены.
