@@ -217,6 +217,9 @@ Note, Lua debugger has a limitations - there is no fiber support yet.
 
 Note, SMALL allocators poisons deallocated memory regions by certain symbols. It could be helpful on debugging session.
 
+- region - `P`, see https://github.com/tarantool/small/blob/373d78f0fc3cc7fea4de592d4c3f9c09ef923c6b/small/region.c#L90
+- slab - `P`, see https://github.com/tarantool/small/blob/373d78f0fc3cc7fea4de592d4c3f9c09ef923c6b/small/slab_cache.c#L112
+
 There are two debugger extensions: LuaJIT-specific `luajit-gdb.py` and Tarantool-specific `tarantool-gdb.py`.
 NOTE: В ближайшее время расширения `luajit-gdb.py` и `luajit_lldb.py` будут объединены.
 
@@ -233,19 +236,35 @@ set history filename ~/.gdb_history
 
 ### LuaJIT-specific
 
-`source ~/tools/tarantool/luajit/luajit-gdb.py`
+Load extension: `source ~/tools/tarantool/luajit/luajit-gdb.py`.
 
 ### Tarantool-specific
 
-`source tools/tarantool-gdb.py`
+Load extension: `source tools/tarantool-gdb.py`.
 
-Inspect arbitrary fiber
-
-Host stack
-
-I don't know how to switch to another fiber. But it would be a great thing, need to investigate.
-
-Guest stack (Lua)
+```
+(gdb) source ~/sources/MRG/tarantool/tools/tarantool-gdb.py 
+(gdb) info tt-fibers 
+  Id     Target   Name                               Stack              Function
+  114    TtFiber  "etcd-client read stream"          0x7f3202a80918     0x555e49eec670 <lua_fiber_run_f>
+  113    TtFiber  "etcd-client write stream"         0x7f3202980a58     0x555e49eec670 <lua_fiber_run_f>
+  111    TtFiber  "lua"                              0x7f3203380a78     0x555e49eec670 <lua_fiber_run_f>
+  108    TtFiber  "lua"                              0x7f3203080a78     0x555e49eec670 <lua_fiber_run_f>
+  105    TtFiber  "lua"                              0x7f3203980a78     0x555e49eec670 <lua_fiber_run_f>
+  103    TtFiber  "luatest"                          0x7f3209380978     0x555e49ee8060 <run_script_f>
+  101    TtFiber  "lua"                              0x7f3209180c68     0x555e49eec670 <lua_fiber_run_f>
+* 1      TtFiber  "sched"                          * 0x7fffd0d4a118     0x0
+(gdb) 
+(gdb) tt-fiber 114
+#1  __pthread_kill_internal (signo=6, threadid=139852930820864) at ./nptl/pthread_kill.c:78
+78      in ./nptl/pthread_kill.c
+(gdb) bt
+#3  0x0000555e49f2012b in fiber_yield_impl (will_switch_back=true) at /home/sergeyb/sources/MRG/tarantool/src/lib/core/fiber.c:753
+#4  0x0000555e49f1f5ce in fiber_yield () at /home/sergeyb/sources/MRG/tarantool/src/lib/core/fiber.c:760
+#5  0x0000555e49f202af in fiber_yield_timeout (delay=15768000000) at /home/sergeyb/sources/MRG/tarantool/src/lib/core/fiber.c:804
+#6  0x0000555e49f2f2ed in fiber_cond_wait_timeout (c=0x7f3209040250, timeout=15768000000)
+<snipped>
+```
 
 Ищем файбер по `fid` (`fiber id`):
 
@@ -371,19 +390,8 @@ see https://www.tarantool.io/en/doc/latest/book/admin/server_introspection/#gper
 ### TODO
 
 - `require('fiber').top_enable()`
-- (gperftools?)
-
-Надо еще будет набросить про поиск утечек и «утечек»:
-
-- Через Valgrind с изменением размера ворклоада.
 - Большие readahead.
 - Много таплов в runtime arena.
-- Инспектирование Lua-памяти (это lango team умеет).
-
-Простые шаги, которые экономят время:
-
-- Дебаг-билд помогает: ассерты, забивание освобожденной памяти символами '#'. И тарантул и, если релевантно модуль/проект.
-- Воспроизводится без JIT? Воспроизводится с GC32/64 (GC64 можно и на Linux/amd64 включить)?
 
 Ещё можно в ванильном луа включить трейс. Не нашел этого в доке, обошелся этим https://www.lua.org/pil/23.2.html
 
