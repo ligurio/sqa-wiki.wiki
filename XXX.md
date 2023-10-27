@@ -76,6 +76,9 @@ A weird someone-breaks-a-memory problem may be caught early on some assertion in
 ### Using Address Sanitizer/Valgrind
 
 Build Tarantool with enabled Address Sanitizer (`ENABLE_ASAN`) or Valgrind (`ENABLE_VALGRIND`).
+
+ASAN vs Valgrind: https://developers.redhat.com/blog/2021/05/05/memory-error-checking-in-c-and-c-comparing-sanitizers-and-valgrind and https://github.com/google/sanitizers/wiki/AddressSanitizerComparisonOfMemoryTools
+
 Note, Valgrind cannot run executables that were built by Clang compiler. It was fixed in Valgrind 3.19, see https://bugs.kde.org/show_bug.cgi?id=452758.
 
 ```
@@ -104,6 +107,8 @@ Note, Valgrind cannot run executables that were built by Clang compiler. It was 
 ```
 
 Note, LuaJIT supports ASAN partially, see an issue (FIXME)
+
+Valgrind limitation: https://github.com/tarantool/tarantool/issues/3071
 
 Fun fact: there is a Lua variable `tarantoool.build.asan` that controls max slice check, see commit [232c28f333ac75be26abb54dc308e2e5813b7acd:](https://github.com/tarantool/tarantool/commit/232c28f333ac75be26abb54dc308e2e5813b7acd)
 ```
