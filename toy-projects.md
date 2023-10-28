@@ -17,6 +17,7 @@
 - [SATurne](https://github.com/acorrenson/SATurne) - is a simple, purely functional SAT solver written and verified in [Coq](https://coq.inria.fr/). It's a tiny solver, absolutely not designed for performances nor scalability. It is, however, intended to be well-documented, easy to understand and extremely trustworthy.
 - [A Very Small SAT Solver](https://web.archive.org/web/20201109101535/http://www.cse.chalmers.se/~algehed/blogpostsHTML/SAT.html)
 - [Modulus](https://github.com/acorrenson/modulus) - building an SMT solver from the ground up.
+- https://github.com/zutshi/ToySMT
 
 ### Static Analyzer
 
