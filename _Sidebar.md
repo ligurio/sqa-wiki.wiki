@@ -29,6 +29,8 @@
 - Formal Specification
   - [Alloy Analyzer](alloy-analyzer)
   - [SPIN/Promela](spin-promela)
+  - [TLA+](tlaplus)
+  - [Connecting model checking and testing](Connecting-model-checking-and-testing)
 - [Toy Projects](toy-projects)
 
 **Functional testing**
