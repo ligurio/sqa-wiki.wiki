@@ -4,12 +4,13 @@
     - [Ngolo-fuzzing](https://github.com/catenacyber/ngolo-fuzzing) - Automatic fuzz targets generation for Golang packages
 - C/C++
     - [UTopia](https://github.com/Samsung/UTopia) - is a tool for automatically generating fuzz drivers from unit tests.
-    - [FUTAG](https://github.com/ispras/Futag) - FUzzing Target Automated Generator.
+    - [FUTAG](https://github.com/ispras/Futag) - **FU**zzing **T**arget **A**utomated **G**enerator.
     - https://github.com/UnitTestBot/UTBotCpp- tool that generates unit test by C/C++ source code,
       trying to reach all branches and maximize code coverage.
     - https://github.com/HexHive/FuzzGen
     - [FuzzBuilder](https://github.com/hksecurity/FuzzBuilder)
     - [Auto-Fuzz](https://github.com/ossf/fuzz-introspector/tree/main/tools/auto-fuzz) (JVM, Python, C/C++)
+    - FuzzDriverGPT, https://github.com/occia/fuzzdrivergpt
 - Python
     - HypoFuzz https://hypofuzz.com/docs/roadmap.html
     - Hypothesis - https://hypothesis.readthedocs.io/en/latest/ghostwriter.html
