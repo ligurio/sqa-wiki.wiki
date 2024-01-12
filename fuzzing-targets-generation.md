@@ -1,5 +1,7 @@
 ### Fuzzing targets generation
 
+- Many programming languages
+    - CIFuzz, https://github.com/CodeIntelligenceTesting/cifuzz
 - Golang
     - [Ngolo-fuzzing](https://github.com/catenacyber/ngolo-fuzzing) - Automatic fuzz targets generation for Golang packages
 - C/C++
