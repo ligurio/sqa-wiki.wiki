@@ -69,6 +69,7 @@ a [fuzzer build](#fuzzer_build).
 
 - https://github.com/ossf/fuzz-introspector/blob/main/doc/Glossary.md
 - (Fuzzing) https://github.com/google/centipede#terminology
+- (Fuzzing) https://github.com/CodeIntelligenceTesting/cifuzz/blob/main/docs/Glossary.md
 - (Fuzzing) https://github.com/google/fuzzing/blob/master/docs/glossary.md
 - (Fuzzing) https://google.github.io/clusterfuzz/reference/glossary/
 - https://csrc.nist.gov/glossary glossary consists of terms and definitions extracted verbatim from NIST's cybersecurity- and privacy-related publications.
