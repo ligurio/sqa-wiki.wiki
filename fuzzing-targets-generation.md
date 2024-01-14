@@ -12,13 +12,15 @@
     - https://github.com/HexHive/FuzzGen
     - [FuzzBuilder](https://github.com/hksecurity/FuzzBuilder)
     - [Auto-Fuzz](https://github.com/ossf/fuzz-introspector/tree/main/tools/auto-fuzz) (JVM, Python, C/C++)
-    - FuzzDriverGPT, https://github.com/occia/fuzzdrivergpt
+    - [FuzzDriverGPT](https://github.com/occia/fuzzdrivergpt)
+    - [APICraft](https://github.com/occia/apicraft)
 - Python
     - HypoFuzz https://hypofuzz.com/docs/roadmap.html
     - Hypothesis - https://hypothesis.readthedocs.io/en/latest/ghostwriter.html
     - Hypothesis, https://timothycrosley.github.io/hypothesis-auto/
 - Java
     - Jazzer with autofuzz, https://www.code-intelligence.com/blog/autofuzz
+    - [Rubick](https://github.com/occia/Rubick)
 - Haskell
     - https://github.com/nick8325/quickspec
     - https://hackage.haskell.org/package/quickspec-2.1.5/docs/QuickSpec.html
