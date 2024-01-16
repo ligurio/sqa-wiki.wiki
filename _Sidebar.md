@@ -32,6 +32,7 @@
   - [TLA+](tlaplus)
   - [Connecting model checking and testing](Connecting-model-checking-and-testing)
 - [Toy Projects](toy-projects)
+- [Support SARIF](support-SARIF)
 
 **Functional testing**
 - [Automated testing](automated-testing)
