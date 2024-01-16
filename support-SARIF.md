@@ -5,6 +5,7 @@ This page contains tools that support SARIF format and thus can be easily integr
 ### Supported
 
 - Github, [Documentation](https://docs.github.com/en/code-security/code-scanning/integrating-with-code-scanning/sarif-support-for-code-scanning)
+- Clang Analyzer, [pull-request](https://reviews.llvm.org/D53814)
 - Clang-Tidy
   - [Adding SARIF result format support for clang-tidy](https://github.com/llvm/llvm-project/issues/55647)
   - [ZedThree/clang-tidy-review](https://github.com/ZedThree/clang-tidy-review) - Github Action that creates a pull-request review based on the warnings from clang-tidy.
@@ -13,6 +14,7 @@ This page contains tools that support SARIF format and thus can be easily integr
 - eslint, via [eslint-formatter-sarif](https://www.npmjs.com/package/@microsoft/eslint-formatter-sarif)
 - JetBrains Qodana, [Documentation](https://www.jetbrains.com/help/qodana/qodana-sarif-output.html)
 - Svace, [Documentation](https://svacer.ispras.ru/mediawiki/index.php?title=Help:Sarif)
+- PVS Studio, [Documentation](https://pvs-studio.com/en/docs/manual/0038/)
 
 ### In progress
 
