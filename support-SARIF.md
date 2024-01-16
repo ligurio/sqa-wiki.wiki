@@ -15,6 +15,9 @@ This page contains tools that support SARIF format and thus can be easily integr
 - JetBrains Qodana, [Documentation](https://www.jetbrains.com/help/qodana/qodana-sarif-output.html)
 - Svace, [Documentation](https://svacer.ispras.ru/mediawiki/index.php?title=Help:Sarif)
 - PVS Studio, [Documentation](https://pvs-studio.com/en/docs/manual/0038/)
+- semgrep, [Documentation](https://semgrep.dev/docs/cli-reference/)
+- OSS Fuzz, [Documentation](https://google.github.io/oss-fuzz/getting-started/continuous-integration/)
+- CodeQL, [Documentation](https://docs.github.com/en/code-security/codeql-cli/using-the-advanced-functionality-of-the-codeql-cli/sarif-output)
 
 ### In progress
 
