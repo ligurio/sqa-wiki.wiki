@@ -28,6 +28,16 @@
 | Linux kernel notifier fault injection | Kernel space | Kernel events | https://www.kernel.org/doc/html/latest/fault-injection/notifier-error-inject.html
 | Linux kernel fault injection capabilities infrastructure | Kernel space | Memory | https://www.kernel.org/doc/html/latest/fault-injection/fault-injection.html
 
+Благодаря `LD_PRELOAD` работает множество бибилиотек для fault injection:
+- https://github.com/yasuoka/mleakdetect
+- `libfaketime` - изменение скорости течения времени
+- `libeatmydata` - выключить вызов `fsync()` для нашей программы
+- `fakeroot` - запуск программы в Linux с привилегиями суперпользователя для выполнения любых файловых операций
+- `libshape` и `trickle` - ограничение пропускной способности при работе с сетью
+- `unreliablefs` - сбои в работе файловой системы
+
+И что немаловажно - такой подход не требует изменения исходного кода программы, то есть у вас не возникнет ситуации, когда для тестирования собирают одну версию исходного кода, а для релиза другую.
+
 ## References:
 
 1. Restricting program memory https://alex.dzyoba.com/blog/restrict-memory/
