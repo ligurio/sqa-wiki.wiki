@@ -64,7 +64,6 @@
 - [Microsoft Security Risk Detection](https://www.microsoft.com/en-us/security-risk-detection/)
 - [Code Intelligence](https://www.code-intelligence.com/technology.html) ([Closed Beta](https://www.fuzzcon.eu/limited-access-ci-fuzz))
 - [fuzzit.dev](https://fuzzit.dev/) - Fuzzing as a service platform that fuzzes your code continuously to find bugs and vulnerabilities before the bad guys do.
-- [fuzzbuzz](https://fuzzbuzz.io/) - Fuzzbuzz is a platform that continuously tests your code for bugs and vulnerabilities with fuzzing.
 - [OSS Fuzz](https://google.github.io/oss-fuzz/)
 
 ## Code Coverage
