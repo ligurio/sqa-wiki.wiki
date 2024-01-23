@@ -25,14 +25,15 @@
 - [Continuous Integration](https://github.com/ligurio/awesome-ci)
 - [Speedup your CI](speedup-your-ci)
 - [Performance](performance)
-- [Software Testing Report Formats](test-report-formats)
 - Formal Specification
   - [Alloy Analyzer](alloy-analyzer)
   - [SPIN/Promela](spin-promela)
   - [TLA+](tlaplus)
   - [Connecting model checking and testing](Connecting-model-checking-and-testing)
 - [Toy Projects](toy-projects)
-- [Support SARIF](support-SARIF)
+- **Formats**
+  - [Software Testing Report Formats](test-report-formats)
+  - [Support SARIF](support-SARIF)
 
 **Functional testing**
 - [Automated testing](automated-testing)
