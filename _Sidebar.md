@@ -41,6 +41,7 @@
   - [Fuzzing targets generation](fuzzing-targets-generation)
   - [Testcase Minimization](testcase-minimization)
   - [Duplicate Bug Reports Detection](Duplicate-Bug-Reports-Detection)
+  - [Structuring unstructured](Structuring-unstructured)
 - By type:
   - [Distributed Systems](Testing-Distributed-Systems)
   - [UI](UI-Testing)
