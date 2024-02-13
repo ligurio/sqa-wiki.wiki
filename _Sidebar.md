@@ -31,6 +31,7 @@
   - [TLA+](tlaplus)
   - [Connecting model checking and testing](Connecting-model-checking-and-testing)
 - [Toy Projects](toy-projects)
+- [Change Impact Analysis][change-impact-analysis]
 - **Formats**
   - [Software Testing Report Formats](test-report-formats)
   - [Support SARIF](support-SARIF)
