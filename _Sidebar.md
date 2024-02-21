@@ -56,6 +56,7 @@
 - [GIT Plugins](git-plugins)
 - [Model checking integrations with programming languages](https://github.com/ligurio/software-quality-wiki/wiki/Model-checking-integrations-with-programming-languages)
 - [Datasets](datasets)
+- [Benchmarks](benchmarks)
 - [Program Checkpointing](program-checkpointing)
 
 **Community**
