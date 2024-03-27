@@ -2,3 +2,4 @@
 - Python: [hypothesis](https://hypothesis.readthedocs.io/en/latest/data.html)
 - C++: [FDP](https://github.com/google/fuzzing/blob/master/docs/split-inputs.md#fuzzed-data-provider) (part of libFuzzer), [API](https://github.com/llvm/llvm-project/blob/main/compiler-rt/include/fuzzer/FuzzedDataProvider.h)
 - Java: [FDP](https://codeintelligencetesting.github.io/jazzer-docs/jazzer-api/com/code_intelligence/jazzer/api/FuzzedDataProvider.html) (part of Jazzer)
+- C#: https://github.com/lenix123/FuzzedDataProviderCS
