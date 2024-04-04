@@ -7,6 +7,8 @@
 
 Comparison: https://langston-barrett.github.io/treereduce/overview.html#comparison-to-other-tools
 
+- Distributed Execution Minimizer (DEMi), a fuzzing and test case reducing tool for distributed systems.
+  https://github.com/NetSys/demi
 - (Language-agnostic) https://github.com/comby-tools/comby-reducer
 - Rust [treereduce](https://github.com/langston-barrett/treereduce) - A fast, parallel, syntax-aware test case reducer based on tree-sitter grammars.
 - Python [shrinkray](https://github.com/DRMacIver/shrinkray)
