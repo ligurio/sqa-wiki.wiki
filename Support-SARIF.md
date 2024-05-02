@@ -6,6 +6,7 @@ This page contains tools that support SARIF format and thus can be easily integr
 
 - Github, [Documentation](https://docs.github.com/en/code-security/code-scanning/integrating-with-code-scanning/sarif-support-for-code-scanning)
 - Clang Analyzer, [pull-request](https://reviews.llvm.org/D53814)
+- Clang with diagnostic messages, https://lists.llvm.org/pipermail/cfe-dev/2021-March/067907.html
 - Clang-Tidy
   - [Adding SARIF result format support for clang-tidy](https://github.com/llvm/llvm-project/issues/55647)
   - [ZedThree/clang-tidy-review](https://github.com/ZedThree/clang-tidy-review) - Github Action that creates a pull-request review based on the warnings from clang-tidy.
@@ -26,6 +27,7 @@ This page contains tools that support SARIF format and thus can be easily integr
 ### Unsupported
 
 - Codespell, [Issue#1455](https://github.com/codespell-project/codespell/issues/1455)
+- CTest, [Issue#25953](https://gitlab.kitware.com/cmake/cmake/-/issues/25953)
 
 ### Misc
 
