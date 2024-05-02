@@ -21,7 +21,7 @@
 
 ### Static Analyzer
 
-- Semantics and application to program verification, https://www-apr.lip6.fr/~mine/enseignement/l3/2015-2016/project.html
+- Semantics and application to program verification. The goal of the project is to implement a small static analyzer by abstract interpretation for a simple language. [Slides](https://www-apr.lip6.fr/~mine/enseignement/l3/2015-2016/project_ok.pdf), [Project page](https://www-apr.lip6.fr/~mine/enseignement/l3/2015-2016/project.html)
 
 ### Model Checker
 
