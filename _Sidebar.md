@@ -30,6 +30,7 @@
   - [SPIN/Promela](spin-promela)
   - [TLA+](tlaplus)
   - [Connecting model checking and testing](Connecting-model-checking-and-testing)
+  - [Model checking integrations with programming languages](https://github.com/ligurio/software-quality-wiki/wiki/Model-checking-integrations-with-programming-languages)
 - [Toy Projects](toy-projects)
 - [Test Impact Analysis](test-impact-analysis)
 - **Formats**
@@ -54,7 +55,6 @@
 
 **WIP sections**
 - [GIT Plugins](git-plugins)
-- [Model checking integrations with programming languages](https://github.com/ligurio/software-quality-wiki/wiki/Model-checking-integrations-with-programming-languages)
 - [Datasets](datasets)
 - [Benchmarking tools](Benchmarking-tools)
 - [Program Checkpointing](program-checkpointing)
