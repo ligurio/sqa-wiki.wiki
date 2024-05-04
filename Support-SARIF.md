@@ -28,6 +28,7 @@ This page contains tools that support SARIF format and thus can be easily integr
 - [GitLeaks](https://github.com/gitleaks/gitleaks) protect and discover secrets in Git. 
 - [tfsec](https://github.com/aquasecurity/tfsec) is a security scanner for your Terraform code 
 - [TerraScan](https://runterrascan.io) detect compliance and security violations across Infrastructure as Code (IaC) to mitigate risk before provisioning cloud native infrastructure. See [documentation](https://runterrascan.io/docs/integrations/_print/).
+- [CASR](https://github.com/ispras/casr) collect crash (or UndefinedBehaviorSanitizer error) reports, triage, and estimate severity.
 
 ### Unsupported
 
