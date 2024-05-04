@@ -29,6 +29,7 @@
   - [Alloy Analyzer](alloy-analyzer)
   - [SPIN/Promela](spin-promela)
   - [TLA+](tlaplus)
+  - [CBMC](cbmc)
   - [Connecting model checking and testing](Connecting-model-checking-and-testing)
   - [Model checking integrations with programming languages](https://github.com/ligurio/software-quality-wiki/wiki/Model-checking-integrations-with-programming-languages)
 - [Toy Projects](toy-projects)
