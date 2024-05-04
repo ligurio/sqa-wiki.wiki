@@ -1,4 +1,5 @@
 The Static Analysis Results Interchange Format (SARIF) is an industry standard format for the output of static analysis tools [^1].
+See a user-friendly documentation for the SARIF file format [^2].
 
 This page contains tools that support SARIF format and thus can be easily integrated in CI.
 
@@ -51,3 +52,4 @@ This page contains tools that support SARIF format and thus can be easily integr
 - https://www.shiftleft.io/scan/
 
 [^1]: https://sarifweb.azurewebsites.net/
+[^2]: https://github.com/microsoft/sarif-tutorials
