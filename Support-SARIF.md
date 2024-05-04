@@ -41,6 +41,7 @@ This page contains tools that support SARIF format and thus can be easily integr
 - Codespell, [Issue#1455](https://github.com/codespell-project/codespell/issues/1455)
 - CTest, [Issue#25953](https://gitlab.kitware.com/cmake/cmake/-/issues/25953)
 - cbmc-viewer, [Issue#149](https://github.com/model-checking/cbmc-viewer/issues/149)
+- [LuaCheck](https://luacheck.readthedocs.io/en/stable/)
 
 ### SARIF converters
 
