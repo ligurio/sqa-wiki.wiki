@@ -42,6 +42,7 @@ This page contains tools that support SARIF format and thus can be easily integr
 - CTest, [Issue#25953](https://gitlab.kitware.com/cmake/cmake/-/issues/25953)
 - cbmc-viewer, [Issue#149](https://github.com/model-checking/cbmc-viewer/issues/149)
 - [LuaCheck](https://luacheck.readthedocs.io/en/stable/)
+- Mull, [Issue#953](https://github.com/mull-project/mull/issues/953)
 
 ### SARIF converters
 
