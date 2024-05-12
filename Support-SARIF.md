@@ -3,7 +3,7 @@ See a user-friendly documentation for the SARIF file format [^2].
 
 This page contains tools that support SARIF format and thus can be easily integrated in CI.
 
-### Supported
+## Supported
 
 - [gosec](https://github.com/securego/gosec?tab=readme-ov-file#integrating-with-code-scanning) - Go security checker.
 - [SpotBugs](https://github.com/spotbugs/spotbugs) is FindBugs' successor. A tool for static analysis to look for bugs in Java code. Option `-sarif=filepath`, see [documentation](https://spotbugs.readthedocs.io/en/latest/running.html#text-ui-options).
@@ -32,8 +32,9 @@ This page contains tools that support SARIF format and thus can be easily integr
 - [DefectDojo](https://documentation.defectdojo.com/integrations/parsers/file/sarif/).
 - [njsscan](https://github.com/ajinabraham/njsscan) is a semantic aware SAST tool that can find insecure code patterns in your Node.js applications.
 - [FlawFinder](https://github.com/david-a-wheeler/flawfinder) is a static analysis tool for finding vulnerabilities in C/C++ source code.
+- [Bandit](https://bandit.readthedocs.io/en/latest/index.html) with [bandit-sarif-formatter](https://pypi.org/project/bandit-sarif-formatter/). Bandit is a tool designed to find common security issues in Python code. To do this, Bandit processes each file, builds an AST from it, and runs appropriate plugins against the AST nodes. Once Bandit has finished scanning all the files, it generates a report.
 
-### Unsupported
+## Unsupported
 
 - GitLab, [Issue#118496](https://gitlab.com/gitlab-org/gitlab/-/issues/118496)
 - Clang Analyzer, [pull-request](https://reviews.llvm.org/D53814)
@@ -43,14 +44,16 @@ This page contains tools that support SARIF format and thus can be easily integr
 - cbmc-viewer, [Issue#149](https://github.com/model-checking/cbmc-viewer/issues/149)
 - [LuaCheck](https://luacheck.readthedocs.io/en/stable/)
 - Mull, [Issue#953](https://github.com/mull-project/mull/issues/953)
+- [pip-audit](https://github.com/pypa/pip-audit/issues/206)
 
-### SARIF converters
+## SARIF converters
 
 - https://github.com/microsoft/sarif-sdk/tree/master/src/Sarif.Converters
 - [ReviewDog](https://github.com/reviewdog/reviewdog#input-format) converts popular output formats to SARIF.
 - [SARIF Tools](https://github.com/microsoft/sarif-tools) - is set of command line tools and Python library for working with SARIF files.
+- [sarif-junit](https://github.com/GridexX/sarif-junit) aims to convert a SARIF output file from a linter to a JUnit XML output file. It could be used inside GitLab to show which tests are failing in the CI/CD pipeline.
 
-### Which are the viewers supporting SARIF?
+## Which are the viewers supporting SARIF?
 
 - https://marketplace.visualstudio.com/items?itemName=MS-SarifVSCode.sarif-viewer
 - https://marketplace.visualstudio.com/items?itemName=WDGIS.MicrosoftSarifViewer
