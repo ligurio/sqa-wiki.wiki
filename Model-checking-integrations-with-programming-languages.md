@@ -10,6 +10,10 @@ See also https://github.com/johnyf/tool_lists/blob/main/verification_synthesis.m
 
 [Modex](https://spinroot.com/modex/) can be used to mechanically extract verification models from implementation level C code. The model extractor is guided by a user-defined test-harness, specified in a separate file with extension ".prx".
 
+[CBMC](https://www.cprover.org) - is a Bounded Model Checker for C and C++ programs. It sup­ports C89, C99, most of C11/C17 and most compi­ler exten­sions pro­vided by gcc, clang, and Visual Studio.
+
+[ESBMC](https://ssvlab.github.io/esbmc/) is an open-source, permissively licensed, context-bounded model checker based on satisfiability modulo theories for verifying single- and multi-threaded C/C++ programs. It does not require the user to annotate the programs with pre- or postconditions, but allows the user to state additional properties using assert-statements, that are then checked as well. Furthermore, ESBMC provides two approaches (lazy and schedule recording) to model check multi-threaded programs. It converts the verification conditions using different background theories and passes them directly to an SMT solver. 
+
 ## Erlang
 
 [erlang-verifier](https://github.com/martin-neuhaeusser/erlang-verifier) - LTL model checking of Core-Erlang using term rewriting techniques.
@@ -33,6 +37,12 @@ in Digital TV Interactive Applications" -- Francisco A. Januario, Lucas C. Corde
 
 [pyModelChecking](https://github.com/albertocasagrande/pyModelChecking) - is a small Python model checking package. Currently, it is able to represent [Kripke structures](https://en.wikipedia.org/wiki/Kripke_structure_%28model_checking%29), [CTL](https://en.wikipedia.org/wiki/Computation_tree_logic), [LTL](https://en.wikipedia.org/wiki/Linear_temporal_logic), and [CTL*](https://en.wikipedia.org/wiki/CTL*) formulas, and it provides [model checking](https://en.wikipedia.org/wiki/Model_checking) methods for LTL, CTL, and CTL*. In future, it will hopefully support symbolic model checking. [Documentation](https://pymodelchecking.readthedocs.io/en/latest/).
 
+[Deal](https://deal.readthedocs.io/basic/verification.html): Deal has a built-in formal verifier. That means, deal turns your code into a formal theorem and then proves that it is formally correct (or finds a counter-example when it is not). Turning wild Python code into mathematical expressions is hard, so application of the verifier is limited. Still, you should try it. It will work for only 1% of your code, but when it does work, it finds actual bugs. 
+
 ## Verilog
 
-[EBMC](https://github.com/diffblue/hw-cbmc) is a bounded model checker for the Verilog language (and other HW specification languages). The verification is performed by synthesizing a transition system from the Verilog, unwinding the loops (up to a certain bound), and then producing a SAT formula. The formula encodes the circuit and the negation of the property under verification. Hence if satisfiable, the tool produces a counterexample demonstrating violation of the property. EBMC employs CBMC for the last two steps of the above described verification chain, i.e. SAT encoding and satisfiability checking.
+[hw-cbmc](https://github.com/diffblue/hw-cbmc) is a bounded model checker for the Verilog language (and other HW specification languages). The verification is performed by synthesizing a transition system from the Verilog, unwinding the loops (up to a certain bound), and then producing a SAT formula. The formula encodes the circuit and the negation of the property under verification.
+
+## Java
+
+[JCBMC](http://www.cprover.org/jbmc/) is a Bounded Model Checker for Java programs. It checks runtime exceptions and user-definded assertions. The verification is performed by unwinding the loops in the program and passing the resulting formula to a decision procedure. 
