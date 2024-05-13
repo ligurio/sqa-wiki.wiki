@@ -15,6 +15,7 @@
     - https://github.com/google/atheris
     - https://pypi.org/project/pyfuzzer/
     - (LPM) https://pypi.org/project/atheris-libprotobuf-mutator/
+- Ruby https://blog.trailofbits.com/2024/03/29/introducing-ruzzy-a-coverage-guided-ruby-fuzzer/
 - Javascript
     - https://github.com/guidovranken/libfuzzer-js
     - https://github.com/CodeIntelligenceTesting/jazzer.js
