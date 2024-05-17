@@ -100,3 +100,8 @@ It’s common that new teams or projects start with slow and inefficient pipelin
 ### References
 
 - [Get up to speed with partial clone and shallow clone](https://github.blog/2020-12-21-get-up-to-speed-with-partial-clone-and-shallow-clone/)
+- https://www.stickyminds.com/article/test-faster-how-we-cut-our-test-cycle-time-half
+- [2020-08-25 GitLab CI Monitoring](https://docs.google.com/presentation/d/1ONwIIzRB7GWX-WOSziIIv8fz1ngqv77HO1yVfRooOHM/edit#slide=id.g8fbf87d376_1_21)
+- [Faster Python Tests — Ramp Engineering](https://engineering.ramp.com/faster-python-tests)
+- [Predicting Test Failures](https://tenderlovemaking.com/2015/02/13/predicting-test-failues.html)
+- [Stuck with slow tests? Speed up your feedback loop](https://pythonspeed.com/articles/slow-tests-fast-feedback/)
