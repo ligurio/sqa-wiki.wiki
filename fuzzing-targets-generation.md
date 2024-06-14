@@ -29,7 +29,7 @@
     - Unit test code generator for lua programming language, Conference: 2015 International Conference on Data and Software Engineering (ICoDSE)
 - Golang
     - https://github.com/thepudds/fzgen - auto-generation Go 1.18 fuzzing wrappers from normal code. Finds buggy call sequences, including data races & deadlocks. Supports rich signature types.
-
+    - https://github.com/catenacyber/ngolo-fuzzing - Automatic fuzz targets generation for Golang packages.
 References:
 
 - A Case Study on Automated Fuzz Target Generation for Large Codebases - https://arxiv.org/pdf/1907.12214.pdf
