@@ -6,3 +6,4 @@
 * [Wikipedia: List of software bugs](https://en.wikipedia.org/wiki/List_of_software_bugs)
 * [Postmortems](https://github.com/danluu/post-mortems)
 * [Debugging Stories](https://github.com/danluu/debugging-stories)
+* [List of bugs found in distributed protocols](https://github.com/dranov/protocol-bugs-list)
