@@ -33,6 +33,8 @@ This page contains tools that support SARIF format and thus can be easily integr
 - [njsscan](https://github.com/ajinabraham/njsscan) is a semantic aware SAST tool that can find insecure code patterns in your Node.js applications.
 - [FlawFinder](https://github.com/david-a-wheeler/flawfinder) is a static analysis tool for finding vulnerabilities in C/C++ source code.
 - [Bandit](https://bandit.readthedocs.io/en/latest/index.html) with [bandit-sarif-formatter](https://pypi.org/project/bandit-sarif-formatter/). Bandit is a tool designed to find common security issues in Python code. To do this, Bandit processes each file, builds an AST from it, and runs appropriate plugins against the AST nodes. Once Bandit has finished scanning all the files, it generates a report.
+- Shellcheck, https://github.com/psastras/sarif-rs
+- Clang-Tidy, https://github.com/psastras/sarif-rs
 
 ## Unsupported
 
