@@ -31,4 +31,5 @@
 ### Fuzzing Engine
 
 - Build simple fuzzer: [part 1](https://carstein.github.io/2020/04/18/writing-simple-fuzzer-1.html), [part 2](https://carstein.github.io/2020/04/25/writing-simple-fuzzer-2.html), [part 3](https://carstein.github.io/2020/05/02/writing-simple-fuzzer-3.html), [part 4](https://carstein.github.io/2020/05/21/writing-simple-fuzzer-4.html)
--  Minimal symbolic model checker & fuzzer - https://github.com/xiw/mini-mc
+- Minimal symbolic model checker & fuzzer - https://github.com/xiw/mini-mc
+- A very minimal implementation of the core idea of Hypothesis, https://github.com/DRMacIver/minithesis
