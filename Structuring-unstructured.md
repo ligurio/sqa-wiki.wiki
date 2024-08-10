@@ -1,6 +1,10 @@
 - Rust: [arbitrary](https://docs.rs/arbitrary/latest/arbitrary/#)
 - Python: [hypothesis](https://hypothesis.readthedocs.io/en/latest/data.html)
-- C++: [FDP](https://github.com/google/fuzzing/blob/master/docs/split-inputs.md#fuzzed-data-provider) (part of libFuzzer), [API](https://github.com/llvm/llvm-project/blob/main/compiler-rt/include/fuzzer/FuzzedDataProvider.h)
+- C++:
+  - [FDP](https://github.com/google/fuzzing/blob/master/docs/split-inputs.md#fuzzed-data-provider) (part of libFuzzer), [API](https://github.com/llvm/llvm-project/blob/main/compiler-rt/include/fuzzer/FuzzedDataProvider.h)
+  - [postgrespro/libblobstamper](https://github.com/postgrespro/libblobstamper) is a framework for Structure-Aware Fuzzing.
 - Java: [FDP](https://codeintelligencetesting.github.io/jazzer-docs/jazzer-api/com/code_intelligence/jazzer/api/FuzzedDataProvider.html) (part of Jazzer)
 - C#: https://github.com/lenix123/FuzzedDataProviderCS
 - Lua: [FDP](https://github.com/ligurio/luzer) (part of luzer)
+- Go:
+  - https://github.com/AdaLogics/go-fuzz-headers
