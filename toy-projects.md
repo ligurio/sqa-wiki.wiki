@@ -33,3 +33,4 @@
 - Build simple fuzzer: [part 1](https://carstein.github.io/2020/04/18/writing-simple-fuzzer-1.html), [part 2](https://carstein.github.io/2020/04/25/writing-simple-fuzzer-2.html), [part 3](https://carstein.github.io/2020/05/02/writing-simple-fuzzer-3.html), [part 4](https://carstein.github.io/2020/05/21/writing-simple-fuzzer-4.html), [part 5](https://carstein.github.io/2021/03/13/build-your-own-fuzzer-5.html), [part 6](https://carstein.github.io/2023/10/01/build-simple-fuzzer-part-6.html).
 - Minimal symbolic model checker & fuzzer - https://github.com/xiw/mini-mc
 - A very minimal implementation of the core idea of Hypothesis, https://github.com/DRMacIver/minithesis
+- [Writing the Fuzzer](https://epi052.gitlab.io/notes-to-self/blog/2021-11-26-fuzzing-101-with-libafl-part-4/#writing-the-fuzzer)
