@@ -28,7 +28,7 @@ This page contains tools that support SARIF format and thus can be easily integr
 - [GitLeaks](https://github.com/gitleaks/gitleaks) protect and discover secrets in Git. 
 - [tfsec](https://github.com/aquasecurity/tfsec) is a security scanner for your Terraform code 
 - [TerraScan](https://runterrascan.io) detect compliance and security violations across Infrastructure as Code (IaC) to mitigate risk before provisioning cloud native infrastructure. See [documentation](https://runterrascan.io/docs/integrations/_print/).
-- [CASR](https://github.com/ispras/casr) collect crash (or UndefinedBehaviorSanitizer error) reports, triage, and estimate severity.
+- [CASR](https://github.com/ispras/casr) (`--sarif out.sarif`) collect crash (or UndefinedBehaviorSanitizer error) reports, triage, and estimate severity.
 - [DefectDojo](https://documentation.defectdojo.com/integrations/parsers/file/sarif/).
 - [njsscan](https://github.com/ajinabraham/njsscan) is a semantic aware SAST tool that can find insecure code patterns in your Node.js applications.
 - [FlawFinder](https://github.com/david-a-wheeler/flawfinder) is a static analysis tool for finding vulnerabilities in C/C++ source code.
