@@ -61,6 +61,7 @@ This page contains tools that support SARIF format and thus can be easily integr
 
 ## Which are the viewers supporting SARIF?
 
+- https://github.com/trailofbits/vscode-sarif-explorer
 - https://marketplace.visualstudio.com/items?itemName=MS-SarifVSCode.sarif-viewer
 - https://marketplace.visualstudio.com/items?itemName=WDGIS.MicrosoftSarifViewer
 - https://github.com/microsoft/sarif-web-component
