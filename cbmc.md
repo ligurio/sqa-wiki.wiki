@@ -12,6 +12,7 @@
   - [Verification Challenge 2: RCU NO_HZ_FULL_SYSIDLE](https://paulmck.livejournal.com/38016.html)
   - [Verification Challenge 3: cbmc](https://paulmck.livejournal.com/38997.html)
 - Model checking boot code from AWS data centers, [PDF](http://www0.cs.ucl.ac.uk/staff/b.cook/fmsd2020.pdf)
+- Using model checking tools to triage the severity of security bugs in the Xen hypervisor
 - Formally Verifying the Correctness and Safety of OpenTitan Boot Code using CBMC, [PDF](https://projekter.aau.dk/projekter/files/422795280/P10__23_.pdf)
 
 ## Tools
