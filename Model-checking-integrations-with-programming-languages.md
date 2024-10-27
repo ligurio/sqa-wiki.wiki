@@ -24,10 +24,16 @@ See also https://github.com/johnyf/tool_lists/blob/main/verification_synthesis.m
 
 [PGo](https://github.com/DistCompiler/pgo) is a source to source compiler that translates Modular PlusCal specifications (which use a superset of [PlusCal](http://lamport.azurewebsites.net/tla/pluscal.html)) into [Go](https://golang.org/) programs.
 
+[Gomela](https://github.com/nicolasdilley/Gomela) - tool developed for "Bounded verification of message passing concurrency in Go programs".
+
+[Gomela-ase21](https://github.com/nicolasdilley/gomela-ase21) - the tool-chain implemented as part of paper "Automated Verification of Go Programs via Bounded Model Checking".
+
 ## Lua
 
 [BMCLua](https://sites.google.com/site/bmclua/) extends the features of [ESBMC](http://esbmc.org/), which is a context-bounded model checker for embedded C/C++ software, for the Lua programming language. The ESBMC tool implements Bounded Model Checking (BMC) and k-induction techniques based on Satisfiability Modulo Theories (SMT) solvers. See "BMCLua: Verification of Lua Programs
 in Digital TV Interactive Applications" -- Francisco A. Januario, Lucas C. Cordeiro, Vicente F. Lucena Jr., and Eddie B. de Lima Filho".
+
+ESBMC?
 
 ## Ocaml
 
@@ -38,6 +44,8 @@ in Digital TV Interactive Applications" -- Francisco A. Januario, Lucas C. Corde
 [pyModelChecking](https://github.com/albertocasagrande/pyModelChecking) - is a small Python model checking package. Currently, it is able to represent [Kripke structures](https://en.wikipedia.org/wiki/Kripke_structure_%28model_checking%29), [CTL](https://en.wikipedia.org/wiki/Computation_tree_logic), [LTL](https://en.wikipedia.org/wiki/Linear_temporal_logic), and [CTL*](https://en.wikipedia.org/wiki/CTL*) formulas, and it provides [model checking](https://en.wikipedia.org/wiki/Model_checking) methods for LTL, CTL, and CTL*. In future, it will hopefully support symbolic model checking. [Documentation](https://pymodelchecking.readthedocs.io/en/latest/).
 
 [Deal](https://deal.readthedocs.io/basic/verification.html): Deal has a built-in formal verifier. That means, deal turns your code into a formal theorem and then proves that it is formally correct (or finds a counter-example when it is not). Turning wild Python code into mathematical expressions is hard, so application of the verifier is limited. Still, you should try it. It will work for only 1% of your code, but when it does work, it finds actual bugs. 
+
+ESBMC
 
 ## Verilog
 
