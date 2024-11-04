@@ -37,6 +37,7 @@ This page contains tools that support SARIF format and thus can be easily integr
 - Clang-Tidy, https://github.com/psastras/sarif-rs
 - GCC (13+, `-fdiagnostics-format=sarif-file`), https://gcc.gnu.org/wiki/SARIF
 - Frama-C, https://frama-c.com/download/user-manual-25.0-Manganese.pdf
+- [cppcheck](https://sourceforge.net/p/cppcheck/news/2024/10/cppcheck-2160/)
 
 ## Unsupported
 
@@ -44,7 +45,7 @@ This page contains tools that support SARIF format and thus can be easily integr
 - Clang Analyzer, [pull-request](https://reviews.llvm.org/D53814)
 - [CodeChecker](https://codechecker.readthedocs.io/en/latest/) is an analyzer tooling, defect database and viewer extension for the Clang Static Analyzer and Clang Tidy. [Issue#4036](https://github.com/Ericsson/codechecker/issues/4036).
 - Codespell, [Issue#1455](https://github.com/codespell-project/codespell/issues/1455)
-- CTest, [Issue#25953](https://gitlab.kitware.com/cmake/cmake/-/issues/25953)
+- CTest, [Issue#23486)](https://gitlab.kitware.com/cmake/cmake/-/issues/23486)
 - CBMC (cbmc-viewer), [Issue#149](https://github.com/model-checking/cbmc-viewer/issues/149)
 - [LuaCheck](https://luacheck.readthedocs.io/en/stable/)
 - Mull, [Issue#953](https://github.com/mull-project/mull/issues/953)
