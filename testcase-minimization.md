@@ -13,6 +13,8 @@ Comparison: https://langston-barrett.github.io/treereduce/overview.html#comparis
 - Rust [treereduce](https://github.com/langston-barrett/treereduce) - A fast, parallel, syntax-aware test case reducer based on tree-sitter grammars.
 - Python [shrinkray](https://github.com/DRMacIver/shrinkray)
 - Python [preduce](https://github.com/fitzgen/preduce). Language-agnostic.
+- Python [ddmin-python](https://github.com/andrewchambers/ddmin-python)
+- Python [omegastar](https://github.com/tekknolagi/omegastar)
 - [C-Reduce](http://embed.cs.utah.edu/creduce/), according to [comparison](https://blog.regehr.org/extra_files/creduce21.png) C-Reduce is significantly better than Delta
 - C-Vise https://github.com/marxin/cvise
 - Delta-Debugging algorithm, see paper *Simplifying Failure-Inducing Input*, Ralf Hildebrandt and Andreas Zeller, 2000. Implementations:
