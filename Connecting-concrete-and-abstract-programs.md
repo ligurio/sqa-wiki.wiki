@@ -1,2 +1,7 @@
-- Using traces produced by model checker for new test cases generation.
-  See: https://pron.github.io/files/Trace.pdf
+- [Validating Traces of Distributed Programs Against TLA+ Specifications⋆](https://arxiv.org/abs/2404.16075) - Horatiu Cirstea, Markus A. Kuppe, Benjamin Loillier, Stephan Merz
+- [Verifying Software Traces Against a Formal Specification with TLA+ and TLC](https://pron.github.io/files/Trace.pdf) -- Ron Pressler
+- [Validating Traces of Distributed Systems Against TLA+ Specifications](https://conf.tlapl.us/2024-fm/slides-merz.pdf) -- Stephan Merz
+- Никита Синяченко, Евгений Чернацкий — TLA+ для эффективного тестирования распределенных систем, [Video](https://youtu.be/7x7bcvG9Jr8?feature=shared&t=1645), [Source code](https://github.com/UnrealEugene/tlaplus-path-extractor)
+- Model Checking Cache Coherence in System-Level Code - Nicholas Allen and Yang Zhao, Oracle Labs Brisbane, June 2016 [PDF](https://labs.oracle.com/pls/apex/f?p=LABS:0:13270832712270:APPLICATION_PROCESS=GETDOC_INLINE:::DOC_ID:946)
+- [Modelator](https://github.com/informalsystems/modelator) is a tool that enables automatic generation of tests from models. Modelator takes TLA+ models as its input and generates tests that can be executed against an implementation of the model.
+- Kayfabe: Model-based program testing with TLC - Star Dorminey, [Video](https://www.youtube.com/watch?v=lj31oIaYSj4), [PDF](https://conf.tlapl.us/2020/11-Star_Dorminey-Kayfabe_Model_based_program_testing_with_TLC.pdf)
