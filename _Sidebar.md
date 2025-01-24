@@ -30,7 +30,7 @@
   - [SPIN/Promela](spin-promela)
   - [TLA+](tlaplus)
   - [CBMC](cbmc)
-  - [Connecting concrete and abstract programs](Connecting-concrete-and-abstract-programsg)
+  - [Connecting concrete and abstract programs](Connecting-concrete-and-abstract-programs)
   - [Model checking integrations with programming languages](https://github.com/ligurio/software-quality-wiki/wiki/Model-checking-integrations-with-programming-languages)
 - [Toy Projects](toy-projects)
 - [Test Impact Analysis](test-impact-analysis)
