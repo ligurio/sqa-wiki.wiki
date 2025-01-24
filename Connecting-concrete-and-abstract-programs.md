@@ -5,3 +5,5 @@
 - Model Checking Cache Coherence in System-Level Code - Nicholas Allen and Yang Zhao, Oracle Labs Brisbane, June 2016 [PDF](https://labs.oracle.com/pls/apex/f?p=LABS:0:13270832712270:APPLICATION_PROCESS=GETDOC_INLINE:::DOC_ID:946)
 - [Modelator](https://github.com/informalsystems/modelator) is a tool that enables automatic generation of tests from models. Modelator takes TLA+ models as its input and generates tests that can be executed against an implementation of the model.
 - Kayfabe: Model-based program testing with TLC - Star Dorminey, [Video](https://www.youtube.com/watch?v=lj31oIaYSj4), [PDF](https://conf.tlapl.us/2020/11-Star_Dorminey-Kayfabe_Model_based_program_testing_with_TLC.pdf)
+- [Интеграция мандатного и ролевого управления доступом и мандатного контроля целостности в верифицированной иерархической модели безопасности операционной системы](https://www.mathnet.ru/rus/tisp483) --  П. Н. Девянин, В. В. Кулямин, А. К. Петренко, А. В. Хорошиловe, И. В. Щепетков
+- [Model Checking Guided Testing for Distributed Systems](https://dl.acm.org/doi/pdf/10.1145/3552326.3587442)
