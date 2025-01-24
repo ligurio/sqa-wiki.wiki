@@ -1,1 +1,1 @@
-Copyright © 2014-2024 [Sergey Bronnikov](https://bronevichok.ru/). Follow me on Mastodon [@sergeyb@honk.bronevichok.ru](https://honk.bronevichok.ru/u/sergeyb) and [Telegram](https://t.me/sqaunderhood).
+Copyright © 2014-2025 [Sergey Bronnikov](https://bronevichok.ru/). Follow me on Mastodon [@sergeyb@honk.bronevichok.ru](https://honk.bronevichok.ru/u/sergeyb) and [Telegram](https://t.me/sqaunderhood).
