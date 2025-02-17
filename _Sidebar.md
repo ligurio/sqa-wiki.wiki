@@ -15,6 +15,7 @@
 - [Cheatsheets](cheatsheets)
 
 **Tools / Services / Tests**
+- [Code complexity](code-complexity)
 - [Quality Assurance Tools](Tools)
 - [Test Runners](https://bronevichok.ru/posts/test-runners.html)
 - [Testing-As-A-Service](Testing-As-A-Service)
