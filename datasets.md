@@ -6,3 +6,4 @@
 - [iDFlakies: Flaky Test Dataset](https://sites.google.com/view/flakytestdataset)
 - https://sites.google.com/view/flakytestdataset
 - Dataset of bug-introducing and bug-fixing commit sets from Mozilla's Bugzilla https://github.com/mozilla/regressors-regressions-dataset
+- https://github.com/elbaum/CI-Datasets
