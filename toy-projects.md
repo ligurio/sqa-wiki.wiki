@@ -18,6 +18,7 @@
 - [A Very Small SAT Solver](https://web.archive.org/web/20201109101535/http://www.cse.chalmers.se/~algehed/blogpostsHTML/SAT.html)
 - [Modulus](https://github.com/acorrenson/modulus) - building an SMT solver from the ground up.
 - https://github.com/zutshi/ToySMT - is a small SMT solver made by Denis Yurichev. It supports only booleans and bitvecs. No integers, let alone reals and arrays and tuples and whatever.
+- [lsat](https://github.com/amzuko/lsat)
 
 ### Static Analyzer
 
