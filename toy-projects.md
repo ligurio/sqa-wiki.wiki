@@ -17,6 +17,7 @@
 - [SATurne](https://github.com/acorrenson/SATurne) - is a simple, purely functional SAT solver written and verified in [Coq](https://coq.inria.fr/). It's a tiny solver, absolutely not designed for performances nor scalability. It is, however, intended to be well-documented, easy to understand and extremely trustworthy.
 - [Modulus](https://github.com/acorrenson/modulus) - building an SMT solver from the ground up.
 - https://github.com/zutshi/ToySMT - is a small SMT solver made by Denis Yurichev. It supports only booleans and bitvecs. No integers, let alone reals and arrays and tuples and whatever.
+- [SATurne](https://github.com/acorrenson/SATurne) -a tiny verified SMT solver.
 
 ### SAT
 
