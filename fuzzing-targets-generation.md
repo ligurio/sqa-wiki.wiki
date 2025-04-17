@@ -32,3 +32,4 @@
 ### References:
 
 - A Case Study on Automated Fuzz Target Generation for Large Codebases - https://arxiv.org/pdf/1907.12214.pdf
+- [Hypothesis: A note for test-generation researchers](https://hypothesis.readthedocs.io/en/latest/reference/integrations.html#a-note-for-test-generation-researchers)
