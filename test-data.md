@@ -10,6 +10,7 @@
 ## Strings
 
 - [Big List of Naughty Strings](https://github.com/minimaxir/big-list-of-naughty-strings) - a Big List of Naughty Strings is an evolving list of strings which have a high probability of causing issues when used as user-input data. 
+- [FuzzDB](https://github.com/fuzzdb-project/fuzzdb) is a dictionary of attack patterns and primitives for black-box application fault injection and resource discovery. 
 
 ### Bug reports
 
