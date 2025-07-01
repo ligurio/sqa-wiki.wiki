@@ -8,3 +8,4 @@
 - Lua: [FDP](https://github.com/ligurio/luzer) (part of luzer)
 - Go:
   - https://github.com/AdaLogics/go-fuzz-headers
+  - https://github.com/yandex-cloud/go-protobuf-mutator
