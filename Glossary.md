@@ -35,6 +35,16 @@ a [fuzzer build](#fuzzer_build).
 
 <strong><a id="Fuzzing_Engine" href="#Fuzzing_Engine">Fuzzing Engine</a></strong>: A program that produces an infinite stream of inputs for a [fuzz target](#Fuzz_target) and orchestrates the execution. Examples: [libFuzzer](http://libfuzzer.info), [AFL](lcamtuf.coredump.cx/afl/), [honggfuzz](https://github.com/google/honggfuzz), etc. See related terms [Mutation Engine](#mutation_engine) and [Test Generator](#test_generator).
 
+<strong><a id="Fuzzing" href="#Fuzzing">Fuzzing</a></strong>:
+
+**Wikipedia** [^1]:
+> Fuzzing or fuzz testing is an automated software testing technique that involves providing invalid, unexpected, or random data as inputs to a computer program. 
+
+[^1]: https://en.wikipedia.org/wiki/Fuzzing
+
+**Fuzzing Book**:
+> Fuzzing represents a dynamic testing method that inputs malformed or unpredictable data to a system to detect security issues, bugs, or system failures. We consider it an essential tool to include in your testing suite. 
+
 ### M
 
 <strong><a id="Mutation_Engine" href="#Mutation_Engine">Mutation Engine</a></strong>: A tool that takes a set of testcases as input and creates their mutated versions. It is just a generator and does not feed the mutations to [fuzz target](#Fuzz_target). Example: [radamsa](https://github.com/aoh/radamsa) (a generic test mutator).
@@ -76,3 +86,4 @@ a [fuzzer build](#fuzzer_build).
 - https://xlinux.nist.gov/dads/ - Dictionary of Algorithms and Data Structures
 - [ISTQB Glossary](https://glossary.istqb.org/en_US/search) (Attention: some definitions are incorrect)
 <!-- - https://github.com/ligurio/trash-software-bugs -->
+- BlackDuck Glossary, https://www.blackduck.com/glossary.html
