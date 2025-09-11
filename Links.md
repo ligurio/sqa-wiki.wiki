@@ -1,5 +1,6 @@
 - https://github.com/mbland/automated-testing-playbook
 - Links Collections (aka Awesome Lists):
+  - [Awesome-LLM-SoftwareTesting](https://github.com/LLM-Testing/LLM4SoftwareTesting)
   - [How They Test](https://github.com/abhivaikar/howtheytest)
   - [Resources for Teaching with Formal Methods](https://avigad.github.io/formal_methods_in_education/)
   - Fuzzing testing by [secfigo](https://github.com/secfigo/Awesome-Fuzzing) and by [cpuu](https://github.com/cpuu/awesome-fuzzing)
