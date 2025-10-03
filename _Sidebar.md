@@ -4,7 +4,7 @@
 
 **Learning**
 - [Glossary](Glossary)
-- [Russian Glossary](Russian-Glossary)
+- [Translation](Translation)
 - Books:
   - [English](books-in-english)
   - [Russian](books-in-russian)
