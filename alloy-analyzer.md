@@ -4,6 +4,7 @@
 
 - Книга Daniel Jackson "Software Abstractions" ([MIT Press](https://mitpress.mit.edu/9780262528900/software-abstractions/))
 - http://alloytools.org/documentation.html - документация по Alloy.
+- [Practical Alloy. A hands-on guide to formal software design.](https://practicalalloy.github.io/index.html)
 - [Alloy in 90 minutes](https://people.csail.mit.edu/dnj/talks/re05-tutorial/alloy-90.pdf) - Daniel Jackson
 - [Daniel Jackson: Recent Talks](https://people.csail.mit.edu/dnj/talks/)
 - [Alloy Models](https://github.com/AlloyTools/models) - a public repository to host Alloy models.
