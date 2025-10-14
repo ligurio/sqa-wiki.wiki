@@ -31,6 +31,7 @@
   - [Alloy Analyzer](alloy-analyzer)
   - [SPIN/Promela](spin-promela)
   - [TLA+](tlaplus)
+  - [Frama-C](frama-c)
   - [CBMC](cbmc)
   - [Connecting concrete and abstract programs](Connecting-concrete-and-abstract-programs)
   - [Model checking integrations with programming languages](https://github.com/ligurio/software-quality-wiki/wiki/Model-checking-integrations-with-programming-languages)
