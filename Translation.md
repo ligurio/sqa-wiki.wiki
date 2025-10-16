@@ -19,7 +19,7 @@
 | soundness | здравость; непротиворечивость |
 | structure-aware fuzzing | фаззинг с учётом структуры |
 | symbolic execution | символьное исполнение [Сенн21] |
-| testcase minimization | минимизация; усечение тесткейса |
+| testcase minimization (reducing) | минимизация тесткейса; усечение тесткейса; упрощение тесткейса |
 
 ## Источники
 
