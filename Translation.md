@@ -15,7 +15,7 @@
 | mutator | мутатор |
 | property-based testing | тестирование с помощью свойств |
 | sanitizer | санитайзер; динамический анализатор |
-| seed | |
+| seed | затравка |
 | soundness | здравость; непротиворечивость |
 | structure-aware fuzzing | фаззинг с учётом структуры |
 | symbolic execution | символьное исполнение [Сенн21] |
