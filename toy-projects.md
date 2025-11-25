@@ -41,6 +41,7 @@
 - Minimal symbolic model checker & fuzzer - https://github.com/xiw/mini-mc
 - A very minimal implementation of the core idea of Hypothesis, https://github.com/DRMacIver/minithesis
 - [Writing the Fuzzer](https://epi052.gitlab.io/notes-to-self/blog/2021-11-26-fuzzing-101-with-libafl-part-4/#writing-the-fuzzer)
+- The Fuzzing Book, https://www.fuzzingbook.org/
 
 ### Sanitizer
 
