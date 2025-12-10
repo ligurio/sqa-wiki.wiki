@@ -87,3 +87,4 @@ a [fuzzer build](#fuzzer_build).
 - [ISTQB Glossary](https://glossary.istqb.org/en_US/search) (Attention: some definitions are incorrect)
 <!-- - https://github.com/ligurio/trash-software-bugs -->
 - BlackDuck Glossary, https://www.blackduck.com/glossary.html
+- [Memory Management Glossary](https://www.memorymanagement.org/glossary/index.html#memory-management-glossary)
