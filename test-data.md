@@ -1,3 +1,7 @@
+## Static Analysis
+
+- https://github.com/vanhauser-thc/vulntest
+
 ## UTF-8
 
 - https://www.w3.org/2001/06/utf-8-test/UTF-8-demo.html
