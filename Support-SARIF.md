@@ -5,6 +5,7 @@ This page contains tools that support SARIF format and thus can be easily integr
 
 ## Supported
 
+- CMake, https://cmake.org/cmake/help/latest/manual/cmake.1.html#cmdoption-cmake-sarif-output
 - Infer, see https://github.com/facebook/infer/commit/9ec6cef8d1f48462919eff3e6758bb6a4f9a230e
 - [gosec](https://github.com/securego/gosec?tab=readme-ov-file#integrating-with-code-scanning) - Go security checker.
 - [SpotBugs](https://github.com/spotbugs/spotbugs) is FindBugs' successor. A tool for static analysis to look for bugs in Java code. Option `-sarif=filepath`, see [documentation](https://spotbugs.readthedocs.io/en/latest/running.html#text-ui-options).
