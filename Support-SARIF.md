@@ -48,7 +48,7 @@ This page contains tools that support SARIF format and thus can be easily integr
 - [CodeChecker](https://codechecker.readthedocs.io/en/latest/) is an analyzer tooling, defect database and viewer extension for the Clang Static Analyzer and Clang Tidy. [Issue#4036](https://github.com/Ericsson/codechecker/issues/4036).
 - Codespell, [Issue#1455](https://github.com/codespell-project/codespell/issues/1455)
 - CTest, [Issue#23486)](https://gitlab.kitware.com/cmake/cmake/-/issues/23486)
-- CBMC (cbmc-viewer), [Issue#149](https://github.com/model-checking/cbmc-viewer/issues/149)
+- CBMC (cbmc-viewer), [PR#8835](https://github.com/diffblue/cbmc/pull/8835) adds an option `--sarif-ui`, [Issue#149](https://github.com/model-checking/cbmc-viewer/issues/149)
 - [LuaCheck](https://luacheck.readthedocs.io/en/stable/)
 - Mull, [Issue#953](https://github.com/mull-project/mull/issues/953)
 - [pip-audit](https://github.com/pypa/pip-audit/issues/206)
