@@ -5,7 +5,6 @@
 
 ### SMT
 
-- SAT-MICRO, a Sat solver in 60 lines of code, https://gist.github.com/Drup/4dc772ff82940608834fc65e3b80f583
 - SAT-MICRO: petit mais costaud! - Sylvain Conchon, Johannes Kanig, Stéphane Lescuyer, https://inria.hal.science/inria-00202831/document
   - Haskell version, https://hackage.haskell.org/package/sat-micro-hs
   - OCaml version, https://gist.github.com/Drup/4dc772ff82940608834fc65e3b80f583
